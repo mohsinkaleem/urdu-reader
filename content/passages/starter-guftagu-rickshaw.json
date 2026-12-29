@@ -1,0 +1,300 @@
+{
+  "id": "starter-guftagu-rickshaw",
+  "title": {
+    "urdu": "رکشے کا کرایہ",
+    "english": "Conversation: Haggling over a rickshaw fare"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "everyday",
+    "places"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "A dialogue written for this app: agreeing a rickshaw fare in Lahore and giving directions. Notice the friendly forms of address “ustaad ji” and “baau ji”, the very polite request “de deejiyega”, and the infinitive used as an instruction (“muṛ jaana”, “rok dena”).",
+  "sentences": [
+    {
+      "urdu": "مسافر: استاد جی، انارکلی چلو گے؟",
+      "english": "Passenger: Boss, will you go to Anarkali?"
+    },
+    {
+      "urdu": "رکشے والا: جی، چلیں گے، بیٹھیں۔",
+      "english": "Rickshaw driver: Yes, we’ll go, get in."
+    },
+    {
+      "urdu": "مسافر: پہلے بتاؤ، کتنے پیسے لو گے؟",
+      "english": "Passenger: Tell me first, how much will you charge?"
+    },
+    {
+      "urdu": "رکشے والا: تین سو روپے لگیں گے۔",
+      "english": "Rickshaw driver: It’ll be three hundred rupees."
+    },
+    {
+      "urdu": "مسافر: تین سو؟",
+      "english": "Passenger: Three hundred?"
+    },
+    {
+      "urdu": "مسافر: یہ تو بہت زیادہ ہیں، میں روز دو سو میں جاتا ہوں۔",
+      "english": "Passenger: That’s far too much, I go for two hundred every day."
+    },
+    {
+      "urdu": "رکشے والا: باؤ جی، پٹرول کتنا مہنگا ہو گیا ہے، چلیں ڈھائی سو دے دیجیے گا۔",
+      "english": "Rickshaw driver: Sir, look how expensive petrol has become; all right, just give me two hundred and fifty."
+    },
+    {
+      "urdu": "مسافر: اچھا چلو، ڈھائی سو ٹھیک ہے۔",
+      "english": "Passenger: OK, fine, two hundred and fifty is all right."
+    },
+    {
+      "urdu": "مسافر: سیدھے چلتے جاؤ، پھر بڑے چوک سے بائیں مڑ جانا۔",
+      "english": "Passenger: Keep going straight, then turn left at the big roundabout."
+    },
+    {
+      "urdu": "رکشے والا: چوک کے بعد کتنا آگے جانا ہے؟",
+      "english": "Rickshaw driver: How much further do we go after the roundabout?"
+    },
+    {
+      "urdu": "مسافر: بس تھوڑا سا آگے، مسجد کے سامنے روک دینا۔",
+      "english": "Passenger: Just a little further; stop in front of the mosque."
+    },
+    {
+      "urdu": "مسافر: یہ لو ڈھائی سو، شکریہ استاد جی۔",
+      "english": "Passenger: Here’s two hundred and fifty, thanks, boss."
+    }
+  ],
+  "glossary": {
+    "مسافر": [
+      "musaafir",
+      "passenger"
+    ],
+    "استاد": [
+      "ustaad",
+      "boss; mate (friendly way to address a driver or mechanic; lit. teacher)"
+    ],
+    "جی": [
+      "ji",
+      "yes; respectful suffix (“ustaad ji”, “baau ji”)"
+    ],
+    "انارکلی": [
+      "anaarkali",
+      "Anarkali (a famous bazaar in Lahore)"
+    ],
+    "چلو": [
+      "chalo",
+      "go (“chalo ge?” = will you go?); OK then (“achchha chalo” = OK, fine)"
+    ],
+    "گے": [
+      "ge",
+      "will (future marker, pl. / “tum”)"
+    ],
+    "رکشے": [
+      "rikshe",
+      "rickshaw (oblique) (“rikshe waala” = rickshaw driver)"
+    ],
+    "والا": [
+      "waala",
+      "person in charge of (“rikshe waala” = rickshaw driver)"
+    ],
+    "چلیں": [
+      "chalein",
+      "go (“chalein ge” = we’ll go); OK then, all right"
+    ],
+    "بیٹھیں": [
+      "baiṭhein",
+      "sit (polite) (“baiṭhein” = please get in)"
+    ],
+    "پہلے": [
+      "pehle",
+      "first"
+    ],
+    "بتاؤ": [
+      "bataao",
+      "tell (familiar command)"
+    ],
+    "کتنے": [
+      "kitne",
+      "how many (“kitne paise” = how much money)"
+    ],
+    "پیسے": [
+      "paise",
+      "money"
+    ],
+    "لو": [
+      "lo",
+      "take (“lo ge” = will you take; “yeh lo” = here you are)"
+    ],
+    "سو": [
+      "sau",
+      "hundred (“teen sau” = 300)"
+    ],
+    "روپے": [
+      "rupe",
+      "rupees"
+    ],
+    "لگیں": [
+      "lagein",
+      "will cost (“lagein ge” = it’ll cost)"
+    ],
+    "روز": [
+      "roz",
+      "every day"
+    ],
+    "باؤ": [
+      "baau",
+      "sir (friendly Punjabi-flavoured address, “baau ji”)"
+    ],
+    "پٹرول": [
+      "peṭrol",
+      "petrol"
+    ],
+    "کتنا": [
+      "kitna",
+      "how (much); how far"
+    ],
+    "ڈھائی": [
+      "ḍhaai",
+      "two and a half (“ḍhaai sau” = 250)"
+    ],
+    "دے": [
+      "de",
+      "give (“de deejiyega” = please give)"
+    ],
+    "دیجیے": [
+      "deejiye",
+      "give (polite) (“deejiye ga” = would you please give — extra-polite request)"
+    ],
+    "گا": [
+      "ga",
+      "will (with “deejiye”: extra-polite request)"
+    ],
+    "اچھا": [
+      "achchha",
+      "OK; all right"
+    ],
+    "ٹھیک": [
+      "ṭheek",
+      "fine; all right"
+    ],
+    "سیدھے": [
+      "seedhe",
+      "straight (“seedhe chalte jaao” = keep going straight)"
+    ],
+    "چلتے": [
+      "chalte",
+      "going (“chalte jaao” = keep going)"
+    ],
+    "جاؤ": [
+      "jaao",
+      "go (familiar command)"
+    ],
+    "بڑے": [
+      "baṛe",
+      "big (oblique)"
+    ],
+    "چوک": [
+      "chauk",
+      "roundabout; crossroads"
+    ],
+    "مڑ": [
+      "muṛ",
+      "turn (“muṛ jaana” = turn — infinitive as an instruction)"
+    ],
+    "جانا": [
+      "jaana",
+      "to go (“muṛ jaana” = turn; “jaana hai” = (we) have to go)"
+    ],
+    "آگے": [
+      "aage",
+      "ahead; further"
+    ],
+    "بس": [
+      "bas",
+      "just; only"
+    ],
+    "تھوڑا": [
+      "thoṛa",
+      "a little"
+    ],
+    "سا": [
+      "sa",
+      "-ish; just (“thoṛa sa” = just a little)"
+    ],
+    "سامنے": [
+      "saamne",
+      "in front (“ke saamne” = in front of)"
+    ],
+    "روک": [
+      "rok",
+      "stop (“rok dena” = stop there)"
+    ],
+    "دینا": [
+      "dena",
+      "to give, as a helper (“rok dena” = stop — infinitive as an instruction)"
+    ],
+    "شکریہ": [
+      "shukriya",
+      "thank you"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "مسافر کہاں جانا چاہتا ہے؟",
+      "english": "Where does the passenger want to go?",
+      "options": [
+        {
+          "urdu": "ریلوے اسٹیشن",
+          "english": "The railway station"
+        },
+        {
+          "urdu": "انارکلی",
+          "english": "Anarkali"
+        },
+        {
+          "urdu": "ہسپتال",
+          "english": "The hospital"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "آخر میں کرایہ کتنا طے ہوا؟",
+      "english": "What fare did they finally agree on?",
+      "options": [
+        {
+          "urdu": "تین سو روپے",
+          "english": "300 rupees"
+        },
+        {
+          "urdu": "دو سو روپے",
+          "english": "200 rupees"
+        },
+        {
+          "urdu": "ڈھائی سو روپے",
+          "english": "250 rupees"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "رکشے والے نے زیادہ کرایہ کیوں مانگا؟",
+      "english": "Why did the driver ask for a higher fare?",
+      "options": [
+        {
+          "urdu": "پٹرول مہنگا ہو گیا ہے",
+          "english": "Petrol has become expensive"
+        },
+        {
+          "urdu": "راستے میں ٹریفک ہے",
+          "english": "There is traffic on the way"
+        },
+        {
+          "urdu": "رات ہو گئی ہے",
+          "english": "It has got late at night"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

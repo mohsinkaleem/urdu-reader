@@ -1,0 +1,340 @@
+{
+  "id": "starter-guftagu-restaurant",
+  "title": {
+    "urdu": "ڈھابے پر کھانا",
+    "english": "Conversation: Ordering at a dhaba"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "culture",
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "A dialogue written for this app: ordering karahi at a roadside dhaba and paying the bill. Notice the waiter’s polite “jee saahab” and “haazir karta hoon” (I’ll bring it), the customer’s familiar “tum” forms, and the infinitive used as a request (“kam rakhna”, “le aana”).",
+  "sentences": [
+    {
+      "urdu": "ویٹر: جی صاحب، کیا لاؤں؟",
+      "english": "Waiter: Yes, sir, what can I bring you?"
+    },
+    {
+      "urdu": "گاہک: بھائی، پہلے یہ بتاؤ کہ آج کیا کیا تازہ ہے؟",
+      "english": "Customer: Brother, first tell me what’s fresh today."
+    },
+    {
+      "urdu": "ویٹر: چکن کڑاہی، دال ماش اور مٹن قورمہ، سب گرم گرم ہیں۔",
+      "english": "Waiter: Chicken karahi, daal maash and mutton korma, all piping hot."
+    },
+    {
+      "urdu": "گاہک: ٹھیک ہے، آدھی چکن کڑاہی اور چار روٹیاں لے آؤ۔",
+      "english": "Customer: OK, bring a half chicken karahi and four rotis."
+    },
+    {
+      "urdu": "ویٹر: تندوری روٹی یا نان؟",
+      "english": "Waiter: Tandoori roti or naan?"
+    },
+    {
+      "urdu": "گاہک: تندوری، اور ساتھ میں ایک سلاد اور دو ٹھنڈی بوتلیں بھی۔",
+      "english": "Customer: Tandoori, and a salad and two cold drinks on the side as well."
+    },
+    {
+      "urdu": "گاہک: اور ہاں، کڑاہی میں مرچ ذرا کم رکھنا۔",
+      "english": "Customer: Oh, and go easy on the chilli in the karahi."
+    },
+    {
+      "urdu": "ویٹر: جی، بس دس منٹ میں حاضر کرتا ہوں۔",
+      "english": "Waiter: Yes, I’ll have it with you in just ten minutes."
+    },
+    {
+      "urdu": "گاہک: واہ بھائی، کڑاہی تو کمال کی بنی ہے!",
+      "english": "Customer: Wow, brother, the karahi is amazing!"
+    },
+    {
+      "urdu": "گاہک: ذرا بل لے آنا۔",
+      "english": "Customer: Could you bring the bill?"
+    },
+    {
+      "urdu": "ویٹر: جی صاحب، ایک ہزار دو سو روپے ہوئے۔",
+      "english": "Waiter: Yes, sir, that comes to one thousand two hundred rupees."
+    },
+    {
+      "urdu": "گاہک: یہ لو، باقی تم رکھ لو۔",
+      "english": "Customer: Here you go, keep the change."
+    }
+  ],
+  "glossary": {
+    "ویٹر": [
+      "weṭar",
+      "waiter (from English)"
+    ],
+    "جی": [
+      "ji",
+      "yes (polite)"
+    ],
+    "صاحب": [
+      "saahab",
+      "sir"
+    ],
+    "کیا": [
+      "kya",
+      "what (“kya kya” = what all, which things)"
+    ],
+    "لاؤں": [
+      "laaoon",
+      "(shall I) bring"
+    ],
+    "گاہک": [
+      "gaahak",
+      "customer"
+    ],
+    "بھائی": [
+      "bhaai",
+      "brother (friendly way to address a waiter)"
+    ],
+    "پہلے": [
+      "pehle",
+      "first"
+    ],
+    "بتاؤ": [
+      "bataao",
+      "tell (familiar command)"
+    ],
+    "تازہ": [
+      "taaza",
+      "fresh"
+    ],
+    "چکن": [
+      "chikan",
+      "chicken"
+    ],
+    "کڑاہی": [
+      "kaṛaahi",
+      "karahi (curry cooked in a wok-like pan)"
+    ],
+    "دال": [
+      "daal",
+      "lentils"
+    ],
+    "ماش": [
+      "maash",
+      "black lentils, urad (“daal maash”)"
+    ],
+    "مٹن": [
+      "maṭan",
+      "mutton"
+    ],
+    "قورمہ": [
+      "qorma",
+      "korma (rich meat curry)"
+    ],
+    "گرم": [
+      "garam",
+      "hot (“garam garam” = piping hot)"
+    ],
+    "ٹھیک": [
+      "ṭheek",
+      "fine (“ṭheek hai” = OK)"
+    ],
+    "آدھی": [
+      "aadhi",
+      "half (f.) (“aadhi kaṛaahi” = half portion of karahi)"
+    ],
+    "چار": [
+      "chaar",
+      "four"
+    ],
+    "روٹیاں": [
+      "roṭiyaan",
+      "rotis, flatbreads (pl.)"
+    ],
+    "لے": [
+      "le",
+      "take (“le aao” = bring; “le aana” = could you bring)"
+    ],
+    "آؤ": [
+      "aao",
+      "come (“le aao” = bring)"
+    ],
+    "تندوری": [
+      "tandoori",
+      "from the tandoor (clay oven)"
+    ],
+    "روٹی": [
+      "roṭi",
+      "roti, flatbread"
+    ],
+    "یا": [
+      "ya",
+      "or"
+    ],
+    "نان": [
+      "naan",
+      "naan"
+    ],
+    "ساتھ": [
+      "saath",
+      "with (“saath mein” = on the side)"
+    ],
+    "سلاد": [
+      "salaad",
+      "salad"
+    ],
+    "ٹھنڈی": [
+      "ṭhanḍi",
+      "cold (f.) (“ṭhanḍi botal” = soft drink)"
+    ],
+    "بوتلیں": [
+      "botlein",
+      "bottles (“ṭhanḍi botlein” = cold drinks)"
+    ],
+    "ہاں": [
+      "haan",
+      "yes (“aur haan” = oh, and)"
+    ],
+    "مرچ": [
+      "mirch",
+      "chilli"
+    ],
+    "ذرا": [
+      "zara",
+      "a bit; please (softens a request)"
+    ],
+    "کم": [
+      "kam",
+      "less"
+    ],
+    "رکھنا": [
+      "rakhna",
+      "to keep (infinitive as a request: “kam rakhna” = keep it mild)"
+    ],
+    "بس": [
+      "bas",
+      "just"
+    ],
+    "دس": [
+      "das",
+      "ten"
+    ],
+    "منٹ": [
+      "minaṭ",
+      "minutes"
+    ],
+    "حاضر": [
+      "haazir",
+      "present (“haazir karta hoon” = I’ll bring it — polite)"
+    ],
+    "کرتا": [
+      "karta",
+      "do (“haazir karta hoon” = I’ll serve it)"
+    ],
+    "واہ": [
+      "waah",
+      "wow!"
+    ],
+    "کمال": [
+      "kamaal",
+      "wonder (“kamaal ki” = amazing)"
+    ],
+    "بنی": [
+      "bani",
+      "made (f.) (“kamaal ki bani hai” = has turned out amazing)"
+    ],
+    "بل": [
+      "bil",
+      "bill"
+    ],
+    "آنا": [
+      "aana",
+      "to come (“le aana” = could you bring)"
+    ],
+    "ہزار": [
+      "hazaar",
+      "thousand"
+    ],
+    "سو": [
+      "sau",
+      "hundred"
+    ],
+    "روپے": [
+      "rupe",
+      "rupees"
+    ],
+    "لو": [
+      "lo",
+      "take (“yeh lo” = here you are; “rakh lo” = keep it)"
+    ],
+    "باقی": [
+      "baaqi",
+      "the rest (here: the change)"
+    ],
+    "تم": [
+      "tum",
+      "you (familiar)"
+    ],
+    "رکھ": [
+      "rakh",
+      "keep (“rakh lo” = keep it)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "گاہک نے کڑاہی کے بارے میں کیا کہا؟",
+      "english": "What did the customer ask about the karahi?",
+      "options": [
+        {
+          "urdu": "گھی زیادہ ڈالنا",
+          "english": "To add extra ghee"
+        },
+        {
+          "urdu": "جلدی لانا",
+          "english": "To bring it fast"
+        },
+        {
+          "urdu": "مرچ کم رکھنا",
+          "english": "To keep the chilli mild"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "گاہک نے کون سی روٹی منگوائی؟",
+      "english": "Which bread did the customer order?",
+      "options": [
+        {
+          "urdu": "نان",
+          "english": "Naan"
+        },
+        {
+          "urdu": "تندوری روٹی",
+          "english": "Tandoori roti"
+        },
+        {
+          "urdu": "پراٹھا",
+          "english": "Paratha"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "گاہک نے باقی پیسوں کا کیا کیا؟",
+      "english": "What did the customer do with the change?",
+      "options": [
+        {
+          "urdu": "ویٹر کو رکھنے کو کہا",
+          "english": "Told the waiter to keep it"
+        },
+        {
+          "urdu": "واپس لے لیے",
+          "english": "Took it back"
+        },
+        {
+          "urdu": "اگلی بار کے لیے چھوڑ دیے",
+          "english": "Left it for next time"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

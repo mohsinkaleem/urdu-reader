@@ -1,0 +1,392 @@
+{
+  "id": "poem-iqbal-jugnu-1",
+  "title": {
+    "urdu": "جگنو",
+    "english": "The Firefly"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "nature",
+    "philosophy",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: جگنو (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%AC%D9%8F%DA%AF%D9%86%D9%88",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "From the first part of Iqbal’s Bang-e-Dara (1924): the poet marvels at a firefly glowing in a garden at night, piling up images for it — a candle, a fallen star, a button from the moon’s robe. Part 1 of 2 (lines 1–14).",
+  "series": {
+    "id": "poem-iqbal-jugnu",
+    "title": "The Firefly",
+    "part": 1,
+    "of": 2
+  },
+  "sentences": [
+    {
+      "urdu": "جُگنو کی روشنی ہے کاشانۂ چمن میں",
+      "english": "Is it the firefly’s light in the garden’s dwelling,",
+      "verse": true
+    },
+    {
+      "urdu": "یا شمع جل رہی ہے پھُولوں کی انجمن میں",
+      "english": "or is a candle burning in the gathering of flowers?",
+      "verse": true,
+      "explanation": {
+        "urdu": "باغ میں جگنو کی روشنی ایسی لگتی ہے جیسے پھولوں کی محفل میں کوئی شمع جل رہی ہو۔",
+        "english": "In the dark garden the firefly’s glow looks like a candle lit at a gathering, with the flowers as the guests."
+      }
+    },
+    {
+      "urdu": "آیا ہے آسماں سے اُڑ کر کوئی ستارہ",
+      "english": "Has some star come flying down from the sky,",
+      "verse": true
+    },
+    {
+      "urdu": "یا جان پڑ گئی ہے مہتاب کی کرن میں",
+      "english": "or has life entered a ray of moonlight?",
+      "verse": true,
+      "explanation": {
+        "urdu": "شاعر حیران ہے کہ کیا یہ کوئی ستارہ ہے جو آسمان سے اڑ کر آ گیا ہے، یا چاند کی کرن میں جان پڑ گئی ہے اور وہ اڑنے لگی ہے۔",
+        "english": "The poet wonders: is it a star that has flown down, or a moonbeam that has come alive?"
+      }
+    },
+    {
+      "urdu": "یا شب کی سلطنت میں دن کا سفیر آیا",
+      "english": "Or has an ambassador of day come into the kingdom of night —",
+      "verse": true
+    },
+    {
+      "urdu": "غربت میں آ کے چمکا، گمنام تھا وطن میں",
+      "english": "one who shone on coming to a foreign land, though nameless at home?",
+      "verse": true,
+      "explanation": {
+        "urdu": "یا یہ دن کا ایلچی ہے جو رات کی سلطنت میں آیا ہے۔ دن میں یعنی اپنے وطن میں اسے کوئی نہیں جانتا تھا، لیکن رات یعنی پردیس میں آ کر چمک اٹھا۔",
+        "english": "A firefly cannot be seen by day (its “homeland”) but shines at night (the “foreign land”), like an envoy who is unknown at home but becomes famous abroad. “Ghurbat” here means being away from home, not poverty."
+      }
+    },
+    {
+      "urdu": "تکمہ کوئی گرا ہے مہتاب کی قبا کا",
+      "english": "Has some button fallen from the moon’s robe,",
+      "verse": true
+    },
+    {
+      "urdu": "ذرّہ ہے یا نمایاں سورج کے پیرہن میں",
+      "english": "or is it a mote shining out in the sun’s garment?",
+      "verse": true,
+      "explanation": {
+        "urdu": "کیا چاند کے لباس کا کوئی بٹن ٹوٹ کر گر پڑا ہے، یا یہ کوئی ذرہ ہے جو سورج کی کرن میں چمک رہا ہے؟",
+        "english": "Two more images: a shiny button fallen from the moon’s robe, or a speck of dust glittering in a sunbeam."
+      }
+    },
+    {
+      "urdu": "حُسنِ قدیم کی یہ پوشیدہ اک جھلک تھی",
+      "english": "This was a hidden glimpse of the Eternal Beauty,",
+      "verse": true
+    },
+    {
+      "urdu": "لے آئی جس کو قُدرت خَلوت سے انجمن میں",
+      "english": "which Nature brought out of solitude into the gathering.",
+      "verse": true,
+      "explanation": {
+        "urdu": "یہ دراصل خدا کے ازلی حسن کی ایک چھپی ہوئی جھلک تھی جسے قدرت تنہائی سے نکال کر محفل میں لے آئی۔",
+        "english": "“Husn-e-qadeem” (the ancient, eternal beauty) means God’s beauty. The firefly is a hidden spark of it that Nature has brought out for the world to see."
+      }
+    },
+    {
+      "urdu": "چھوٹے سے چاند میں ہے ظلمت بھی روشنی بھی",
+      "english": "In this tiny moon there is darkness and light both:",
+      "verse": true
+    },
+    {
+      "urdu": "نکلا کبھی گہن سے، آیا کبھی گہن میں",
+      "english": "now it came out of eclipse, now it went into eclipse.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جگنو ایک ننھا سا چاند ہے جس میں اندھیرا بھی ہے اور روشنی بھی۔ اس کی روشنی جلتی بجھتی رہتی ہے، جیسے چاند کبھی گرہن میں آئے اور کبھی نکل آئے۔",
+        "english": "The firefly is a tiny moon whose light keeps blinking on and off, as if it were going into and coming out of an eclipse."
+      }
+    },
+    {
+      "urdu": "پروانہ اک پتنگا، جُگنو بھی اک پتنگا",
+      "english": "The moth is an insect, and the firefly too is an insect;",
+      "verse": true
+    },
+    {
+      "urdu": "وہ روشنی کا طالب، یہ روشنی سراپا",
+      "english": "that one is a seeker of light, this one is light from head to foot.",
+      "verse": true,
+      "explanation": {
+        "urdu": "پروانہ بھی کیڑا ہے اور جگنو بھی، لیکن پروانہ روشنی کی تلاش میں شمع پر جل جاتا ہے جبکہ جگنو خود سر سے پاؤں تک روشنی ہے۔",
+        "english": "Both are insects, but the moth spends its life chasing light (and burns in the candle), while the firefly carries its own light."
+      }
+    }
+  ],
+  "glossary": {
+    "جگنو": [
+      "jugnu",
+      "firefly"
+    ],
+    "روشنی": [
+      "roshni",
+      "light"
+    ],
+    "کاشانۂ": [
+      "kaashaana-e",
+      "dwelling; house (“kaashaana-e-chaman” = the garden’s dwelling)"
+    ],
+    "میں": [
+      "mein",
+      "in"
+    ],
+    "یا": [
+      "ya",
+      "or"
+    ],
+    "جل": [
+      "jal",
+      "burn (“jal rahi hai” = is burning)"
+    ],
+    "پھولوں": [
+      "phoolon",
+      "flowers (oblique pl.)"
+    ],
+    "انجمن": [
+      "anjuman",
+      "gathering; assembly"
+    ],
+    "آیا": [
+      "aaya",
+      "came; has come (m.)"
+    ],
+    "آسماں": [
+      "aasmaan",
+      "sky (poetic form of “aasmaan”)"
+    ],
+    "سے": [
+      "se",
+      "from; after an adjective, “-ish” (“chhoṭe se chaand” = a tiny moon)"
+    ],
+    "اڑ": [
+      "uṛ",
+      "fly (“uṛ kar” = flying)"
+    ],
+    "ستارہ": [
+      "sitaara",
+      "star"
+    ],
+    "جان": [
+      "jaan",
+      "life (“jaan paṛna” = to come alive)"
+    ],
+    "پڑ": [
+      "paṛ",
+      "fall (“jaan paṛ gayi hai” = has come alive)"
+    ],
+    "مہتاب": [
+      "mahtaab",
+      "moon; moonlight"
+    ],
+    "کرن": [
+      "kiran",
+      "ray; beam"
+    ],
+    "سلطنت": [
+      "saltanat",
+      "kingdom; empire"
+    ],
+    "دن": [
+      "din",
+      "day"
+    ],
+    "سفیر": [
+      "safeer",
+      "ambassador; envoy"
+    ],
+    "غربت": [
+      "ghurbat",
+      "being away from home; a foreign land (not “poverty” here)"
+    ],
+    "آ": [
+      "aa",
+      "come (“aa ke” = having come)"
+    ],
+    "کے": [
+      "ke",
+      "of (oblique); after a verb, “having …” (“aa ke” = having come; “chamka ke” = having made … shine)"
+    ],
+    "چمکا": [
+      "chamka",
+      "shone (m.); made to shine (“chamka ke” = having made … shine)"
+    ],
+    "گمنام": [
+      "gumnaam",
+      "unknown; nameless"
+    ],
+    "وطن": [
+      "watan",
+      "homeland"
+    ],
+    "تکمہ": [
+      "tukma",
+      "button (of a robe)"
+    ],
+    "گرا": [
+      "gira",
+      "fell (m.)"
+    ],
+    "قبا": [
+      "qaba",
+      "long robe; gown"
+    ],
+    "ذرہ": [
+      "zarra",
+      "particle; speck of dust"
+    ],
+    "نمایاں": [
+      "numaayaan",
+      "visible; standing out"
+    ],
+    "سورج": [
+      "sooraj",
+      "sun"
+    ],
+    "پیرہن": [
+      "pairahan",
+      "garment; robe"
+    ],
+    "حسن": [
+      "husn",
+      "beauty (“husn-e-qadeem” / “husn-e-azal” = the eternal beauty, i.e. God’s)"
+    ],
+    "قدیم": [
+      "qadeem",
+      "ancient; eternal"
+    ],
+    "پوشیدہ": [
+      "posheeda",
+      "hidden"
+    ],
+    "اک": [
+      "ik",
+      "one; a (short form of “ek”)"
+    ],
+    "جھلک": [
+      "jhalak",
+      "glimpse; gleam"
+    ],
+    "لے": [
+      "le",
+      "take (“le aayi” = brought)"
+    ],
+    "آئی": [
+      "aayi",
+      "came (f.) (“le aayi” = brought)"
+    ],
+    "قدرت": [
+      "qudrat",
+      "Nature; the power of God"
+    ],
+    "خلوت": [
+      "khalwat",
+      "solitude; seclusion"
+    ],
+    "چھوٹے": [
+      "chhoṭe",
+      "small (oblique) (“chhoṭe se” = tiny)"
+    ],
+    "چاند": [
+      "chaand",
+      "moon"
+    ],
+    "ظلمت": [
+      "zulmat",
+      "darkness"
+    ],
+    "نکلا": [
+      "nikla",
+      "came out (m.)"
+    ],
+    "کبھی": [
+      "kabhi",
+      "sometimes (“kabhi … kabhi” = now … now)"
+    ],
+    "گہن": [
+      "gahan",
+      "eclipse"
+    ],
+    "پتنگا": [
+      "patanga",
+      "flying insect; moth"
+    ],
+    "طالب": [
+      "taalib",
+      "seeker"
+    ],
+    "سراپا": [
+      "saraapa",
+      "from head to foot; entirely"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "پہلے شعر میں جگنو کی روشنی کو کس چیز سے تشبیہ دی گئی ہے؟",
+      "english": "In the first couplet, what is the firefly’s light compared to?",
+      "options": [
+        {
+          "urdu": "سورج کی دھوپ",
+          "english": "Sunshine"
+        },
+        {
+          "urdu": "پھولوں کی محفل میں جلتی شمع",
+          "english": "A candle burning in a gathering of flowers"
+        },
+        {
+          "urdu": "چولہے کی آگ",
+          "english": "The fire in a stove"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "جگنو کو ایسا سفیر کیوں کہا گیا ہے جو اپنے وطن میں گمنام تھا؟",
+      "english": "Why is the firefly called an envoy who was unknown in his own homeland?",
+      "options": [
+        {
+          "urdu": "کیونکہ وہ کسی دوسرے ملک سے آیا ہے",
+          "english": "Because it has come from another country"
+        },
+        {
+          "urdu": "کیونکہ اس کا کوئی نام نہیں",
+          "english": "Because it has no name"
+        },
+        {
+          "urdu": "کیونکہ دن میں اس کی روشنی نظر نہیں آتی اور وہ رات ہی میں چمکتا ہے",
+          "english": "Because its light cannot be seen by day; it shines only at night"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "شاعر کے مطابق پروانے اور جگنو میں کیا فرق ہے؟",
+      "english": "According to the poet, what is the difference between the moth and the firefly?",
+      "options": [
+        {
+          "urdu": "پروانہ روشنی ڈھونڈتا ہے اور جگنو خود روشنی ہے",
+          "english": "The moth seeks light, while the firefly is light itself"
+        },
+        {
+          "urdu": "پروانہ بڑا ہے اور جگنو چھوٹا",
+          "english": "The moth is big and the firefly small"
+        },
+        {
+          "urdu": "پروانہ دن میں اڑتا ہے اور جگنو رات میں سوتا ہے",
+          "english": "The moth flies by day and the firefly sleeps at night"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

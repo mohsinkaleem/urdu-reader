@@ -1,3 +1,4 @@
+import { BackupPanel } from '../components/BackupPanel';
 import { CATEGORIES, PASSAGES } from '../data/library';
 import { TOPICS, VOCAB } from '../data/vocab';
 import { useDeck } from '../lib/deck';
@@ -66,6 +67,8 @@ export function Home({ due }: { due: number }) {
           voices; on Android, add Urdu in Google Text-to-speech settings. Everything else works without it.
         </p>
       )}
+
+      <BackupPanel />
     </div>
   );
 }

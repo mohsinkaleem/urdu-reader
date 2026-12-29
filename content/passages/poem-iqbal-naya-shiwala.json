@@ -1,0 +1,634 @@
+{
+  "id": "poem-iqbal-naya-shiwala",
+  "title": {
+    "urdu": "نیا شوالا",
+    "english": "Naya Shiwala (The New Temple)"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "homeland",
+    "faith",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: نیا شوالا (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D9%86%DB%8C%D8%A7_%D8%B4%D9%88%D8%A7%D9%84%D8%A7",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "A nazm by Allama Muhammad Iqbal (1877–1938) from Bang-e-Dara, written in his early nationalist years: tired of the quarrels of Brahmin and preacher alike, the poet calls for a “new shiwala” (temple) of love for the homeland, in language that mixes Persian with Hindi words like shakti, shanti, mukti and preet. This is the complete poem.",
+  "sentences": [
+    {
+      "urdu": "سچ کہہ دوں اے برہمن! گر تو بُرا نہ مانے",
+      "english": "Shall I tell you the truth, O Brahmin, if you won’t take offence?",
+      "verse": true
+    },
+    {
+      "urdu": "تیرے صنم کدوں کے بُت ہو گئے پُرانے",
+      "english": "The idols of your temples have grown old.",
+      "verse": true,
+      "explanation": {
+        "urdu": "شاعر برہمن سے کہتا ہے کہ اگر تم برا نہ مانو تو ایک سچی بات کہوں: تمہارے مندروں کے بت پرانے ہو گئے ہیں، یعنی اب ان میں وہ اثر باقی نہیں رہا۔",
+        "english": "The poet addresses the Brahmin (Hindu priest): if you won’t be offended, let me tell you the truth — the idols in your temples have grown old, meaning they no longer have the power to inspire."
+      }
+    },
+    {
+      "urdu": "اپنوں سے بَیر رکھنا تو نے بُتوں سے سیکھا",
+      "english": "You learned from idols to bear enmity towards your own people;",
+      "verse": true
+    },
+    {
+      "urdu": "جنگ و جدَل سِکھایا واعظ کو بھی خدا نے",
+      "english": "and God, too, taught the preacher war and strife.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تم نے بتوں سے اپنے ہی لوگوں سے دشمنی رکھنا سیکھا، اور واعظ بھی خدا کے نام پر لڑائی جھگڑا کرتا ہے۔ یعنی دونوں مذہبوں کے رہنما لوگوں کو آپس میں لڑاتے ہیں۔",
+        "english": "Iqbal criticises both sides: the Brahmin learned hostility towards his own countrymen from his idols, and the (Muslim) preacher learned fighting and quarrelling in God’s name. The leaders of both faiths set people against each other."
+      }
+    },
+    {
+      "urdu": "تنگ آ کے میں نے آخر دَیر و حرم کو چھوڑا",
+      "english": "Fed up, I finally left both temple and Kaaba;",
+      "verse": true
+    },
+    {
+      "urdu": "واعظ کا وعظ چھوڑا، چھوڑے ترے فسانے",
+      "english": "I left the preacher’s sermon, and left your tales too.",
+      "verse": true,
+      "explanation": {
+        "urdu": "ان جھگڑوں سے تنگ آ کر شاعر نے مندر اور مسجد دونوں کو چھوڑ دیا۔ نہ واعظ کی نصیحت سنی اور نہ برہمن کی کہانیاں۔",
+        "english": "Tired of these quarrels, the poet turned away from both “dair” (temple) and “haram” (the Kaaba, the mosque) — from the preacher’s sermons and from the Brahmin’s tales."
+      }
+    },
+    {
+      "urdu": "پتھّر کی مُورتوں میں سمجھا ہے تُو خدا ہے",
+      "english": "You have believed that God is in statues of stone;",
+      "verse": true
+    },
+    {
+      "urdu": "خاکِ وطن کا مجھ کو ہر ذرّہ دیوتا ہے",
+      "english": "to me, every speck of my homeland’s soil is a god.",
+      "verse": true,
+      "explanation": {
+        "urdu": "برہمن پتھر کی مورتیوں کو خدا سمجھتا ہے، مگر شاعر کے لیے اپنے وطن کی مٹی کا ہر ذرہ دیوتا کی طرح مقدس ہے۔",
+        "english": "The Brahmin sees God in stone images; for the poet, every particle of his homeland’s soil is as sacred as a deity."
+      }
+    },
+    {
+      "urdu": "آ، غیریت کے پردے اک بار پھر اُٹھا دیں",
+      "english": "Come, let us lift once more the curtains of estrangement;",
+      "verse": true
+    },
+    {
+      "urdu": "بِچھڑوں کو پھر مِلا دیں نقشِ دُوئی مٹا دیں",
+      "english": "let us reunite the separated, let us erase the mark of division.",
+      "verse": true,
+      "explanation": {
+        "urdu": "آؤ، ایک دوسرے کو غیر سمجھنے کے پردے ہٹا دیں۔ جو بچھڑ گئے ہیں انہیں پھر ملا دیں اور دوئی یعنی جدائی اور فرق کا نشان مٹا دیں۔",
+        "english": "Come, let us remove the veils that make us strangers to each other, bring together those who have drifted apart, and wipe out every trace of “dooi” — two-ness, division."
+      }
+    },
+    {
+      "urdu": "سُونی پڑی ہوئی ہے مدّت سے دل کی بستی",
+      "english": "The settlement of the heart has lain deserted for ages;",
+      "verse": true
+    },
+    {
+      "urdu": "آ، اک نیا شِوالا اس دیس میں بنا دیں",
+      "english": "come, let us build a new temple in this land.",
+      "verse": true,
+      "explanation": {
+        "urdu": "بہت عرصے سے دلوں کی بستی ویران پڑی ہے۔ آؤ اس ملک میں ایک نیا مندر بنائیں، یعنی محبت اور اتحاد کا ایسا مرکز جہاں سب مل کر رہیں۔",
+        "english": "Hearts have long been empty, like a deserted village. Come, let us build a new “shiwala” (a temple, literally the abode of Shiva) in this land — a shrine of love and unity where everyone can gather."
+      }
+    },
+    {
+      "urdu": "دنیا کے تیرتھوں سے اونچا ہو اپنا تیرتھ",
+      "english": "Let our place of pilgrimage be higher than all the pilgrimage sites of the world;",
+      "verse": true
+    },
+    {
+      "urdu": "دامانِ آسماں سے اس کا کلَس مِلا دیں",
+      "english": "let us raise its pinnacle to meet the hem of the sky.",
+      "verse": true,
+      "explanation": {
+        "urdu": "ہمارا یہ نیا تیرتھ (زیارت گاہ) دنیا کے سب تیرتھوں سے اونچا ہو، اور اس کا کلس آسمان کے دامن کو چھو لے۔",
+        "english": "Let this new shrine stand higher than every place of pilgrimage in the world, with its “kalas” (the finial on top of a temple spire) touching the hem of the sky."
+      }
+    },
+    {
+      "urdu": "ہر صبح اُٹھ کے گائیں منتر وہ مٹیھے مٹیھے",
+      "english": "Every morning let us rise and sing those sweet, sweet mantras,",
+      "verse": true
+    },
+    {
+      "urdu": "سارے پُجاریوں کو مے پِیت کی پلا دیں",
+      "english": "and give all the worshippers the wine of love to drink.",
+      "verse": true,
+      "explanation": {
+        "urdu": "ہر صبح اٹھ کر میٹھے میٹھے منتر (دعائیں) گائیں اور سب پجاریوں کو محبت کی شراب پلائیں، یعنی سب کے دلوں میں پیار بھر دیں۔",
+        "english": "Each morning we would sing sweet “mantras” (sacred chants) and serve every worshipper the wine of “peet” (love), filling all hearts with affection."
+      }
+    },
+    {
+      "urdu": "شکتی بھی، شانتی بھی بھگتوں کے گیت میں ہے",
+      "english": "Both strength and peace are in the song of the devotees;",
+      "verse": true
+    },
+    {
+      "urdu": "دھرتی کے باسیوں کی مُکتی پریت میں ہے",
+      "english": "the salvation of the earth’s dwellers lies in love.",
+      "verse": true,
+      "explanation": {
+        "urdu": "عقیدت مندوں کے محبت بھرے گیت میں طاقت بھی ہے اور سکون بھی۔ اس دھرتی پر رہنے والوں کی نجات صرف محبت میں ہے۔",
+        "english": "The devotees’ song holds both “shakti” (strength) and “shaanti” (peace). The “mukti” (liberation, salvation) of the people of this land lies in “preet” — love."
+      }
+    }
+  ],
+  "glossary": {
+    "سچ": [
+      "sach",
+      "truth"
+    ],
+    "کہہ": [
+      "keh",
+      "say (“keh doon” = let me say)"
+    ],
+    "دوں": [
+      "doon",
+      "(shall I) give; helper in “keh doon” = shall I tell you"
+    ],
+    "اے": [
+      "ae",
+      "O (addressing someone)"
+    ],
+    "برہمن": [
+      "barahman",
+      "Brahmin; Hindu priest"
+    ],
+    "گر": [
+      "gar",
+      "if (poetic short form of “agar”)"
+    ],
+    "تو": [
+      "too",
+      "you (intimate) (“gar too bura na maane” = if you don’t take offence; “too ne” = you did)"
+    ],
+    "تُو": [
+      "too",
+      "you (intimate)"
+    ],
+    "بُرا": [
+      "bura",
+      "bad (“bura maanna” = to take offence)"
+    ],
+    "نہ": [
+      "na",
+      "not"
+    ],
+    "مانے": [
+      "maane",
+      "(may) take; regard (“bura na maane” = doesn’t take offence)"
+    ],
+    "تیرے": [
+      "tere",
+      "your (intimate)"
+    ],
+    "صنم": [
+      "sanam",
+      "idol (“sanam-kada” = idol-house, temple)"
+    ],
+    "کدوں": [
+      "kadon",
+      "houses (pl. oblique of “kada”; “sanam kadon” = temples)"
+    ],
+    "کے": [
+      "ke",
+      "of (pl. / oblique); after a verb, “having” (“aa ke” = having come; “uṭh ke” = having risen)"
+    ],
+    "بُت": [
+      "but",
+      "idols"
+    ],
+    "ہو": [
+      "ho",
+      "become; be (“ho gaye” = have become; “ooncha ho” = may it be high)"
+    ],
+    "گئے": [
+      "gaye",
+      "(completed action: “ho gaye” = have become)"
+    ],
+    "پُرانے": [
+      "puraane",
+      "old (pl.)"
+    ],
+    "اپنوں": [
+      "apnon",
+      "one’s own people (pl. oblique)"
+    ],
+    "سے": [
+      "se",
+      "from; towards; than (“apnon se bair” = enmity towards one’s own; “buton se seekha” = learned from idols; “teerthon se ooncha” = higher than the pilgrimage sites; “muddat se” = for ages)"
+    ],
+    "بَیر": [
+      "bair",
+      "enmity; grudge"
+    ],
+    "رکھنا": [
+      "rakhna",
+      "to keep; to harbour (“bair rakhna” = to bear enmity)"
+    ],
+    "نے": [
+      "ne",
+      "(marks the doer in the past tense)"
+    ],
+    "بُتوں": [
+      "buton",
+      "idols (pl. oblique)"
+    ],
+    "سیکھا": [
+      "seekha",
+      "learned"
+    ],
+    "جنگ": [
+      "jang",
+      "war; fighting"
+    ],
+    "جدَل": [
+      "jadal",
+      "quarrel; strife (“jang-o-jadal” = war and strife)"
+    ],
+    "سِکھایا": [
+      "sikhaaya",
+      "taught"
+    ],
+    "واعظ": [
+      "waaiz",
+      "preacher (Muslim religious speaker)"
+    ],
+    "کو": [
+      "ko",
+      "to; (object marker) (“mujh ko” = to me)"
+    ],
+    "بھی": [
+      "bhi",
+      "too; also"
+    ],
+    "خدا": [
+      "khuda",
+      "God"
+    ],
+    "تنگ": [
+      "tang",
+      "fed up (“tang aa ke” = getting fed up)"
+    ],
+    "آ": [
+      "aa",
+      "come (“tang aa ke” = being fed up; “aa,” = come!)"
+    ],
+    "میں": [
+      "main / mein",
+      "I (“main ne” = I did) / in"
+    ],
+    "آخر": [
+      "aakhir",
+      "at last; finally"
+    ],
+    "دَیر": [
+      "dair",
+      "temple (Persian word for a non-Muslim house of worship)"
+    ],
+    "حرم": [
+      "haram",
+      "sanctuary; the Kaaba, the mosque (“dair-o-haram” = temple and mosque)"
+    ],
+    "چھوڑا": [
+      "chhoṛa",
+      "left; abandoned"
+    ],
+    "کا": [
+      "ka",
+      "of"
+    ],
+    "وعظ": [
+      "waaz",
+      "sermon"
+    ],
+    "چھوڑے": [
+      "chhoṛe",
+      "left (pl. object: “chhoṛe tere fasaane” = left your tales)"
+    ],
+    "ترے": [
+      "tire",
+      "your (poetic form of “tere”)"
+    ],
+    "فسانے": [
+      "fasaane",
+      "tales; stories (pl.)"
+    ],
+    "پتھّر": [
+      "patthar",
+      "stone"
+    ],
+    "کی": [
+      "ki",
+      "of (f.)"
+    ],
+    "مُورتوں": [
+      "mooraton",
+      "statues; idols (pl. oblique)"
+    ],
+    "سمجھا": [
+      "samjha",
+      "believed; understood (“samjha hai” = have believed)"
+    ],
+    "ہے": [
+      "hai",
+      "is; has"
+    ],
+    "خاکِ": [
+      "khaak-e",
+      "dust; soil (of …) (“khaak-e-watan” = the soil of the homeland)"
+    ],
+    "وطن": [
+      "watan",
+      "homeland"
+    ],
+    "مجھ": [
+      "mujh",
+      "me (“mujh ko” = to me)"
+    ],
+    "ہر": [
+      "har",
+      "every"
+    ],
+    "ذرّہ": [
+      "zarra",
+      "particle; speck"
+    ],
+    "دیوتا": [
+      "devta",
+      "god; deity (Hindu)"
+    ],
+    "غیریت": [
+      "ghairiyat",
+      "estrangement; feeling of being strangers"
+    ],
+    "پردے": [
+      "parde",
+      "curtains; veils (pl.)"
+    ],
+    "اک": [
+      "ik",
+      "one (poetic form of “ek”) (“ik baar” = once)"
+    ],
+    "بار": [
+      "baar",
+      "time (“ik baar phir” = once again)"
+    ],
+    "پھر": [
+      "phir",
+      "again"
+    ],
+    "اُٹھا": [
+      "uṭha",
+      "lift (“uṭha dein” = let us lift)"
+    ],
+    "دیں": [
+      "dein",
+      "helper, “let us (do it)” (“uṭha dein”, “mila dein”, “miṭa dein”, “bana dein”, “pila dein”)"
+    ],
+    "بِچھڑوں": [
+      "bichhṛon",
+      "those who are separated (pl. oblique)"
+    ],
+    "مِلا": [
+      "mila",
+      "join; bring together (“mila dein” = let us reunite; “kalas mila dein” = let us make its pinnacle meet)"
+    ],
+    "نقشِ": [
+      "naqsh-e",
+      "mark; trace (of …)"
+    ],
+    "دُوئی": [
+      "dooi",
+      "duality; division (lit. two-ness)"
+    ],
+    "مٹا": [
+      "miṭa",
+      "erase (“miṭa dein” = let us erase)"
+    ],
+    "سُونی": [
+      "sooni",
+      "empty; deserted (f.)"
+    ],
+    "پڑی": [
+      "paṛi",
+      "lying (“sooni paṛi hui hai” = has lain deserted)"
+    ],
+    "ہوئی": [
+      "hui",
+      "(with “paṛi”: “paṛi hui hai” = is lying)"
+    ],
+    "مدّت": [
+      "muddat",
+      "a long time (“muddat se” = for ages)"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "بستی": [
+      "basti",
+      "settlement; village"
+    ],
+    "نیا": [
+      "naya",
+      "new"
+    ],
+    "شِوالا": [
+      "shiwaala",
+      "temple (lit. abode of Shiva)"
+    ],
+    "اس": [
+      "is",
+      "this (oblique); its (“is des mein” = in this land; “is ka” = its)"
+    ],
+    "دیس": [
+      "des",
+      "land; country"
+    ],
+    "بنا": [
+      "bana",
+      "build (“bana dein” = let us build)"
+    ],
+    "دنیا": [
+      "dunya",
+      "world"
+    ],
+    "تیرتھوں": [
+      "teerthon",
+      "places of pilgrimage (pl. oblique)"
+    ],
+    "اونچا": [
+      "ooncha",
+      "high"
+    ],
+    "اپنا": [
+      "apna",
+      "our own"
+    ],
+    "تیرتھ": [
+      "teerath",
+      "place of pilgrimage (Hindu)"
+    ],
+    "دامانِ": [
+      "daamaan-e",
+      "hem (of …) (poetic form of “daaman”)"
+    ],
+    "آسماں": [
+      "aasmaan",
+      "sky (poetic form of “aasmaan”)"
+    ],
+    "کلَس": [
+      "kalas",
+      "finial; pinnacle on top of a temple spire"
+    ],
+    "صبح": [
+      "subah",
+      "morning"
+    ],
+    "اُٹھ": [
+      "uṭh",
+      "rise (“uṭh ke” = having risen)"
+    ],
+    "گائیں": [
+      "gaaein",
+      "(let us) sing"
+    ],
+    "منتر": [
+      "mantar",
+      "mantras; sacred chants"
+    ],
+    "وہ": [
+      "woh",
+      "those"
+    ],
+    "مٹیھے": [
+      "meeṭhe",
+      "sweet (pl.) (“meeṭhe meeṭhe” = sweet, sweet; spelled this way on the source page, usually میٹھے)"
+    ],
+    "سارے": [
+      "saare",
+      "all"
+    ],
+    "پُجاریوں": [
+      "pujaariyon",
+      "worshippers; temple priests (pl. oblique)"
+    ],
+    "مے": [
+      "mai",
+      "wine"
+    ],
+    "پِیت": [
+      "peet",
+      "love (Hindi, a form of “preet”) (“mai peet ki” = the wine of love)"
+    ],
+    "پلا": [
+      "pila",
+      "give to drink (“pila dein” = let us give to drink)"
+    ],
+    "شکتی": [
+      "shakti",
+      "strength; power (Hindi)"
+    ],
+    "شانتی": [
+      "shaanti",
+      "peace (Hindi)"
+    ],
+    "بھگتوں": [
+      "bhagton",
+      "devotees (pl. oblique)"
+    ],
+    "گیت": [
+      "geet",
+      "song"
+    ],
+    "دھرتی": [
+      "dharti",
+      "earth; land"
+    ],
+    "باسیوں": [
+      "baasiyon",
+      "dwellers; inhabitants (pl. oblique)"
+    ],
+    "مُکتی": [
+      "mukti",
+      "salvation; liberation (Hindi)"
+    ],
+    "پریت": [
+      "preet",
+      "love (Hindi)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر نے دَیر و حرم کو کیوں چھوڑا؟",
+      "english": "Why did the poet leave temple and mosque?",
+      "options": [
+        {
+          "urdu": "اس کے پاس وقت نہیں تھا",
+          "english": "he had no time"
+        },
+        {
+          "urdu": "وہ ان کے جھگڑوں سے تنگ آ گیا تھا",
+          "english": "he was fed up with their quarrels"
+        },
+        {
+          "urdu": "وہ پردیس چلا گیا تھا",
+          "english": "he had gone abroad"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر کے لیے دیوتا کیا ہے؟",
+      "english": "What is a god (devta) for the poet?",
+      "options": [
+        {
+          "urdu": "پتھر کی مورتیں",
+          "english": "statues of stone"
+        },
+        {
+          "urdu": "آسمان کے ستارے",
+          "english": "the stars in the sky"
+        },
+        {
+          "urdu": "وطن کی مٹی کا ہر ذرہ",
+          "english": "every speck of the homeland’s soil"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "شاعر کے مطابق دھرتی کے باسیوں کی مُکتی کس میں ہے؟",
+      "english": "According to the poet, where does the salvation of the earth’s people lie?",
+      "options": [
+        {
+          "urdu": "پریت یعنی محبت میں",
+          "english": "in love (preet)"
+        },
+        {
+          "urdu": "دولت میں",
+          "english": "in wealth"
+        },
+        {
+          "urdu": "جنگ میں",
+          "english": "in war"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

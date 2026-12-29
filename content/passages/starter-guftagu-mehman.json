@@ -1,0 +1,336 @@
+{
+  "id": "starter-guftagu-mehman",
+  "title": {
+    "urdu": "مہمان کی آمد",
+    "english": "Conversation: A guest arrives"
+  },
+  "category": "starter",
+  "level": "medium",
+  "tags": [
+    "culture",
+    "society"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "A dialogue written for this app: a host welcomes a guest, offers tea and refuses to take no for an answer. Notice the formal, polite register: “tashreef laaiye / rakhiye” (please come in / sit down), “maaf kijiyega”, “zehmat na kijiye” (don’t trouble yourself) and “takalluf” (fuss, formality), plus the ritual of polite refusal.",
+  "sentences": [
+    {
+      "urdu": "میزبان: السلام علیکم، آئیے آئیے، تشریف لائیے!",
+      "english": "Host: Assalaam-o-alaikum, come in, come in, welcome!"
+    },
+    {
+      "urdu": "مہمان: وعلیکم السلام، معاف کیجیے گا، آنے میں ذرا دیر ہو گئی۔",
+      "english": "Guest: Wa-alaikum assalaam. Please excuse me, I’m a little late."
+    },
+    {
+      "urdu": "میزبان: ارے کوئی بات نہیں، تشریف رکھیے۔",
+      "english": "Host: Oh, not at all, please have a seat."
+    },
+    {
+      "urdu": "میزبان: یہ بتائیے، چائے پئیں گے یا کچھ ٹھنڈا؟",
+      "english": "Host: Tell me, will you have tea or something cold?"
+    },
+    {
+      "urdu": "مہمان: آپ زحمت نہ کیجیے، میں بس تھوڑی دیر کے لیے آیا ہوں۔",
+      "english": "Guest: Please don’t go to any trouble, I’ve only come for a short while."
+    },
+    {
+      "urdu": "میزبان: اس میں زحمت کی کیا بات ہے، چائے تو آپ کو پینی ہی پڑے گی۔",
+      "english": "Host: What trouble is there in that? You simply have to have some tea."
+    },
+    {
+      "urdu": "مہمان: اچھا، پھر صرف چائے، لیکن کوئی تکلف نہ کیجیے گا۔",
+      "english": "Guest: All right, just tea then, but please don’t make any fuss."
+    },
+    {
+      "urdu": "میزبان: سنائیے، گھر میں سب خیریت ہے؟",
+      "english": "Host: So tell me, is everyone well at home?"
+    },
+    {
+      "urdu": "مہمان: جی، اللہ کا شکر ہے، سب آپ کو سلام کہہ رہے تھے۔",
+      "english": "Guest: Yes, thank God; everyone sends you their regards."
+    },
+    {
+      "urdu": "میزبان: یہ سموسے تو ضرور چکھیے، گھر کے بنے ہوئے ہیں۔",
+      "english": "Host: Do try these samosas, they’re homemade."
+    },
+    {
+      "urdu": "مہمان: بس جی، بہت شکریہ، میں پہلے ہی کافی کھا چکا ہوں۔",
+      "english": "Guest: No more, thank you very much, I’ve already eaten plenty."
+    },
+    {
+      "urdu": "میزبان: ارے، آپ تو بالکل تکلف کر رہے ہیں!",
+      "english": "Host: Oh, you’re being far too formal!"
+    }
+  ],
+  "glossary": {
+    "میزبان": [
+      "mezbaan",
+      "host"
+    ],
+    "السلام": [
+      "assalaam",
+      "peace (“assalaam-o-alaikum” = peace be upon you, the standard greeting)"
+    ],
+    "علیکم": [
+      "alaikum",
+      "upon you (“assalaam-o-alaikum” / “wa-alaikum assalaam”)"
+    ],
+    "وعلیکم": [
+      "wa-alaikum",
+      "and upon you (“wa-alaikum assalaam” = and peace be upon you too, the reply to salaam)"
+    ],
+    "آئیے": [
+      "aaiye",
+      "come (polite) (“aaiye aaiye” = come in, come in)"
+    ],
+    "تشریف": [
+      "tashreef",
+      "honour; presence (polite: “tashreef laaiye” = please come in; “tashreef rakhiye” = please sit down)"
+    ],
+    "لائیے": [
+      "laaiye",
+      "bring (polite) (“tashreef laaiye” = welcome, please come in)"
+    ],
+    "مہمان": [
+      "mehmaan",
+      "guest"
+    ],
+    "معاف": [
+      "maaf",
+      "forgiven (“maaf kijiyega” = please excuse me)"
+    ],
+    "کیجیے": [
+      "kijiye",
+      "do (polite) (“zehmat na kijiye” = don’t trouble yourself)"
+    ],
+    "گا": [
+      "ga",
+      "will (with “kijiye”: extra-polite request, “maaf kijiyega” = please excuse me)"
+    ],
+    "آنے": [
+      "aane",
+      "coming (“aane mein” = in coming)"
+    ],
+    "ذرا": [
+      "zara",
+      "a little"
+    ],
+    "دیر": [
+      "der",
+      "delay; while (“der ho gayi” = it got late; “thoṛi der” = a short while)"
+    ],
+    "ارے": [
+      "are",
+      "oh!"
+    ],
+    "کوئی": [
+      "koi",
+      "any (“koi baat nahin” = never mind, not at all)"
+    ],
+    "رکھیے": [
+      "rakhiye",
+      "keep; put (polite) (“tashreef rakhiye” = please be seated)"
+    ],
+    "بتائیے": [
+      "bataaiye",
+      "tell (polite)"
+    ],
+    "چائے": [
+      "chaaye",
+      "tea"
+    ],
+    "پئیں": [
+      "piyein",
+      "drink (polite) (“piyein ge” = will you drink)"
+    ],
+    "گے": [
+      "ge",
+      "will (future marker, pl. / polite)"
+    ],
+    "یا": [
+      "ya",
+      "or"
+    ],
+    "ٹھنڈا": [
+      "ṭhanḍa",
+      "cold (“kuchh ṭhanḍa” = something cold, a cold drink)"
+    ],
+    "زحمت": [
+      "zehmat",
+      "trouble; bother (polite: “zehmat na kijiye” = please don’t trouble yourself)"
+    ],
+    "بس": [
+      "bas",
+      "just; enough (“bas ji” = that’s enough, thank you)"
+    ],
+    "تھوڑی": [
+      "thoṛi",
+      "a little (f.) (“thoṛi der” = a short while)"
+    ],
+    "آیا": [
+      "aaya",
+      "came (“aaya hoon” = have come)"
+    ],
+    "کیا": [
+      "kya",
+      "what (“zehmat ki kya baat hai” = what trouble is there?)"
+    ],
+    "پینی": [
+      "peeni",
+      "to drink (f., agreeing with “chaaye”) (“peeni hi paṛe gi” = will simply have to drink)"
+    ],
+    "پڑے": [
+      "paṛe",
+      "have to (“paṛe gi” = will have to)"
+    ],
+    "گی": [
+      "gi",
+      "will (f. future marker)"
+    ],
+    "اچھا": [
+      "achchha",
+      "all right"
+    ],
+    "صرف": [
+      "sirf",
+      "only; just"
+    ],
+    "تکلف": [
+      "takalluf",
+      "formality; fuss (“takalluf na kijiyega” = please don’t go to any trouble; “takalluf kar rahe hain” = you’re being too formal)"
+    ],
+    "سنائیے": [
+      "sunaaiye",
+      "tell (polite) (“sunaaiye” = so, tell me, how are things?)"
+    ],
+    "گھر": [
+      "ghar",
+      "home; house"
+    ],
+    "خیریت": [
+      "khairiyat",
+      "well-being (“sab khairiyat hai?” = is everyone well?)"
+    ],
+    "جی": [
+      "ji",
+      "yes; sir (polite) (“bas ji” = that’s enough, thanks)"
+    ],
+    "اللہ": [
+      "allaah",
+      "God (“allaah ka shukr hai” = thank God)"
+    ],
+    "شکر": [
+      "shukr",
+      "thanks; gratitude"
+    ],
+    "سلام": [
+      "salaam",
+      "greetings (“salaam keh rahe the” = were sending their regards)"
+    ],
+    "کہہ": [
+      "keh",
+      "say (“keh rahe the” = were saying)"
+    ],
+    "سموسے": [
+      "samose",
+      "samosas"
+    ],
+    "ضرور": [
+      "zaroor",
+      "definitely; do (“zaroor chakhiye” = do try)"
+    ],
+    "چکھیے": [
+      "chakhiye",
+      "taste (polite)"
+    ],
+    "بنے": [
+      "bane",
+      "made (pl.) (“ghar ke bane hue” = homemade)"
+    ],
+    "شکریہ": [
+      "shukriya",
+      "thank you"
+    ],
+    "پہلے": [
+      "pehle",
+      "before (“pehle hi” = already)"
+    ],
+    "کافی": [
+      "kaafi",
+      "quite a lot; plenty"
+    ],
+    "کھا": [
+      "khaa",
+      "eat (“kha chuka hoon” = have already eaten)"
+    ],
+    "چکا": [
+      "chuka",
+      "already (completed action) (“kha chuka hoon” = have eaten)"
+    ],
+    "بالکل": [
+      "bilkul",
+      "completely; really"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "مہمان نے شروع میں چائے سے کیوں انکار کیا؟",
+      "english": "Why did the guest decline tea at first?",
+      "options": [
+        {
+          "urdu": "وہ چائے نہیں پیتا",
+          "english": "He doesn’t drink tea"
+        },
+        {
+          "urdu": "وہ میزبان کو زحمت نہیں دینا چاہتا تھا",
+          "english": "He didn’t want to trouble the host"
+        },
+        {
+          "urdu": "چائے ٹھنڈی ہو گئی تھی",
+          "english": "The tea had gone cold"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "مہمان کے گھر والوں نے میزبان کے لیے کیا پیغام بھیجا؟",
+      "english": "What message did the guest’s family send the host?",
+      "options": [
+        {
+          "urdu": "معافی",
+          "english": "An apology"
+        },
+        {
+          "urdu": "دعوت",
+          "english": "An invitation"
+        },
+        {
+          "urdu": "سلام",
+          "english": "Their regards"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "میزبان کے مطابق سموسے کیسے ہیں؟",
+      "english": "What does the host say about the samosas?",
+      "options": [
+        {
+          "urdu": "گھر کے بنے ہوئے ہیں",
+          "english": "They are homemade"
+        },
+        {
+          "urdu": "بازار سے آئے ہیں",
+          "english": "They are from the market"
+        },
+        {
+          "urdu": "کل کے بچے ہوئے ہیں",
+          "english": "They are left over from yesterday"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

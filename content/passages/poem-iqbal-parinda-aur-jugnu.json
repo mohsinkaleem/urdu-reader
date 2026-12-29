@@ -1,0 +1,552 @@
+{
+  "id": "poem-iqbal-parinda-aur-jugnu",
+  "title": {
+    "urdu": "ایک پرندہ اور جگنو",
+    "english": "A Bird and a Firefly"
+  },
+  "category": "poetry",
+  "level": "medium",
+  "tags": [
+    "children",
+    "nature",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ایک پرندہ اور جگنو (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%A7%DB%8C%DA%A9_%D9%BE%D8%B1%D9%86%D8%AF%DB%81_%D8%A7%D9%88%D8%B1_%D8%AC%DA%AF%D9%86%D9%88",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "From the first part of Iqbal’s Bang-e-Dara (1924), among his poems for children: a songbird swoops down to eat a firefly, and the firefly argues that God gave each of them a different gift and the world needs both. This is the complete poem.",
+  "sentences": [
+    {
+      "urdu": "سرِ شام ایک مرغِ نغمہ پیرا",
+      "english": "At nightfall a songbird",
+      "verse": true
+    },
+    {
+      "urdu": "کسی ٹہنی پہ بیٹھا گا رہا تھا",
+      "english": "sat singing on some branch.",
+      "verse": true,
+      "explanation": {
+        "urdu": "شام کے وقت ایک گانے والا پرندہ کسی درخت کی ٹہنی پر بیٹھا گا رہا تھا۔",
+        "english": "In the evening a songbird sits on a branch, singing."
+      }
+    },
+    {
+      "urdu": "چمکتی چیز اک دیکھی زمیں پر",
+      "english": "It saw something shining on the ground;",
+      "verse": true
+    },
+    {
+      "urdu": "اُڑا طائر اُسے جُگنو سمجھ کر",
+      "english": "the bird flew down, taking it for a firefly.",
+      "verse": true,
+      "explanation": {
+        "urdu": "پرندے نے زمین پر ایک چمکتی ہوئی چیز دیکھی، سمجھ گیا کہ یہ جگنو ہے اور اسے کھانے کے لیے اس کی طرف اڑا۔",
+        "english": "The bird spots something glowing on the ground, realises it is a firefly, and swoops down to eat it."
+      }
+    },
+    {
+      "urdu": "کہا جُگنو نے او مرغِ نواریز!",
+      "english": "The firefly said, “O songbird,",
+      "verse": true
+    },
+    {
+      "urdu": "نہ کر بے کس پہ منقارِ ہوس تیز",
+      "english": "don’t sharpen your greedy beak on one who is helpless.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جگنو نے کہا: اے گانے والے پرندے! مجھ جیسے بے بس پر لالچ سے اپنی چونچ مت چلا۔",
+        "english": "The firefly pleads: O songbird, don’t turn your greedy beak on someone as helpless as me."
+      }
+    },
+    {
+      "urdu": "تجھے جس نے چہک، گُل کو مہک دی",
+      "english": "The One who gave you your chirping and the rose its scent —",
+      "verse": true
+    },
+    {
+      "urdu": "اُسی اللہ نے مجھ کو چمک دی",
+      "english": "that same God gave me my glow.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جس اللہ نے تجھے چہکنا اور پھول کو خوشبو دی، اسی اللہ نے مجھے چمک دی ہے۔",
+        "english": "The firefly argues that the same God who gave the bird its song and the flower its scent gave the firefly its glow."
+      }
+    },
+    {
+      "urdu": "لباسِ نور میں مستور ہوں میں",
+      "english": "I am wrapped in a garment of light;",
+      "verse": true
+    },
+    {
+      "urdu": "پتنگوں کے جہاں کا طُور ہوں میں",
+      "english": "I am the Mount Sinai of the world of moths.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میں روشنی کے لباس میں چھپا ہوا ہوں اور پتنگوں کی دنیا کے لیے کوہِ طور ہوں، یعنی ان کے لیے روشنی کا مرکز ہوں۔",
+        "english": "It is clothed in light and is, for the moths, like Mount Sinai, where Moses saw the divine light: the centre of their world."
+      }
+    },
+    {
+      "urdu": "چہک تیری بہشتِ گوش اگر ہے",
+      "english": "If your chirping is a paradise for the ear,",
+      "verse": true
+    },
+    {
+      "urdu": "چمک میری بھی فردوسِ نظر ہے",
+      "english": "my glow too is a paradise for the eye.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اگر تیری چہچہاہٹ کانوں کے لیے جنت ہے تو میری چمک بھی آنکھوں کے لیے جنت ہے۔",
+        "english": "If the bird’s song is heaven for the ears, the firefly’s glow is heaven for the eyes: each has its own gift."
+      }
+    },
+    {
+      "urdu": "پروں کو میرے قُدرت نے ضیا دی",
+      "english": "Nature gave light to my wings;",
+      "verse": true
+    },
+    {
+      "urdu": "تجھے اُس نے صدائے دل رُبا دی",
+      "english": "to you it gave a charming voice.",
+      "verse": true,
+      "explanation": {
+        "urdu": "قدرت نے میرے پروں کو روشنی دی اور تجھے دل کو لبھانے والی آواز دی۔",
+        "english": "Nature gave the firefly’s wings light and gave the bird a lovely voice."
+      }
+    },
+    {
+      "urdu": "تری منقار کو گانا سکھایا",
+      "english": "It taught your beak to sing",
+      "verse": true
+    },
+    {
+      "urdu": "مجھے گُلزار کی مشعل بنایا",
+      "english": "and made me the torch of the garden.",
+      "verse": true,
+      "explanation": {
+        "urdu": "قدرت نے تیری چونچ کو گانا سکھایا اور مجھے باغ کی مشعل بنا دیا۔",
+        "english": "The bird was taught to sing; the firefly was made a torch for the garden."
+      }
+    },
+    {
+      "urdu": "چمک بخشی مجھے، آواز تجھ کو",
+      "english": "It granted glow to me and voice to you;",
+      "verse": true
+    },
+    {
+      "urdu": "دیا ہے سوز مجھ کو، ساز تجھ کو",
+      "english": "it has given me the burning flame and you the music.",
+      "verse": true,
+      "explanation": {
+        "urdu": "مجھے چمک اور سوز ملا، تجھے آواز اور ساز ملا۔",
+        "english": "The firefly got glow and “sooz” (burning, also deep feeling); the bird got voice and “saaz” (music)."
+      }
+    },
+    {
+      "urdu": "مخالف ساز کا ہوتا نہیں سوز",
+      "english": "The flame is not the enemy of music;",
+      "verse": true
+    },
+    {
+      "urdu": "جہاں میں ساز کا ہے ہم نشیں سوز",
+      "english": "in this world the flame is music’s companion.",
+      "verse": true,
+      "explanation": {
+        "urdu": "سوز اور ساز ایک دوسرے کے دشمن نہیں بلکہ ساتھی ہیں۔ دنیا میں دونوں ساتھ ساتھ چلتے ہیں۔",
+        "english": "Burning feeling and music are not rivals but companions — a song needs passion, and passion finds its voice in song."
+      }
+    },
+    {
+      "urdu": "قیامِ بزمِ ہستی ہے انھی سے",
+      "english": "The gathering of existence stands on these two alone;",
+      "verse": true
+    },
+    {
+      "urdu": "ظہورِ اوج و پستی ہے انھی سے",
+      "english": "all heights and depths come into being through them.",
+      "verse": true,
+      "explanation": {
+        "urdu": "زندگی کی یہ محفل انھی دونوں سے قائم ہے اور دنیا کی ساری بلندی اور پستی انھی سے ظاہر ہوتی ہے۔",
+        "english": "The whole gathering of life rests on these two, and all its ups and downs come from them."
+      }
+    },
+    {
+      "urdu": "ہم آہنگی سے ہے محفل جہاں کی",
+      "english": "The world’s gathering exists through harmony;",
+      "verse": true
+    },
+    {
+      "urdu": "اسی سے ہے بہار اس بوستاں کی",
+      "english": "it is harmony alone that gives this garden its spring.”",
+      "verse": true,
+      "explanation": {
+        "urdu": "دنیا کی رونق آپس کے میل جول اور ہم آہنگی سے ہے، اور اسی سے اس باغ (دنیا) میں بہار ہے۔",
+        "english": "The moral: the world’s beauty comes from different beings living in harmony; that is what makes this garden — the world — bloom."
+      }
+    }
+  ],
+  "glossary": {
+    "سرِ": [
+      "sar-e",
+      "at the start of (“sar-e-shaam” = at nightfall)"
+    ],
+    "مرغِ": [
+      "murgh-e",
+      "bird (Persian) (“murgh-e-naghma-pera” = songbird)"
+    ],
+    "نغمہ": [
+      "naghma",
+      "song"
+    ],
+    "پیرا": [
+      "pera",
+      "making; composing (“naghma-pera” = singing)"
+    ],
+    "ٹہنی": [
+      "ṭehni",
+      "branch"
+    ],
+    "بیٹھا": [
+      "baiṭha",
+      "sitting (m.)"
+    ],
+    "گا": [
+      "ga",
+      "sing (“ga raha tha” = was singing)"
+    ],
+    "چمکتی": [
+      "chamakti",
+      "shining (f.)"
+    ],
+    "چیز": [
+      "cheez",
+      "thing"
+    ],
+    "اک": [
+      "ik",
+      "one; a (short form of “ek”)"
+    ],
+    "دیکھی": [
+      "dekhi",
+      "saw (f., agreeing with “cheez”)"
+    ],
+    "زمیں": [
+      "zameen",
+      "ground (poetic spelling of “zameen”)"
+    ],
+    "اڑا": [
+      "uṛa",
+      "flew (m.)"
+    ],
+    "طائر": [
+      "taair",
+      "bird (Arabic)"
+    ],
+    "اسے": [
+      "use",
+      "it; him"
+    ],
+    "جگنو": [
+      "jugnoo",
+      "firefly"
+    ],
+    "سمجھ": [
+      "samajh",
+      "understand (“samajh kar” = taking (it) to be)"
+    ],
+    "کہا": [
+      "kaha",
+      "said"
+    ],
+    "او": [
+      "o",
+      "O (calling out)"
+    ],
+    "نواریز": [
+      "nawa-rez",
+      "song-pouring (“murgh-e-nawa-rez” = songbird)"
+    ],
+    "بے": [
+      "be",
+      "without (“be-kas” = helpless)"
+    ],
+    "کس": [
+      "kas",
+      "person (Persian) (“be-kas” = helpless, friendless)"
+    ],
+    "منقارِ": [
+      "minqaar-e",
+      "beak of (“minqaar-e-hawas” = greedy beak)"
+    ],
+    "ہوس": [
+      "hawas",
+      "greed; craving"
+    ],
+    "تیز": [
+      "tez",
+      "sharp (“tez na kar” = don’t sharpen)"
+    ],
+    "تجھے": [
+      "tujhe",
+      "to you"
+    ],
+    "چہک": [
+      "chehak",
+      "chirping; birdsong"
+    ],
+    "مہک": [
+      "mehak",
+      "scent; fragrance"
+    ],
+    "دی": [
+      "di",
+      "gave (f.)"
+    ],
+    "اللہ": [
+      "allaah",
+      "God"
+    ],
+    "مجھ": [
+      "mujh",
+      "me (“mujh ko” = to me)"
+    ],
+    "چمک": [
+      "chamak",
+      "glow; shine"
+    ],
+    "لباسِ": [
+      "libaas-e",
+      "garment of (“libaas-e-noor” = garment of light)"
+    ],
+    "نور": [
+      "noor",
+      "light"
+    ],
+    "مستور": [
+      "mastoor",
+      "hidden; veiled"
+    ],
+    "پتنگوں": [
+      "patangon",
+      "moths (pl. oblique)"
+    ],
+    "جہاں": [
+      "jahaan",
+      "world"
+    ],
+    "طور": [
+      "toor",
+      "Mount Sinai (Toor), where Moses saw God’s light"
+    ],
+    "تیری": [
+      "teri",
+      "your (f.)"
+    ],
+    "بہشتِ": [
+      "bahisht-e",
+      "paradise of (“bahisht-e-gosh” = paradise for the ear)"
+    ],
+    "گوش": [
+      "gosh",
+      "ear (Persian)"
+    ],
+    "فردوسِ": [
+      "firdaus-e",
+      "paradise of (“firdaus-e-nazar” = paradise for the eye)"
+    ],
+    "نظر": [
+      "nazar",
+      "sight; eye"
+    ],
+    "پروں": [
+      "paron",
+      "wings (pl. oblique)"
+    ],
+    "قدرت": [
+      "qudrat",
+      "nature; divine power"
+    ],
+    "ضیا": [
+      "ziya",
+      "light; radiance"
+    ],
+    "صدائے": [
+      "sada-e",
+      "voice (“sada-e-dil-ruba” = a charming voice)"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "ربا": [
+      "ruba",
+      "stealing (“dil-ruba” = charming, heart-stealing)"
+    ],
+    "تری": [
+      "tiri",
+      "your (poetic form of “teri”)"
+    ],
+    "منقار": [
+      "minqaar",
+      "beak"
+    ],
+    "گانا": [
+      "gaana",
+      "to sing"
+    ],
+    "سکھایا": [
+      "sikhaaya",
+      "taught"
+    ],
+    "گلزار": [
+      "gulzaar",
+      "garden; flower bed"
+    ],
+    "مشعل": [
+      "mashal",
+      "torch"
+    ],
+    "بنایا": [
+      "banaaya",
+      "made"
+    ],
+    "بخشی": [
+      "bakhshi",
+      "granted (f.)"
+    ],
+    "آواز": [
+      "aawaaz",
+      "voice"
+    ],
+    "تجھ": [
+      "tujh",
+      "you (“tujh ko” = to you)"
+    ],
+    "سوز": [
+      "soz",
+      "burning; inner fire (also deep feeling)"
+    ],
+    "ساز": [
+      "saaz",
+      "musical instrument; music"
+    ],
+    "مخالف": [
+      "mukhaalif",
+      "opposed; enemy"
+    ],
+    "ہم": [
+      "ham",
+      "fellow; co- (“ham-nasheen” = companion; “ham-aahangi” = harmony)"
+    ],
+    "نشیں": [
+      "nasheen",
+      "sitting (“ham-nasheen” = companion)"
+    ],
+    "قیامِ": [
+      "qiyaam-e",
+      "standing; endurance of"
+    ],
+    "بزمِ": [
+      "bazm-e",
+      "gathering of (“bazm-e-hasti” = the gathering of existence, i.e. life)"
+    ],
+    "ہستی": [
+      "hasti",
+      "existence; being"
+    ],
+    "انھی": [
+      "unhi",
+      "these very (two) (“unhi se” = from these alone)"
+    ],
+    "ظہورِ": [
+      "zuhoor-e",
+      "appearance; manifestation of"
+    ],
+    "اوج": [
+      "auj",
+      "height; peak"
+    ],
+    "پستی": [
+      "pasti",
+      "lowness; depth"
+    ],
+    "آہنگی": [
+      "aahangi",
+      "accord (“ham-aahangi” = harmony)"
+    ],
+    "بہار": [
+      "bahaar",
+      "spring; bloom"
+    ],
+    "بوستاں": [
+      "bostaan",
+      "garden"
+    ],
+    "اُسی": [
+      "usi",
+      "that very; the same"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "پرندہ جگنو کی طرف کیوں اڑا؟",
+      "english": "Why did the bird fly towards the firefly?",
+      "options": [
+        {
+          "urdu": "اس سے دوستی کرنے کے لیے",
+          "english": "to make friends with it"
+        },
+        {
+          "urdu": "اسے کھانے کے لیے",
+          "english": "to eat it"
+        },
+        {
+          "urdu": "اس سے راستہ پوچھنے کے لیے",
+          "english": "to ask it the way"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "جگنو کے مطابق پرندے کو چہک اور جگنو کو چمک کس نے دی؟",
+      "english": "According to the firefly, who gave the bird its song and the firefly its glow?",
+      "options": [
+        {
+          "urdu": "اللہ نے",
+          "english": "God"
+        },
+        {
+          "urdu": "سورج نے",
+          "english": "the sun"
+        },
+        {
+          "urdu": "باغ کے مالی نے",
+          "english": "the gardener"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "نظم کا آخری سبق کیا ہے؟",
+      "english": "What is the final lesson of the poem?",
+      "options": [
+        {
+          "urdu": "طاقتور ہمیشہ جیتتا ہے",
+          "english": "the strong always win"
+        },
+        {
+          "urdu": "گانا روشنی سے بہتر ہے",
+          "english": "song is better than light"
+        },
+        {
+          "urdu": "دنیا کی رونق ہم آہنگی سے ہے",
+          "english": "the world’s beauty comes from harmony"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

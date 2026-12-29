@@ -1,0 +1,538 @@
+{
+  "id": "poem-iqbal-ek-aarzoo-2",
+  "title": {
+    "urdu": "ایک آرزو",
+    "english": "A Wish"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "nature",
+    "philosophy",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ایک آرزو (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%A7%DB%8C%DA%A9_%D8%A2%D8%B1%D8%B2%D9%88",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "The second half of Iqbal’s “A Wish” from Bang-e-Dara (1924): the dream hut becomes a light for lost travellers, and the poet hopes his cries in the silence will wake the world. Part 2 of 2 (couplets 11–20).",
+  "series": {
+    "id": "poem-iqbal-ek-aarzoo",
+    "title": "A Wish",
+    "part": 2,
+    "of": 2
+  },
+  "sentences": [
+    {
+      "urdu": "آغوش میں زمیں کی سویا ہُوا ہو سبزہ",
+      "english": "May the grass lie asleep in the lap of the earth,",
+      "verse": true
+    },
+    {
+      "urdu": "پھِر پھِر کے جھاڑیوں میں پانی چمک رہا ہو",
+      "english": "and the water sparkle as it winds this way and that through the bushes.",
+      "verse": true,
+      "explanation": {
+        "urdu": "سبزہ زمین کی گود میں سویا ہوا لگے اور پانی جھاڑیوں کے بیچ گھوم گھوم کر چمک رہا ہو۔",
+        "english": "The grass seems to sleep in the earth’s lap, while water glints as it winds among the bushes."
+      }
+    },
+    {
+      "urdu": "پانی کو چھُو رہی ہو جھُک جھُک کے گُل کی ٹہنی",
+      "english": "May the branch of a flowering bush bend again and again to touch the water,",
+      "verse": true
+    },
+    {
+      "urdu": "جیسے حَسین کوئی آئینہ دیکھتا ہو",
+      "english": "as if some beauty were gazing into a mirror.",
+      "verse": true,
+      "explanation": {
+        "urdu": "پھولوں کی ٹہنی جھک جھک کر پانی کو چھو رہی ہو، جیسے کوئی حسین شخص آئینے میں اپنا چہرہ دیکھ رہا ہو۔",
+        "english": "A flowering branch dips towards the water like a beautiful person bending over a mirror to admire their reflection."
+      }
+    },
+    {
+      "urdu": "مہندی لگائے سورج جب شام کی دُلھن کو",
+      "english": "When the sun puts henna on the bride of evening,",
+      "verse": true
+    },
+    {
+      "urdu": "سُرخی لیے سنہری ہر پھُول کی قبا ہو",
+      "english": "may every flower’s robe turn golden, tinged with red.",
+      "verse": true,
+      "explanation": {
+        "urdu": "سورج ڈوبتے وقت آسمان سرخ ہو جاتا ہے، جیسے سورج شام کی دلہن کو مہندی لگا رہا ہو۔ اس وقت ہر پھول کا لباس سرخی مائل سنہرا ہو جائے۔",
+        "english": "At sunset the red sky is pictured as the sun putting henna on evening, a bride; in that light every flower looks golden-red."
+      }
+    },
+    {
+      "urdu": "راتوں کو چلنے والے رہ جائیں تھک کے جس دم",
+      "english": "When those who travel by night stop, worn out,",
+      "verse": true
+    },
+    {
+      "urdu": "اُمّید اُن کی میرا ٹُوٹا ہوا دِیا ہو",
+      "english": "may my broken little lamp be their hope.",
+      "verse": true,
+      "explanation": {
+        "urdu": "رات کو سفر کرنے والے جب تھک کر رک جائیں تو میری جھونپڑی کا ٹوٹا پھوٹا دیا ان کے لیے امید کی روشنی بنے۔",
+        "english": "When night travellers stop, exhausted, the faint lamp of his hut should give them hope."
+      }
+    },
+    {
+      "urdu": "بجلی چمک کے اُن کو کُٹیا مری دکھا دے",
+      "english": "May lightning flash and show them my hut",
+      "verse": true
+    },
+    {
+      "urdu": "جب آسماں پہ ہر سُو بادل گھِرا ہوا ہو",
+      "english": "when clouds have gathered on every side of the sky.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جب آسمان پر ہر طرف بادل چھائے ہوں اور اندھیرا ہو تو بجلی چمک کر ان مسافروں کو میری کٹیا کا راستہ دکھا دے۔",
+        "english": "On cloudy, pitch-dark nights, a flash of lightning should reveal his hut to those travellers."
+      }
+    },
+    {
+      "urdu": "پچھلے پہر کی کوئل، وہ صبح کی مؤذِّن",
+      "english": "The koel of the last watch of night, that muezzin of the dawn —",
+      "verse": true
+    },
+    {
+      "urdu": "مَیں اُس کا ہم نوا ہوں، وہ میری ہم نوا ہو",
+      "english": "may I sing along with her, and she with me.",
+      "verse": true,
+      "explanation": {
+        "urdu": "رات کے آخری پہر میں کوئل کی کوک گویا صبح کی اذان ہے۔ میں اس کے ساتھ گاؤں اور وہ میرے ساتھ گائے۔",
+        "english": "The koel singing before dawn is like a muezzin calling the morning prayer; he wants to sing along with her as her companion."
+      }
+    },
+    {
+      "urdu": "کانوں پہ ہو نہ میرے دَیر وحرم کا احساں",
+      "english": "May my ears owe no favour to temple or mosque;",
+      "verse": true
+    },
+    {
+      "urdu": "روزن ہی جھونپڑی کا مجھ کو سحر نما ہو",
+      "english": "may the chink in my hut alone show me the dawn.",
+      "verse": true,
+      "explanation": {
+        "urdu": "مجھے صبح ہونے کی خبر مندر کی گھنٹی یا مسجد کی اذان سے نہ ملے، بلکہ جھونپڑی کے سوراخ سے آنے والی روشنی ہی مجھے صبح کا پتا دے۔",
+        "english": "He wants no favour from temple bells or mosque calls; light through a hole in his hut should be enough to tell him dawn has come."
+      }
+    },
+    {
+      "urdu": "پھُولوں کو آئے جس دم شبنم وضو کرانے",
+      "english": "When the dew comes to give the flowers their ablution,",
+      "verse": true
+    },
+    {
+      "urdu": "رونا مرا وضو ہو، نالہ مری دُعا ہو",
+      "english": "may my weeping be my ablution, and my lament my prayer.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جب صبح کی شبنم پھولوں کو وضو کرائے تو میرے آنسو میرا وضو ہوں اور میری فریاد میری دعا ہو۔",
+        "english": "As the dawn dew washes the flowers, his tears should be his ablution and his heartfelt cry his prayer."
+      }
+    },
+    {
+      "urdu": "اس خامشی میں جائیں اتنے بلند نالے",
+      "english": "May my cries rise so high in this silence",
+      "verse": true
+    },
+    {
+      "urdu": "تاروں کے قافلے کو میری صدا درا ہو",
+      "english": "that my voice becomes the caravan bell for the caravan of stars.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اس خاموشی میں میری فریاد اتنی بلند ہو کہ ستاروں کے قافلے کے لیے میری آواز گھنٹی کا کام دے۔",
+        "english": "His cry should rise so high in the silence that it rings like the caravan bell guiding the caravan of stars. (“Bang-e-Dara”, the caravan bell, is also the title of the book this poem is from.)"
+      }
+    },
+    {
+      "urdu": "ہر دردمند دل کو رونا مرا رُلا دے",
+      "english": "May my weeping make every feeling heart weep;",
+      "verse": true
+    },
+    {
+      "urdu": "بے ہوش جو پڑے ہیں، شاید انھیں جگا دے",
+      "english": "perhaps it will wake those who lie senseless.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میرا رونا ہر درد رکھنے والے دل کو رلا دے اور شاید ان لوگوں کو بھی جگا دے جو غفلت کی نیند سو رہے ہیں۔",
+        "english": "The poem ends with a purpose: his weeping should move every sensitive heart and perhaps wake those who lie unconscious — people asleep to what matters."
+      }
+    }
+  ],
+  "glossary": {
+    "آغوش": [
+      "aaghosh",
+      "embrace; lap"
+    ],
+    "زمیں": [
+      "zameen",
+      "earth (poetic spelling of “zameen”)"
+    ],
+    "سویا": [
+      "soya",
+      "asleep (“soya hua” = sleeping)"
+    ],
+    "سبزہ": [
+      "sabza",
+      "grass; greenery"
+    ],
+    "پھِر": [
+      "phir",
+      "turning (“phir phir ke” = winding this way and that)"
+    ],
+    "جھاڑیوں": [
+      "jhaaṛiyon",
+      "bushes (pl. oblique)"
+    ],
+    "پانی": [
+      "paani",
+      "water"
+    ],
+    "چمک": [
+      "chamak",
+      "shine (“chamak raha ho” = be sparkling)"
+    ],
+    "چھو": [
+      "chhoo",
+      "touch (“chhoo rahi ho” = be touching)"
+    ],
+    "جھک": [
+      "jhuk",
+      "bend (“jhuk jhuk ke” = bending again and again)"
+    ],
+    "ٹہنی": [
+      "ṭehni",
+      "branch"
+    ],
+    "جیسے": [
+      "jaise",
+      "as if; just as"
+    ],
+    "حسین": [
+      "haseen",
+      "a beauty; beautiful person"
+    ],
+    "آئینہ": [
+      "aaina",
+      "mirror"
+    ],
+    "دیکھتا": [
+      "dekhta",
+      "looks at (m.)"
+    ],
+    "لگائے": [
+      "lagaaye",
+      "applies (“mehndi lagaaye” = puts henna on)"
+    ],
+    "سورج": [
+      "sooraj",
+      "sun"
+    ],
+    "دلھن": [
+      "dulhan",
+      "bride"
+    ],
+    "سرخی": [
+      "surkhi",
+      "redness"
+    ],
+    "سنہری": [
+      "sunehri",
+      "golden"
+    ],
+    "پھول": [
+      "phool",
+      "flower"
+    ],
+    "قبا": [
+      "qaba",
+      "robe; gown"
+    ],
+    "راتوں": [
+      "raaton",
+      "nights (“raaton ko” = at night)"
+    ],
+    "چلنے": [
+      "chalne",
+      "travelling; walking (oblique) (“chalne waale” = travellers)"
+    ],
+    "رہ": [
+      "reh",
+      "remain (“reh jaayen” = are left stranded)"
+    ],
+    "جائیں": [
+      "jaayen",
+      "go (subjunctive) (“reh jaayen” = are left stranded)"
+    ],
+    "تھک": [
+      "thak",
+      "tire (“thak ke” = worn out)"
+    ],
+    "دم": [
+      "dam",
+      "moment (“jis dam” = when)"
+    ],
+    "ٹوٹا": [
+      "ṭooṭa",
+      "broken (“ṭooṭa hua” = broken)"
+    ],
+    "دِیا": [
+      "diya",
+      "oil lamp"
+    ],
+    "کٹیا": [
+      "kuṭiya",
+      "hut; cottage"
+    ],
+    "مری": [
+      "miri",
+      "my (poetic form of “meri”)"
+    ],
+    "دکھا": [
+      "dikha",
+      "show (“dikha de” = may it show)"
+    ],
+    "دے": [
+      "de",
+      "give (after a verb: completes the action for someone)"
+    ],
+    "آسماں": [
+      "aasmaan",
+      "sky (poetic spelling)"
+    ],
+    "سو": [
+      "soo",
+      "direction; side (“har soo” = on every side)"
+    ],
+    "بادل": [
+      "baadal",
+      "cloud(s)"
+    ],
+    "گھرا": [
+      "ghira",
+      "gathered round (“ghira hua ho” = be massed)"
+    ],
+    "پچھلے": [
+      "pichhle",
+      "last; latter (“pichhle pehar” = the last watch of the night, before dawn)"
+    ],
+    "پہر": [
+      "pehar",
+      "watch (a three-hour part of the day or night)"
+    ],
+    "کوئل": [
+      "koyal",
+      "koel (the Asian cuckoo, which sings before dawn)"
+    ],
+    "مؤذن": [
+      "muazzin",
+      "muezzin, one who gives the call to prayer (here f.)"
+    ],
+    "ہم": [
+      "ham",
+      "fellow; co- (“ham-nawa” = singing together)"
+    ],
+    "نوا": [
+      "nawa",
+      "voice; song (“ham-nawa” = companion in song)"
+    ],
+    "کانوں": [
+      "kaanon",
+      "ears (pl. oblique)"
+    ],
+    "دیر": [
+      "dair",
+      "temple (“dair-o-haram” = temple and mosque)"
+    ],
+    "وحرم": [
+      "o-haram",
+      "and the sanctuary (the Kaaba; a mosque) (“dair-o-haram” = temple and mosque)"
+    ],
+    "احساں": [
+      "ehsaan",
+      "favour; obligation (poetic spelling)"
+    ],
+    "روزن": [
+      "rauzan",
+      "small opening; chink"
+    ],
+    "جھونپڑی": [
+      "jhonpṛi",
+      "hut"
+    ],
+    "مجھ": [
+      "mujh",
+      "me (“mujh ko” = to me)"
+    ],
+    "نما": [
+      "numa",
+      "showing (“sehar-numa” = that shows the dawn)"
+    ],
+    "پھولوں": [
+      "phoolon",
+      "flowers (pl. oblique)"
+    ],
+    "آئے": [
+      "aaye",
+      "comes (subjunctive)"
+    ],
+    "شبنم": [
+      "shabnam",
+      "dew"
+    ],
+    "وضو": [
+      "wuzu",
+      "ablution before prayer"
+    ],
+    "کرانے": [
+      "karaane",
+      "to have (someone) do (“wuzu karaane” = to give ablution)"
+    ],
+    "رونا": [
+      "rona",
+      "weeping"
+    ],
+    "مرا": [
+      "mira",
+      "my (poetic form of “mera”)"
+    ],
+    "نالہ": [
+      "naala",
+      "lament; cry"
+    ],
+    "خامشی": [
+      "khaamshi",
+      "silence (poetic form of “khaamoshi”)"
+    ],
+    "اتنے": [
+      "itne",
+      "so (many; much) (pl.)"
+    ],
+    "بلند": [
+      "buland",
+      "high; loud"
+    ],
+    "نالے": [
+      "naale",
+      "cries; laments (pl.)"
+    ],
+    "تاروں": [
+      "taaron",
+      "stars (pl. oblique)"
+    ],
+    "قافلے": [
+      "qaafile",
+      "caravan (oblique)"
+    ],
+    "صدا": [
+      "sada",
+      "voice; call"
+    ],
+    "درا": [
+      "dara",
+      "caravan bell"
+    ],
+    "دردمند": [
+      "dardmand",
+      "compassionate; feeling others’ pain"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "رلا": [
+      "rula",
+      "make weep (“rula de” = may it make weep)"
+    ],
+    "بے": [
+      "be",
+      "without (“be-hosh” = senseless)"
+    ],
+    "ہوش": [
+      "hosh",
+      "consciousness (“be-hosh” = unconscious)"
+    ],
+    "پڑے": [
+      "paṛe",
+      "lying"
+    ],
+    "شاید": [
+      "shaayad",
+      "perhaps"
+    ],
+    "انھیں": [
+      "unhein",
+      "them"
+    ],
+    "جگا": [
+      "jaga",
+      "wake (“jaga de” = may it wake)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر کا ٹوٹا ہوا دیا کن کے کام آئے؟",
+      "english": "Whom should the poet’s broken lamp help?",
+      "options": [
+        {
+          "urdu": "شہر کے امیر لوگوں کے",
+          "english": "the rich people of the city"
+        },
+        {
+          "urdu": "رات کو سفر کرنے والے تھکے ہوئے مسافروں کے",
+          "english": "tired travellers on the road at night"
+        },
+        {
+          "urdu": "باغ کے پھولوں کے",
+          "english": "the flowers of the garden"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر صبح ہونے کا پتا کس سے لینا چاہتا ہے؟",
+      "english": "How does the poet want to learn that morning has come?",
+      "options": [
+        {
+          "urdu": "مسجد کی اذان سے",
+          "english": "from the call to prayer at the mosque"
+        },
+        {
+          "urdu": "مندر کی گھنٹی سے",
+          "english": "from the temple bell"
+        },
+        {
+          "urdu": "جھونپڑی کے روزن سے آتی روشنی سے",
+          "english": "from the light coming through the chink in his hut"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "آخری شعر میں شاعر کی کیا خواہش ہے؟",
+      "english": "What is the poet’s wish in the last couplet?",
+      "options": [
+        {
+          "urdu": "کہ اس کا رونا سوئے ہوئے لوگوں کو جگا دے",
+          "english": "that his weeping should wake those who are asleep"
+        },
+        {
+          "urdu": "کہ وہ واپس شہر کی محفلوں میں جائے",
+          "english": "that he should return to the gatherings of the city"
+        },
+        {
+          "urdu": "کہ وہ ہمیشہ خاموش رہے",
+          "english": "that he should stay silent forever"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

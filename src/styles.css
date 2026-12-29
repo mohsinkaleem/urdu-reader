@@ -250,6 +250,26 @@ main { padding: 32px 24px 120px; }
   font-size: 0.9rem;
 }
 
+.backup {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 28px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.backup h2 { font-size: 1.05rem; margin: 0; }
+.backup p.muted { margin: 4px 0 0; font-size: 0.88rem; }
+.backup-actions { display: flex; flex-wrap: wrap; gap: 8px; flex: none; }
+.backup-error { margin: 8px 0 0; color: var(--again); font-size: 0.88rem; }
+@media (max-width: 720px) {
+  .backup { flex-direction: column; align-items: stretch; }
+  .backup-actions .btn { flex: 1 1 auto; }
+}
+
 /* ---------- page headers ---------- */
 .page-head { margin-bottom: 20px; }
 .page-urdu { font-size: 2rem; color: var(--gold); margin: 0; line-height: 2; }

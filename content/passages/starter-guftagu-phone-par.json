@@ -1,0 +1,311 @@
+{
+  "id": "starter-guftagu-phone-par",
+  "title": {
+    "urdu": "فون پر بات",
+    "english": "Conversation: Weekend plans on the phone"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "A dialogue written for this app: two friends on the phone planning their Sunday. Notice the casual register between friends: “yaar”, “tum sunaao” (and you?), “achchha baaba” (OK, OK), and goodbyes like “milte hain” and “allaah haafiz”.",
+  "sentences": [
+    {
+      "urdu": "علی: ہیلو احمد، کیا حال ہے یار؟",
+      "english": "Ali: Hello, Ahmed, how are you, mate?"
+    },
+    {
+      "urdu": "احمد: ارے علی، میں ٹھیک ہوں، تم سناؤ؟",
+      "english": "Ahmed: Hey, Ali, I’m fine, what about you?"
+    },
+    {
+      "urdu": "علی: سب ٹھیک ہے۔",
+      "english": "Ali: All good."
+    },
+    {
+      "urdu": "علی: یہ بتاؤ، اس اتوار کا کیا پروگرام ہے؟",
+      "english": "Ali: Tell me, what are your plans for this Sunday?"
+    },
+    {
+      "urdu": "احمد: کچھ خاص نہیں، کیوں، کوئی پلان ہے؟",
+      "english": "Ahmed: Nothing special. Why, have you got something in mind?"
+    },
+    {
+      "urdu": "علی: میں سوچ رہا تھا کہ صبح کرکٹ کھیلیں، پھر کہیں باہر ناشتہ کریں۔",
+      "english": "Ali: I was thinking we could play cricket in the morning, then go out somewhere for breakfast."
+    },
+    {
+      "urdu": "احمد: زبردست، میں عمران کو بھی بول دیتا ہوں۔",
+      "english": "Ahmed: Great, I’ll tell Imran too."
+    },
+    {
+      "urdu": "علی: ٹھیک ہے، سات بجے گراؤنڈ پہنچ جانا۔",
+      "english": "Ali: OK, be at the ground at seven."
+    },
+    {
+      "urdu": "احمد: سات بجے؟",
+      "english": "Ahmed: Seven?"
+    },
+    {
+      "urdu": "احمد: یار، اتوار کو اتنی صبح کون اٹھتا ہے!",
+      "english": "Ahmed: Mate, who gets up that early on a Sunday!"
+    },
+    {
+      "urdu": "علی: اچھا بابا، آٹھ بجے سہی، لیکن دیر مت کرنا۔",
+      "english": "Ali: OK, OK, eight o’clock then, but don’t be late."
+    },
+    {
+      "urdu": "احمد: پکا وعدہ، چلو پھر اتوار کو ملتے ہیں، اللہ حافظ۔",
+      "english": "Ahmed: I promise. Right then, see you on Sunday, bye."
+    }
+  ],
+  "glossary": {
+    "علی": [
+      "ali",
+      "Ali (a name)"
+    ],
+    "ہیلو": [
+      "hailo",
+      "hello (on the phone)"
+    ],
+    "احمد": [
+      "ahmad",
+      "Ahmed (a name)"
+    ],
+    "کیا": [
+      "kya",
+      "what (“kya haal hai?” = how are you?)"
+    ],
+    "حال": [
+      "haal",
+      "state; condition (“kya haal hai?” = how are you?)"
+    ],
+    "یار": [
+      "yaar",
+      "mate; buddy (informal, between close friends)"
+    ],
+    "ارے": [
+      "are",
+      "hey; oh"
+    ],
+    "ٹھیک": [
+      "ṭheek",
+      "fine; OK (“ṭheek hai” = all right)"
+    ],
+    "تم": [
+      "tum",
+      "you (familiar)"
+    ],
+    "سناؤ": [
+      "sunaao",
+      "tell (“tum sunaao” = and how about you?)"
+    ],
+    "بتاؤ": [
+      "bataao",
+      "tell (“yeh bataao” = tell me)"
+    ],
+    "اتوار": [
+      "itwaar",
+      "Sunday"
+    ],
+    "پروگرام": [
+      "prograam",
+      "plan (from English “programme”)"
+    ],
+    "خاص": [
+      "khaas",
+      "special (“kuchh khaas nahin” = nothing much)"
+    ],
+    "پلان": [
+      "plaan",
+      "plan (from English)"
+    ],
+    "سوچ": [
+      "soch",
+      "think (“soch raha tha” = was thinking)"
+    ],
+    "کرکٹ": [
+      "krikeṭ",
+      "cricket"
+    ],
+    "کھیلیں": [
+      "khelein",
+      "(we) play; let’s play"
+    ],
+    "کہیں": [
+      "kaheen",
+      "somewhere"
+    ],
+    "باہر": [
+      "baahar",
+      "out; outside"
+    ],
+    "کریں": [
+      "karein",
+      "(we) have; let’s do (“naashta karein” = have breakfast)"
+    ],
+    "زبردست": [
+      "zabardast",
+      "great!; excellent"
+    ],
+    "عمران": [
+      "imraan",
+      "Imran (a name)"
+    ],
+    "بول": [
+      "bol",
+      "say; tell (“bol deta hoon” = I’ll tell him)"
+    ],
+    "دیتا": [
+      "deta",
+      "give, as a helper (“bol deta hoon” = I’ll let him know)"
+    ],
+    "سات": [
+      "saat",
+      "seven"
+    ],
+    "بجے": [
+      "baje",
+      "o’clock (“saat baje” = at seven)"
+    ],
+    "گراؤنڈ": [
+      "graaunḍ",
+      "ground; playing field (from English)"
+    ],
+    "پہنچ": [
+      "pahunch",
+      "reach (“pahunch jaana” = make sure you get there)"
+    ],
+    "جانا": [
+      "jaana",
+      "to go, as a helper (infinitive as an instruction: “pahunch jaana” = be there)"
+    ],
+    "اتنی": [
+      "itni",
+      "so; this much (f.) (“itni subah” = so early in the morning)"
+    ],
+    "کون": [
+      "kaun",
+      "who"
+    ],
+    "اٹھتا": [
+      "uṭhta",
+      "gets up"
+    ],
+    "اچھا": [
+      "achchha",
+      "OK"
+    ],
+    "بابا": [
+      "baaba",
+      "(“achchha baaba” = OK, OK, fine — playful giving in)"
+    ],
+    "آٹھ": [
+      "aaṭh",
+      "eight"
+    ],
+    "سہی": [
+      "sahi",
+      "then; so be it (“aaṭh baje sahi” = eight o’clock, then)"
+    ],
+    "دیر": [
+      "der",
+      "delay (“der mat karna” = don’t be late)"
+    ],
+    "مت": [
+      "mat",
+      "don’t"
+    ],
+    "کرنا": [
+      "karna",
+      "to do (infinitive as an instruction: “mat karna” = don’t)"
+    ],
+    "پکا": [
+      "pakka",
+      "firm; certain (“pakka waada” = definite promise)"
+    ],
+    "وعدہ": [
+      "waada",
+      "promise"
+    ],
+    "چلو": [
+      "chalo",
+      "right; OK then"
+    ],
+    "ملتے": [
+      "milte",
+      "meet (“milte hain” = see you)"
+    ],
+    "اللہ": [
+      "allaah",
+      "God (“allaah haafiz” = goodbye)"
+    ],
+    "حافظ": [
+      "haafiz",
+      "protector (“allaah haafiz” = goodbye; lit. God be your protector)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "علی اتوار کو کیا کرنا چاہتا ہے؟",
+      "english": "What does Ali want to do on Sunday?",
+      "options": [
+        {
+          "urdu": "فلم دیکھنا",
+          "english": "Watch a film"
+        },
+        {
+          "urdu": "کرکٹ کھیلنا اور باہر ناشتہ کرنا",
+          "english": "Play cricket and have breakfast out"
+        },
+        {
+          "urdu": "نانی کے گھر جانا",
+          "english": "Go to Nani’s house"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "احمد کو سات بجے پر کیا اعتراض تھا؟",
+      "english": "What was Ahmed’s objection to seven o’clock?",
+      "options": [
+        {
+          "urdu": "اتوار کو اتنی صبح کوئی نہیں اٹھتا",
+          "english": "Nobody gets up that early on a Sunday"
+        },
+        {
+          "urdu": "اس کے پاس گاڑی نہیں ہے",
+          "english": "He doesn’t have a car"
+        },
+        {
+          "urdu": "گراؤنڈ بہت دور ہے",
+          "english": "The ground is too far"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "آخر میں کتنے بجے کا وقت طے ہوا؟",
+      "english": "What time did they finally agree on?",
+      "options": [
+        {
+          "urdu": "چھ بجے",
+          "english": "Six o’clock"
+        },
+        {
+          "urdu": "سات بجے",
+          "english": "Seven o’clock"
+        },
+        {
+          "urdu": "آٹھ بجے",
+          "english": "Eight o’clock"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

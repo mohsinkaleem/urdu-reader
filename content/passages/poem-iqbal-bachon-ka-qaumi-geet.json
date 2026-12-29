@@ -1,0 +1,468 @@
+{
+  "id": "poem-iqbal-bachon-ka-qaumi-geet",
+  "title": {
+    "urdu": "ہندوستانی بچوں کا قومی گیت",
+    "english": "National Song of Indian Children"
+  },
+  "category": "poetry",
+  "level": "medium",
+  "tags": [
+    "homeland",
+    "children",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ہندوستانی بچوں کا قومی گیت (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%DB%81%D9%86%D8%AF%D9%88%D8%B3%D8%AA%D8%A7%D9%86%DB%8C_%D8%A8%DA%86%D9%88%DA%BA_%DA%A9%D8%A7_%D9%82%D9%88%D9%85%DB%8C_%DA%AF%DB%8C%D8%AA",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "A song Iqbal wrote for the children of India, collected in Bang-e-Dara (1924). Each stanza lists a glory of the land — its saints, its learning, its wealth, its legends — and ends with the refrain “that is my homeland”. This is the complete poem.",
+  "sentences": [
+    {
+      "urdu": "چشتیؒ نے جس زمیں میں پیغامِ حق سُنایا",
+      "english": "The land where Chishti proclaimed the message of Truth,",
+      "verse": true
+    },
+    {
+      "urdu": "نانک نے جس چمن میں وحدت کا گیت گایا",
+      "english": "the garden where Nanak sang the song of God’s oneness,",
+      "verse": true,
+      "explanation": {
+        "urdu": "جس زمین پر خواجہ معین الدین چشتیؒ نے حق کا پیغام سنایا اور جس باغ میں گرو نانک نے خدا کی وحدت کا گیت گایا۔",
+        "english": "India is the land where the Sufi saint Khwaja Moinuddin Chishti preached the truth and Guru Nanak, founder of Sikhism, sang of the oneness of God."
+      }
+    },
+    {
+      "urdu": "تاتاریوں نے جس کو اپنا وطن بنایا",
+      "english": "the land the Tatars made their own homeland,",
+      "verse": true
+    },
+    {
+      "urdu": "جس نے حجازیوں سے دشتِ عرب چھُڑایا",
+      "english": "the land that drew the people of Hijaz away from the Arabian desert —",
+      "verse": true
+    },
+    {
+      "urdu": "میرا وطن وہی ہے، میرا وطن وہی ہے",
+      "english": "That is my homeland, that is my homeland.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تاتاریوں (یعنی مغلوں) نے اسے اپنا وطن بنا لیا اور عرب لوگ بھی اپنا ریگستان چھوڑ کر یہاں آ بسے۔ یہی میرا وطن ہے۔",
+        "english": "Central Asian conquerors (the Mughals, of Turkic-Mongol descent) made it home, and Arabs left their desert to settle here. That land is my homeland."
+      }
+    },
+    {
+      "urdu": "یُونانیوں کو جس نے حیران کر دیا تھا",
+      "english": "The land that had amazed the Greeks,",
+      "verse": true
+    },
+    {
+      "urdu": "سارے جہاں کو جس نے علم و ہُنر دیا تھا",
+      "english": "that had given knowledge and skill to the whole world,",
+      "verse": true,
+      "explanation": {
+        "urdu": "ہندوستان نے یونانیوں کو حیران کر دیا تھا اور ساری دنیا کو علم اور ہنر دیا تھا۔",
+        "english": "Ancient India astonished the Greeks (who came with Alexander) and gave knowledge and skills to the world."
+      }
+    },
+    {
+      "urdu": "مٹّی کو جس کی حق نے زر کا اثر دیا تھا",
+      "english": "whose soil God had blessed with the power of gold,",
+      "verse": true
+    },
+    {
+      "urdu": "تُرکوں کا جس نے دامن ہیروں سے بھر دیا تھا",
+      "english": "that had filled the laps of the Turks with diamonds —",
+      "verse": true
+    },
+    {
+      "urdu": "میرا وطن وہی ہے، میرا وطن وہی ہے",
+      "english": "That is my homeland, that is my homeland.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اللہ نے اس کی مٹی کو سونے جیسا بنا دیا تھا، اور اس نے ترکوں (یعنی یہاں حملہ کرنے والے بادشاہوں) کا دامن ہیروں سے بھر دیا تھا۔ یہی میرا وطن ہے۔",
+        "english": "Its soil was as precious as gold, and it filled the laps of the Turks — the Turkic invaders and rulers — with diamonds. That land is my homeland."
+      }
+    },
+    {
+      "urdu": "ٹُوٹے تھے جو ستارے فارس کے آسماں سے",
+      "english": "The stars that had fallen from the sky of Persia",
+      "verse": true
+    },
+    {
+      "urdu": "پھر تاب دے کے جس نے چمکائے کہکشاں سے",
+      "english": "it gave new brilliance and made them shine like the Milky Way;",
+      "verse": true,
+      "explanation": {
+        "urdu": "فارس (ایران) کے جو عالم اور شاعر اپنے ملک میں بے قدر ہو گئے تھے، ہندوستان نے انھیں نئی عزت دی اور وہ یہاں ستاروں کی طرح چمکے۔",
+        "english": "Scholars and poets of Persia who had lost their place at home — “fallen stars” — found new glory in India and shone like the Milky Way."
+      }
+    },
+    {
+      "urdu": "وحدت کی لَے سُنی تھی دنیا نے جس مکاں سے",
+      "english": "the place from which the world had heard the melody of oneness,",
+      "verse": true
+    },
+    {
+      "urdu": "میرِ عربؐ کو آئی ٹھنڈی ہوا جہاں سے",
+      "english": "the land from which a cool breeze came to the Leader of Arabia ﷺ —",
+      "verse": true
+    },
+    {
+      "urdu": "میرا وطن وہی ہے، میرا وطن وہی ہے",
+      "english": "That is my homeland, that is my homeland.",
+      "verse": true,
+      "explanation": {
+        "urdu": "یہاں سے دنیا نے خدا کی وحدت کا نغمہ سنا، اور ایک روایت کے مطابق رسول اللہ ﷺ نے فرمایا کہ مجھے ہند کی طرف سے ٹھنڈی ہوا آتی ہے۔ یہی میرا وطن ہے۔",
+        "english": "From here the world heard the song of God’s oneness; and according to a tradition the Prophet said he felt a cool breeze coming from India. That land is my homeland."
+      }
+    },
+    {
+      "urdu": "بندے کلیم جس کے، پربت جہاں کے سِینا",
+      "english": "The land whose people are like Moses and whose mountains are like Sinai,",
+      "verse": true
+    },
+    {
+      "urdu": "نوحِؑ نبی کا آ کر ٹھہرا جہاں سفینا",
+      "english": "where the ark of the Prophet Noah came to rest,",
+      "verse": true,
+      "explanation": {
+        "urdu": "اس کے لوگ حضرت موسیٰؑ کی طرح خدا سے باتیں کرنے والے ہیں اور اس کے پہاڑ کوہِ سینا جیسے ہیں۔ ایک روایت کے مطابق حضرت نوحؑ کی کشتی یہیں آ کر ٹھہری تھی۔",
+        "english": "Its people are like Moses (“Kaleem”, the one who spoke with God) and its mountains like Sinai; Iqbal also draws on a legend that Noah’s ark came to rest here."
+      }
+    },
+    {
+      "urdu": "رفعت ہے جس زمیں کی بام فلک کا زینا",
+      "english": "the land whose height is a stairway to the roof of the sky,",
+      "verse": true
+    },
+    {
+      "urdu": "جنّت کی زندگی ہے جس کی فضا میں جینا",
+      "english": "where to live in its air is to live the life of paradise —",
+      "verse": true
+    },
+    {
+      "urdu": "میرا وطن وہی ہے، میرا وطن وہی ہے",
+      "english": "That is my homeland, that is my homeland.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اس زمین کی بلندی (ہمالیہ) آسمان کی چھت تک پہنچنے کی سیڑھی ہے اور اس کی فضا میں جینا جنت کی زندگی جیسا ہے۔ یہی میرا وطن ہے۔",
+        "english": "Its heights — the Himalayas — are a stairway to heaven, and living in its air is like living in paradise. That land is my homeland."
+      }
+    }
+  ],
+  "glossary": {
+    "چشتیؒ": [
+      "chishti",
+      "Chishti: Khwaja Moinuddin Chishti, the Sufi saint of Ajmer (ؒ = “may God have mercy on him”)"
+    ],
+    "زمیں": [
+      "zameen",
+      "land (poetic spelling of “zameen”)"
+    ],
+    "پیغامِ": [
+      "paighaam-e",
+      "message of (“paighaam-e-haq” = message of truth)"
+    ],
+    "حق": [
+      "haq",
+      "truth; God (“paighaam-e-haq” = message of truth; “haq ne” = God)"
+    ],
+    "سنایا": [
+      "sunaaya",
+      "proclaimed; made heard"
+    ],
+    "نانک": [
+      "naanak",
+      "Guru Nanak, founder of Sikhism"
+    ],
+    "وحدت": [
+      "wahdat",
+      "oneness (of God)"
+    ],
+    "گیت": [
+      "geet",
+      "song"
+    ],
+    "گایا": [
+      "gaaya",
+      "sang"
+    ],
+    "تاتاریوں": [
+      "taataariyon",
+      "Tatars (pl. oblique): Central Asian peoples; here the Mughals’ ancestors"
+    ],
+    "اپنا": [
+      "apna",
+      "their own"
+    ],
+    "وطن": [
+      "watan",
+      "homeland"
+    ],
+    "بنایا": [
+      "banaaya",
+      "made"
+    ],
+    "حجازیوں": [
+      "hijaaziyon",
+      "people of Hijaz, in Arabia (pl. oblique)"
+    ],
+    "عرب": [
+      "arab",
+      "Arabia"
+    ],
+    "چھڑایا": [
+      "chhuṛaaya",
+      "made (them) leave"
+    ],
+    "وہی": [
+      "wohi",
+      "that very one"
+    ],
+    "یونانیوں": [
+      "yoonaaniyon",
+      "Greeks (pl. oblique)"
+    ],
+    "حیران": [
+      "hairaan",
+      "amazed (“hairaan kar dena” = to astonish)"
+    ],
+    "سارے": [
+      "saare",
+      "whole"
+    ],
+    "جہاں": [
+      "jahaan",
+      "world"
+    ],
+    "علم": [
+      "ilm",
+      "knowledge"
+    ],
+    "مٹی": [
+      "miṭṭi",
+      "soil"
+    ],
+    "زر": [
+      "zar",
+      "gold"
+    ],
+    "اثر": [
+      "asar",
+      "effect; property"
+    ],
+    "ترکوں": [
+      "turkon",
+      "Turks (pl. oblique)"
+    ],
+    "ہیروں": [
+      "heeron",
+      "diamonds (pl. oblique)"
+    ],
+    "بھر": [
+      "bhar",
+      "fill (“bhar diya tha” = had filled)"
+    ],
+    "ٹوٹے": [
+      "ṭooṭe",
+      "fallen; broken (pl.)"
+    ],
+    "ستارے": [
+      "sitaare",
+      "stars"
+    ],
+    "فارس": [
+      "faaras",
+      "Persia"
+    ],
+    "آسماں": [
+      "aasmaan",
+      "sky (poetic spelling)"
+    ],
+    "تاب": [
+      "taab",
+      "brilliance; lustre (“taab de ke” = giving new brilliance)"
+    ],
+    "دے": [
+      "de",
+      "give (“de ke” = giving)"
+    ],
+    "چمکائے": [
+      "chamkaaye",
+      "made shine (pl.)"
+    ],
+    "کہکشاں": [
+      "kahkashaan",
+      "Milky Way (“kahkashaan se” = like the Milky Way)"
+    ],
+    "لَے": [
+      "lai",
+      "melody; tune"
+    ],
+    "سنی": [
+      "suni",
+      "heard (f.)"
+    ],
+    "دنیا": [
+      "duniya",
+      "world"
+    ],
+    "مکاں": [
+      "makaan",
+      "place; abode"
+    ],
+    "میرِ": [
+      "meer-e",
+      "leader of (“Meer-e-Arab” = Leader of Arabia, the Prophet ﷺ)"
+    ],
+    "عربؐ": [
+      "arab",
+      "Arabia (ؐ = “peace be upon him”, marking the Prophet)"
+    ],
+    "آئی": [
+      "aayi",
+      "came (f.)"
+    ],
+    "ٹھنڈی": [
+      "ṭhanḍi",
+      "cool (f.)"
+    ],
+    "ہوا": [
+      "hawa",
+      "breeze; air"
+    ],
+    "بندے": [
+      "bande",
+      "people; servants (of God)"
+    ],
+    "کلیم": [
+      "kaleem",
+      "one who spoke with God, a title of Moses"
+    ],
+    "پربت": [
+      "parbat",
+      "mountain(s)"
+    ],
+    "سینا": [
+      "seena",
+      "Sinai"
+    ],
+    "نوحِؑ": [
+      "nooh-e",
+      "Noah (“Nooh-e-nabi” = the Prophet Noah; ؑ = “peace be upon him”)"
+    ],
+    "نبی": [
+      "nabi",
+      "prophet"
+    ],
+    "آ": [
+      "aa",
+      "come (“aa kar” = having come)"
+    ],
+    "ٹھہرا": [
+      "ṭhehra",
+      "came to rest; stopped"
+    ],
+    "سفینا": [
+      "safeena",
+      "ship; ark"
+    ],
+    "رفعت": [
+      "rifat",
+      "height; loftiness"
+    ],
+    "بام": [
+      "baam",
+      "roof (“baam-e-falak” = the roof of the sky)"
+    ],
+    "فلک": [
+      "falak",
+      "sky; heavens"
+    ],
+    "زینا": [
+      "zeena",
+      "stairway; ladder"
+    ],
+    "زندگی": [
+      "zindagi",
+      "life"
+    ],
+    "فضا": [
+      "fiza",
+      "air; atmosphere"
+    ],
+    "جینا": [
+      "jeena",
+      "living; to live"
+    ],
+    "دشتِ": [
+      "dasht-e",
+      "desert of (“dasht-e-Arab” = the Arabian desert)"
+    ],
+    "دامن": [
+      "daaman",
+      "lap (“daaman bharna” = to fill someone’s lap, i.e. make them rich)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر کے مطابق نانک نے اس چمن میں کس چیز کا گیت گایا؟",
+      "english": "According to the poet, what did Nanak sing of in this garden?",
+      "options": [
+        {
+          "urdu": "جنگ اور فتح کا",
+          "english": "war and victory"
+        },
+        {
+          "urdu": "خدا کی وحدت کا",
+          "english": "the oneness of God"
+        },
+        {
+          "urdu": "بہار کے موسم کا",
+          "english": "the spring season"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر کہتا ہے کہ ہندوستان نے ترکوں کا دامن کس چیز سے بھر دیا تھا؟",
+      "english": "The poet says India filled the laps of the Turks with what?",
+      "options": [
+        {
+          "urdu": "ہیروں سے",
+          "english": "diamonds"
+        },
+        {
+          "urdu": "کتابوں سے",
+          "english": "books"
+        },
+        {
+          "urdu": "پھولوں سے",
+          "english": "flowers"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "آخری بند میں جنت کی زندگی کس چیز کو کہا گیا ہے؟",
+      "english": "In the last stanza, what is called a life of paradise?",
+      "options": [
+        {
+          "urdu": "سمندر پار جانے کو",
+          "english": "going overseas"
+        },
+        {
+          "urdu": "بادشاہ بننے کو",
+          "english": "becoming a king"
+        },
+        {
+          "urdu": "اس وطن کی فضا میں جینے کو",
+          "english": "living in the air of this homeland"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

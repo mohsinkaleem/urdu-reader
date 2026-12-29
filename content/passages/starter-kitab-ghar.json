@@ -1,0 +1,348 @@
+{
+  "id": "starter-kitab-ghar",
+  "title": {
+    "urdu": "کتاب گھر",
+    "english": "The library"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "language",
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "An everyday story written for this app: a first visit to the neighbourhood library, becoming a member and borrowing a book.",
+  "sentences": [
+    {
+      "urdu": "ہمارے محلے میں ایک چھوٹی سی لائبریری ہے جسے سب کتاب گھر کہتے ہیں۔",
+      "english": "There is a small library in our neighbourhood that everyone calls Kitab Ghar, the book house."
+    },
+    {
+      "urdu": "کل میں پہلی بار وہاں گیا۔",
+      "english": "Yesterday I went there for the first time."
+    },
+    {
+      "urdu": "اندر بالکل خاموشی تھی اور لوگ چپ چاپ بیٹھے پڑھ رہے تھے۔",
+      "english": "Inside it was completely quiet, and people were sitting reading in silence."
+    },
+    {
+      "urdu": "الماریوں میں اردو اور انگریزی کی ہزاروں کتابیں رکھی تھیں۔",
+      "english": "Thousands of Urdu and English books stood on the shelves."
+    },
+    {
+      "urdu": "میں نے لائبریرین سے پوچھا کہ کیا میں کوئی کتاب گھر لے جا سکتا ہوں۔",
+      "english": "I asked the librarian whether I could take a book home."
+    },
+    {
+      "urdu": "انہوں نے بتایا کہ اس کے لیے پہلے ممبر بننا پڑے گا۔",
+      "english": "She explained that for that I would first have to become a member."
+    },
+    {
+      "urdu": "میں نے ایک فارم بھرا اور مجھے فوراً ایک کارڈ مل گیا۔",
+      "english": "I filled in a form and got a card straight away."
+    },
+    {
+      "urdu": "پھر میں نے بچوں والے حصے سے کہانیوں کی ایک کتاب چنی۔",
+      "english": "Then I picked a book of stories from the children's section."
+    },
+    {
+      "urdu": "لائبریرین نے کہا کہ یہ کتاب دو ہفتے میں واپس کرنی ہے۔",
+      "english": "The librarian said that the book had to be returned within two weeks."
+    },
+    {
+      "urdu": "میں نے گھر آ کر اسی رات آدھی کتاب پڑھ ڈالی!",
+      "english": "I came home and read half the book that very night!"
+    }
+  ],
+  "glossary": {
+    "ہمارے": [
+      "hamaare",
+      "our (oblique)"
+    ],
+    "محلے": [
+      "mohalle",
+      "neighbourhood (oblique)"
+    ],
+    "چھوٹی": [
+      "chhoṭi",
+      "small (f.)"
+    ],
+    "سی": [
+      "si",
+      "(“chhoṭi si” = quite small, little)"
+    ],
+    "لائبریری": [
+      "laaibreri",
+      "library"
+    ],
+    "جسے": [
+      "jise",
+      "which (object) (“jise ... kehte hain” = which ... call)"
+    ],
+    "کتاب": [
+      "kitaab",
+      "book (“kitaab ghar” = book house, i.e. library)"
+    ],
+    "گھر": [
+      "ghar",
+      "house; home"
+    ],
+    "کہتے": [
+      "kehte",
+      "call; say (pl.)"
+    ],
+    "کل": [
+      "kal",
+      "yesterday"
+    ],
+    "پہلی": [
+      "pehli",
+      "first (f.) (“pehli baar” = for the first time)"
+    ],
+    "بار": [
+      "baar",
+      "time"
+    ],
+    "وہاں": [
+      "wahaan",
+      "there"
+    ],
+    "اندر": [
+      "andar",
+      "inside"
+    ],
+    "بالکل": [
+      "bilkul",
+      "completely"
+    ],
+    "خاموشی": [
+      "khaamoshi",
+      "silence"
+    ],
+    "لوگ": [
+      "log",
+      "people"
+    ],
+    "چپ": [
+      "chup",
+      "silent (“chup chaap” = quietly, in silence)"
+    ],
+    "چاپ": [
+      "chaap",
+      "(“chup chaap” = quietly, in silence)"
+    ],
+    "بیٹھے": [
+      "baiṭhe",
+      "sitting (pl.)"
+    ],
+    "پڑھ": [
+      "paṛh",
+      "read (“paṛh rahe the” = were reading)"
+    ],
+    "الماریوں": [
+      "almaariyon",
+      "shelves; bookcases (pl. oblique)"
+    ],
+    "اردو": [
+      "urdu",
+      "Urdu"
+    ],
+    "انگریزی": [
+      "angrezi",
+      "English"
+    ],
+    "ہزاروں": [
+      "hazaaron",
+      "thousands (of)"
+    ],
+    "کتابیں": [
+      "kitaabein",
+      "books"
+    ],
+    "رکھی": [
+      "rakhi",
+      "kept; placed (f.)"
+    ],
+    "تھیں": [
+      "theen",
+      "were (f. pl.)"
+    ],
+    "لائبریرین": [
+      "laaibreriyan",
+      "librarian"
+    ],
+    "پوچھا": [
+      "poochha",
+      "asked"
+    ],
+    "کیا": [
+      "kya",
+      "whether (question marker)"
+    ],
+    "لے": [
+      "le",
+      "take (“le ja sakta hoon” = can take away)"
+    ],
+    "جا": [
+      "ja",
+      "go (“le jaana” = to take away)"
+    ],
+    "سکتا": [
+      "sakta",
+      "can; be able (m.)"
+    ],
+    "بتایا": [
+      "bataaya",
+      "told; explained"
+    ],
+    "پہلے": [
+      "pehle",
+      "first"
+    ],
+    "ممبر": [
+      "membar",
+      "member"
+    ],
+    "بننا": [
+      "banna",
+      "to become"
+    ],
+    "پڑے": [
+      "paṛe",
+      "have to (“banna paṛe ga” = will have to become)"
+    ],
+    "گا": [
+      "ga",
+      "will (m.)"
+    ],
+    "فارم": [
+      "faarm",
+      "form"
+    ],
+    "بھرا": [
+      "bhara",
+      "filled in"
+    ],
+    "فوراً": [
+      "fauran",
+      "straight away"
+    ],
+    "کارڈ": [
+      "kaarḍ",
+      "card"
+    ],
+    "مل": [
+      "mil",
+      "get (“mil gaya” = got, was given)"
+    ],
+    "بچوں": [
+      "bachchon",
+      "children (pl. oblique) (“bachchon waale hisse” = the children's section)"
+    ],
+    "حصے": [
+      "hisse",
+      "section; part (oblique)"
+    ],
+    "کہانیوں": [
+      "kahaaniyon",
+      "stories (pl. oblique)"
+    ],
+    "چنی": [
+      "chuni",
+      "chose (f.)"
+    ],
+    "کہا": [
+      "kaha",
+      "said"
+    ],
+    "ہفتے": [
+      "hafte",
+      "weeks (“do hafte mein” = within two weeks)"
+    ],
+    "واپس": [
+      "waapas",
+      "back (“waapas karna” = to return)"
+    ],
+    "کرنی": [
+      "karni",
+      "to be done (f.) (“waapas karni hai” = has to be returned)"
+    ],
+    "آ": [
+      "aa",
+      "come (“ghar aa kar” = after coming home)"
+    ],
+    "رات": [
+      "raat",
+      "night"
+    ],
+    "آدھی": [
+      "aadhi",
+      "half (f.)"
+    ],
+    "ڈالی": [
+      "ḍaali",
+      "(finished off, f.) (“paṛh ḍaali” = read through, got through)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "کتاب گھر کہاں ہے؟",
+      "english": "Where is Kitab Ghar?",
+      "options": [
+        {
+          "urdu": "اسکول میں",
+          "english": "At school"
+        },
+        {
+          "urdu": "محلے میں",
+          "english": "In the neighbourhood"
+        },
+        {
+          "urdu": "شہر سے باہر",
+          "english": "Outside the city"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "کتاب گھر لے جانے کے لیے کیا کرنا پڑا؟",
+      "english": "What did the narrator have to do to take a book home?",
+      "options": [
+        {
+          "urdu": "ممبر بننا پڑا",
+          "english": "Become a member"
+        },
+        {
+          "urdu": "پیسے دینے پڑے",
+          "english": "Pay money"
+        },
+        {
+          "urdu": "ابو کو ساتھ لانا پڑا",
+          "english": "Bring Dad along"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "کتاب کب تک واپس کرنی ہے؟",
+      "english": "By when does the book have to be returned?",
+      "options": [
+        {
+          "urdu": "ایک مہینے میں",
+          "english": "Within a month"
+        },
+        {
+          "urdu": "ایک ہفتے میں",
+          "english": "Within a week"
+        },
+        {
+          "urdu": "دو ہفتے میں",
+          "english": "Within two weeks"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

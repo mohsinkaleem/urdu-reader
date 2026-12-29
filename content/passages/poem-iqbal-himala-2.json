@@ -1,0 +1,714 @@
+{
+  "id": "poem-iqbal-himala-2",
+  "title": {
+    "urdu": "ہمالہ",
+    "english": "Himala"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "nature",
+    "homeland",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ہمالہ (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%DB%81%D9%85%D8%A7%D9%84%DB%81",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "Part 2 of 2 of “Himala” (lines 25–48), the opening poem of Bang-e-Dara (1924): the poet turns from the mountain itself to the life on its slopes — buds, streams, waterfalls and evening light — and ends by asking the Himalaya to tell the story of humanity’s earliest, simpler days.",
+  "series": {
+    "id": "poem-iqbal-himala",
+    "title": "Himala",
+    "part": 2,
+    "of": 2
+  },
+  "sentences": [
+    {
+      "urdu": "جُنبشِ موجِ نسیمِ صبح گہوارہ بنی",
+      "english": "The swaying wave of the morning breeze has become a cradle;",
+      "verse": true
+    },
+    {
+      "urdu": "جھُومتی ہے نشّۂ ہستی میں ہر گُل کی کلی",
+      "english": "every flower’s bud sways, drunk on the intoxication of being.",
+      "verse": true,
+      "explanation": {
+        "urdu": "صبح کی ہلکی ہوا کی لہریں جھولے کی طرح ہیں، اور ہر پھول کی کلی زندگی کے نشے میں جھوم رہی ہے۔",
+        "english": "The gentle morning breeze rocks the flower buds like a cradle, and each bud sways as if drunk on the joy of being alive."
+      }
+    },
+    {
+      "urdu": "یوں زبانِ برگ سے گویا ہے اس کی خامشی",
+      "english": "Thus its silence speaks through the tongue of the leaf:",
+      "verse": true
+    },
+    {
+      "urdu": "دستِ گُلچیں کی جھٹک مَیں نے نہیں دیکھی کبھی",
+      "english": "“I have never felt the jerk of the flower-picker’s hand.",
+      "verse": true,
+      "explanation": {
+        "urdu": "کلی کی خاموشی پتے کی زبان سے یہ کہتی ہے کہ مجھے کبھی کسی پھول توڑنے والے کے ہاتھ نے نہیں چھیڑا۔",
+        "english": "The bud cannot speak, but its leaf, shaped like a tongue, speaks for it: here in the untouched mountains no one has ever plucked it."
+      }
+    },
+    {
+      "urdu": "کہہ رہی ہے میری خاموشی ہی افسانہ مرا",
+      "english": "My very silence is telling my story;",
+      "verse": true
+    },
+    {
+      "urdu": "کُنجِ خلوت خانۂ قُدرت ہے کاشانہ مرا",
+      "english": "my home is a corner of Nature’s house of solitude.”",
+      "verse": true,
+      "explanation": {
+        "urdu": "میری خاموشی ہی میری کہانی سنا رہی ہے۔ میرا گھر قدرت کے تنہائی والے گھر کا ایک گوشہ ہے جہاں کوئی انسان نہیں آتا۔",
+        "english": "The bud continues: its silence tells its whole story, because it lives in a hidden corner of Nature, far from people."
+      }
+    },
+    {
+      "urdu": "آتی ہے ندّی فرازِ کوہ سے گاتی ہوئی",
+      "english": "The stream comes singing down from the mountain heights,",
+      "verse": true
+    },
+    {
+      "urdu": "کوثر و تسنیم کی موجوں کو شرماتی ہوئی",
+      "english": "putting to shame the waves of Kausar and Tasneem,",
+      "verse": true,
+      "explanation": {
+        "urdu": "پہاڑ کی بلندی سے ندی گاتی ہوئی آتی ہے۔ اس کا پانی اتنا صاف ہے کہ جنت کی نہروں کوثر اور تسنیم کی لہریں بھی اس کے سامنے شرما جاتی ہیں۔",
+        "english": "Kausar and Tasneem are rivers of Paradise in Islamic tradition. The mountain stream is so pure and sweet that it puts them to shame."
+      }
+    },
+    {
+      "urdu": "آئنہ سا شاہدِ قُدرت کو دِکھلاتی ہوئی",
+      "english": "holding up a kind of mirror to Nature, the beloved,",
+      "verse": true
+    },
+    {
+      "urdu": "سنگِ رہ سے گاہ بچتی گاہ ٹکراتی ہوئی",
+      "english": "now avoiding the stones in its path, now crashing into them.",
+      "verse": true,
+      "explanation": {
+        "urdu": "ندی قدرت کے حسین چہرے کو آئینہ دکھاتی ہے، اور راستے کے پتھروں سے کبھی بچ کر نکلتی ہے اور کبھی ان سے ٹکراتی ہے۔",
+        "english": "“Shaahid” is the beloved: the clear water is a mirror in which Nature, like a beautiful beloved, sees her face. The stream winds round some rocks and dashes against others."
+      }
+    },
+    {
+      "urdu": "چھیڑتی جا اس عراقِ دل نشیں کے ساز کو",
+      "english": "Keep playing the instrument of this heart-pleasing Iraq melody;",
+      "verse": true
+    },
+    {
+      "urdu": "اے مُسافر دل سمجھتا ہے تری آواز کو",
+      "english": "O traveller, the heart understands your voice.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے مسافر ندی! اپنا یہ دل کو بھانے والا گیت گاتی جا، کیونکہ دل تیری آواز کو سمجھتا ہے۔",
+        "english": "“Iraq” is the name of a mode in Persian music. The poet calls the stream a traveller and asks it to keep singing, because the heart understands its song."
+      }
+    },
+    {
+      "urdu": "لیلیِ شب کھولتی ہے آ کے جب زُلفِ رسا",
+      "english": "When Laila-of-the-night comes and loosens her long tresses,",
+      "verse": true
+    },
+    {
+      "urdu": "دامنِ دل کھینچتی ہے آبشاروں کی صدا",
+      "english": "the sound of the waterfalls tugs at the hem of the heart.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جب رات لیلیٰ کی طرح آ کر اپنے لمبے کالے بال کھول دیتی ہے یعنی اندھیرا پھیل جاتا ہے، تو آبشاروں کی آواز دل کو اپنی طرف کھینچتی ہے۔",
+        "english": "Night is pictured as Laila, the dark-haired beloved of the Laila–Majnun legend, letting down her long hair as darkness spreads. Then the sound of the waterfalls draws the heart towards it."
+      }
+    },
+    {
+      "urdu": "وہ خموشی شام کی جس پر تکلّم ہو فدا",
+      "english": "That silence of evening, for which speech itself would give its life;",
+      "verse": true
+    },
+    {
+      "urdu": "وہ درختوں پر تفکّر کا سماں چھایا ہُوا",
+      "english": "that air of deep thought spread over the trees;",
+      "verse": true,
+      "explanation": {
+        "urdu": "شام کی ایسی خاموشی کہ بولنا بھی اس پر قربان ہو جائے، اور درختوں پر ایسا منظر جیسے وہ گہری سوچ میں ڈوبے ہوں۔",
+        "english": "The evening silence is so beautiful that speech itself would sacrifice itself for it, and the still trees look lost in thought."
+      }
+    },
+    {
+      "urdu": "کانپتا پھرتا ہے کیا رنگِ شفَق کُہسار پر",
+      "english": "how the colour of twilight goes trembling over the mountains!",
+      "verse": true
+    },
+    {
+      "urdu": "خوشنما لگتا ہے یہ غازہ ترے رُخسار پر",
+      "english": "How lovely this rouge looks upon your cheek.",
+      "verse": true,
+      "explanation": {
+        "urdu": "شام کی سرخی پہاڑوں پر لرزتی پھرتی ہے۔ یہ سرخی تیرے گالوں پر غازے کی طرح بہت خوبصورت لگتی ہے۔",
+        "english": "The red glow of sunset flickers over the mountains, and the poet compares it to rouge on the mountain’s cheek."
+      }
+    },
+    {
+      "urdu": "اے ہمالہ! داستاں اُس وقت کی کوئی سُنا",
+      "english": "O Himalaya! Tell us some tale of that time",
+      "verse": true
+    },
+    {
+      "urdu": "مسکنِ آبائے انساں جب بنا دامن ترا",
+      "english": "when your foothills became the dwelling of mankind’s forefathers.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے ہمالہ! ہمیں اس زمانے کی کہانی سنا جب انسانوں کے باپ دادا پہلی بار تیرے دامن میں آ کر بسے تھے۔",
+        "english": "The poet asks the mountain to tell the story of the earliest times, when humanity’s ancestors first settled at its foot."
+      }
+    },
+    {
+      "urdu": "کچھ بتا اُس سیدھی سادی زندگی کا ماجرا",
+      "english": "Tell us something of that plain and simple life",
+      "verse": true
+    },
+    {
+      "urdu": "داغ جس پر غازۂ رنگِ تکلّف کا نہ تھا",
+      "english": "which bore no stain from the rouge of artifice.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اس سادہ زندگی کا حال بتا جس پر بناوٹ اور دکھاوے کا کوئی داغ نہیں لگا تھا۔",
+        "english": "Iqbal contrasts the simple, honest life of early people with the artificial manners of later civilisation; “takalluf” means formality or pretence, pictured here as make-up that stains."
+      }
+    },
+    {
+      "urdu": "ہاں دکھا دے اے تصوّر پھر وہ صبح و شام تُو",
+      "english": "Yes, O imagination, show me those mornings and evenings again;",
+      "verse": true
+    },
+    {
+      "urdu": "دوڑ پیچھے کی طرف اے گردشِ ایّام تُو",
+      "english": "O turning of the days, run backwards!",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے تخیل! مجھے پھر سے اس پرانے زمانے کے صبح و شام دکھا دے۔ اے زمانے کے چکر! تو الٹا، پیچھے کی طرف دوڑ۔",
+        "english": "The poet longs to see that ancient time again and begs the wheel of time itself to run backwards."
+      }
+    }
+  ],
+  "glossary": {
+    "جنبش": [
+      "jumbish",
+      "movement; swaying (“jumbish-e-mauj-e-naseem-e-subh” = the swaying wave of the morning breeze)"
+    ],
+    "موج": [
+      "mauj",
+      "wave (“mauj-e-hawa” = a wave of wind; “mauj-e-naseem” = a wave of breeze)"
+    ],
+    "نسیم": [
+      "naseem",
+      "gentle breeze (“naseem-e-subh” = morning breeze)"
+    ],
+    "گہوارہ": [
+      "gahwaara",
+      "cradle"
+    ],
+    "بنی": [
+      "bani",
+      "became (f.)"
+    ],
+    "جھومتی": [
+      "jhoomti",
+      "sways (f.)"
+    ],
+    "نشۂ": [
+      "nasha-e",
+      "intoxication (“nasha-e-hasti” = the intoxication of being alive)"
+    ],
+    "ہستی": [
+      "hasti",
+      "existence; being"
+    ],
+    "میں": [
+      "mein",
+      "in"
+    ],
+    "کلی": [
+      "kali",
+      "bud"
+    ],
+    "یوں": [
+      "yoon",
+      "thus; like this"
+    ],
+    "زبان": [
+      "zabaan",
+      "tongue (“zabaan-e-barg” = the tongue of the leaf)"
+    ],
+    "برگ": [
+      "barg",
+      "leaf"
+    ],
+    "گویا": [
+      "goya",
+      "speaking (“goya hai” = speaks)"
+    ],
+    "اس": [
+      "is",
+      "its; this (oblique) (“is ki” = its)"
+    ],
+    "خامشی": [
+      "khaamshi",
+      "silence (short form of “khaamoshi”)"
+    ],
+    "دست": [
+      "dast",
+      "hand (Persian) (“dast-e-qudrat” = the hand of Nature; “dast-e-gulcheen” = the flower-picker’s hand)"
+    ],
+    "گلچیں": [
+      "gulcheen",
+      "flower-picker"
+    ],
+    "جھٹک": [
+      "jhaṭak",
+      "jerk; sudden tug"
+    ],
+    "مَیں": [
+      "main",
+      "I (“main ne” = I)"
+    ],
+    "دیکھی": [
+      "dekhi",
+      "seen (f.) (“nahin dekhi kabhi” = have never seen)"
+    ],
+    "کبھی": [
+      "kabhi",
+      "ever (“nahin … kabhi” = never)"
+    ],
+    "کہہ": [
+      "keh",
+      "say (“keh rahi hai” = is saying)"
+    ],
+    "خاموشی": [
+      "khaamoshi",
+      "silence"
+    ],
+    "افسانہ": [
+      "afsaana",
+      "story; tale"
+    ],
+    "مرا": [
+      "mera",
+      "my (short poetic spelling of “mera”)"
+    ],
+    "کنج": [
+      "kunj",
+      "corner; secluded nook"
+    ],
+    "خلوت": [
+      "khalwat",
+      "solitude; seclusion (“khalwat-gaah-e-dil” = the heart’s place of solitude; “khalwat-khaana” = house of solitude)"
+    ],
+    "خانۂ": [
+      "khaana-e",
+      "house (“khalwat-khaana-e-qudrat” = Nature’s house of solitude)"
+    ],
+    "قدرت": [
+      "qudrat",
+      "Nature; the power of God"
+    ],
+    "کاشانہ": [
+      "kaashaana",
+      "dwelling; home"
+    ],
+    "آتی": [
+      "aati",
+      "comes (f.)"
+    ],
+    "ندی": [
+      "naddi",
+      "stream; river"
+    ],
+    "فراز": [
+      "faraaz",
+      "height; top (“faraaz-e-koh” = the mountain heights)"
+    ],
+    "کوہ": [
+      "koh",
+      "mountain"
+    ],
+    "گاتی": [
+      "gaati",
+      "singing (f.) (“gaati hui” = singing)"
+    ],
+    "کوثر": [
+      "kausar",
+      "Kausar, a river of Paradise"
+    ],
+    "تسنیم": [
+      "tasneem",
+      "Tasneem, a spring of Paradise"
+    ],
+    "موجوں": [
+      "maujon",
+      "waves (oblique pl.)"
+    ],
+    "شرماتی": [
+      "sharmaati",
+      "putting to shame (f.)"
+    ],
+    "آئنہ": [
+      "aaina",
+      "mirror"
+    ],
+    "سا": [
+      "sa",
+      "-like; a kind of (“aaina sa” = a sort of mirror)"
+    ],
+    "شاہد": [
+      "shaahid",
+      "beloved; beauty (“shaahid-e-qudrat” = Nature, the beloved)"
+    ],
+    "دکھلاتی": [
+      "dikhlaati",
+      "showing (f.)"
+    ],
+    "سنگ": [
+      "sang",
+      "stone (“sang-e-rah” = stone in the path)"
+    ],
+    "رہ": [
+      "rah",
+      "path; way (short for “raah”)"
+    ],
+    "گاہ": [
+      "gaah",
+      "at one time (“gaah … gaah” = now … now)"
+    ],
+    "بچتی": [
+      "bachti",
+      "avoiding; escaping (f.)"
+    ],
+    "ٹکراتی": [
+      "ṭakraati",
+      "colliding (f.)"
+    ],
+    "چھیڑتی": [
+      "chheṛti",
+      "playing (an instrument) (f.) (“chheṛti ja” = keep playing)"
+    ],
+    "جا": [
+      "ja",
+      "go on (“chheṛti ja” = keep playing)"
+    ],
+    "عراق": [
+      "iraaq",
+      "Iraq: the name of a mode (maqam) in Persian music"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "نشیں": [
+      "nasheen",
+      "sitting (“dil-nasheen” = settling in the heart, pleasing)"
+    ],
+    "کے": [
+      "ke",
+      "of (oblique); after a verb, “having …” (“aa ke” = having come)"
+    ],
+    "ساز": [
+      "saaz",
+      "musical instrument; melody"
+    ],
+    "اے": [
+      "ae",
+      "O (calling someone)"
+    ],
+    "سمجھتا": [
+      "samajhta",
+      "understands (m.)"
+    ],
+    "تری": [
+      "teri",
+      "your (f.) (short poetic spelling of “teri”)"
+    ],
+    "آواز": [
+      "aawaaz",
+      "voice; sound"
+    ],
+    "لیلی": [
+      "laila",
+      "Laila, the beloved of the Laila–Majnun legend (“laila-e-shab” = night pictured as Laila)"
+    ],
+    "کھولتی": [
+      "kholti",
+      "opens; lets loose (f.)"
+    ],
+    "آ": [
+      "aa",
+      "come (“aa ke” = having come)"
+    ],
+    "رسا": [
+      "rasa",
+      "long; reaching far (“zulf-e-rasa” = long, flowing tresses)"
+    ],
+    "دامن": [
+      "daaman",
+      "hem; foothills (“daaman-e-dil kheenchna” = to tug at the heart; “daaman tera” = your foothills)"
+    ],
+    "کھینچتی": [
+      "kheenchti",
+      "pulls; tugs (f.)"
+    ],
+    "آبشاروں": [
+      "aabshaaron",
+      "waterfalls (oblique pl.)"
+    ],
+    "صدا": [
+      "sada",
+      "sound; voice"
+    ],
+    "خموشی": [
+      "khamoshi",
+      "silence (poetic spelling of “khaamoshi”)"
+    ],
+    "تکلم": [
+      "takallum",
+      "speech; speaking"
+    ],
+    "فدا": [
+      "fida",
+      "devoted; sacrificed (“fida ho” = would give itself up)"
+    ],
+    "درختوں": [
+      "darakhton",
+      "trees (oblique pl.)"
+    ],
+    "تفکر": [
+      "tafakkur",
+      "contemplation; deep thought"
+    ],
+    "سماں": [
+      "samaan",
+      "scene; atmosphere"
+    ],
+    "چھایا": [
+      "chhaaya",
+      "spread over (m.) (“chhaaya hua” = spread over)"
+    ],
+    "کانپتا": [
+      "kaanpta",
+      "trembling (m.)"
+    ],
+    "پھرتا": [
+      "phirta",
+      "wandering about (“kaanpta phirta hai” = goes trembling about)"
+    ],
+    "کیا": [
+      "kya",
+      "how! (exclamation)"
+    ],
+    "رنگ": [
+      "rang",
+      "colour (“rang-e-shafaq” = the colour of sunset; “rang-e-takalluf” = the colour of artifice)"
+    ],
+    "شفق": [
+      "shafaq",
+      "red glow of sunset; twilight"
+    ],
+    "کہسار": [
+      "kohsaar",
+      "mountain; mountains"
+    ],
+    "خوشنما": [
+      "khushnuma",
+      "lovely; pleasing to the eye"
+    ],
+    "لگتا": [
+      "lagta",
+      "seems; looks (m.)"
+    ],
+    "غازہ": [
+      "ghaaza",
+      "rouge; face powder"
+    ],
+    "ترے": [
+      "tere",
+      "your (oblique) (short poetic spelling of “tere”)"
+    ],
+    "رخسار": [
+      "rukhsaar",
+      "cheek"
+    ],
+    "ہمالہ": [
+      "himaala",
+      "the Himalaya"
+    ],
+    "داستاں": [
+      "daastaan",
+      "tale; story (poetic form of “daastaan”)"
+    ],
+    "اُس": [
+      "us",
+      "that (oblique) (“us waqt” = that time)"
+    ],
+    "وقت": [
+      "waqt",
+      "time"
+    ],
+    "سنا": [
+      "suna",
+      "tell; recite (imperative)"
+    ],
+    "مسکن": [
+      "maskan",
+      "dwelling; home"
+    ],
+    "آبائے": [
+      "aabaa-e",
+      "forefathers (“aabaa-e-insaan” = mankind’s forefathers)"
+    ],
+    "انساں": [
+      "insaan",
+      "human being; man (poetic form of “insaan”)"
+    ],
+    "بنا": [
+      "bana",
+      "became (m.)"
+    ],
+    "ترا": [
+      "tera",
+      "your (m.) (short poetic spelling of “tera”)"
+    ],
+    "بتا": [
+      "bata",
+      "tell (imperative)"
+    ],
+    "سیدھی": [
+      "seedhi",
+      "straight; simple (f.)"
+    ],
+    "سادی": [
+      "saadi",
+      "plain (f.) (“seedhi saadi” = simple, unpretentious)"
+    ],
+    "زندگی": [
+      "zindagi",
+      "life"
+    ],
+    "ماجرا": [
+      "maajra",
+      "story; what happened"
+    ],
+    "داغ": [
+      "daagh",
+      "stain; mark"
+    ],
+    "غازۂ": [
+      "ghaaza-e",
+      "rouge (“ghaaza-e-rang-e-takalluf” = the rouge of artificial colour)"
+    ],
+    "تکلف": [
+      "takalluf",
+      "formality; artifice; pretence"
+    ],
+    "ہاں": [
+      "haan",
+      "yes; come now"
+    ],
+    "دکھا": [
+      "dikha",
+      "show (“dikha de” = do show)"
+    ],
+    "دے": [
+      "de",
+      "give (“dikha de” = do show)"
+    ],
+    "تصور": [
+      "tasawwur",
+      "imagination"
+    ],
+    "تو": [
+      "tu",
+      "you (intimate)"
+    ],
+    "دوڑ": [
+      "dauṛ",
+      "run (imperative)"
+    ],
+    "پیچھے": [
+      "peechhe",
+      "back; behind (“peechhe ki taraf” = backwards)"
+    ],
+    "طرف": [
+      "taraf",
+      "direction (“ki taraf” = towards)"
+    ],
+    "گردش": [
+      "gardish",
+      "turning; revolution (“gardish-e-shaam o sahar” = the cycle of evening and dawn; “gardish-e-ayyaam” = the turning of the days)"
+    ],
+    "ایام": [
+      "ayyaam",
+      "days (pl. of “yaum”)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "کلی کیوں کہتی ہے کہ اس نے کبھی گلچیں کے ہاتھ کی جھٹک نہیں دیکھی؟",
+      "english": "Why does the bud say it has never felt the jerk of a flower-picker’s hand?",
+      "options": [
+        {
+          "urdu": "کیونکہ وہ کانٹوں میں چھپی ہے",
+          "english": "Because it is hidden among thorns"
+        },
+        {
+          "urdu": "کیونکہ وہ رات کو کھلتی ہے",
+          "english": "Because it blooms at night"
+        },
+        {
+          "urdu": "کیونکہ وہ قدرت کے ایک تنہا گوشے میں رہتی ہے جہاں کوئی نہیں آتا",
+          "english": "Because it lives in a solitary corner of Nature where no one comes"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "ندی کن کی موجوں کو شرماتی ہوئی آتی ہے؟",
+      "english": "Whose waves does the stream put to shame?",
+      "options": [
+        {
+          "urdu": "سمندر کی",
+          "english": "The sea’s"
+        },
+        {
+          "urdu": "جنت کی نہروں کوثر اور تسنیم کی",
+          "english": "Those of Kausar and Tasneem, the rivers of Paradise"
+        },
+        {
+          "urdu": "دریائے گنگا کی",
+          "english": "The Ganges’"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "آخری بند میں شاعر ہمالہ سے کیا چاہتا ہے؟",
+      "english": "What does the poet ask of the Himalaya in the last stanza?",
+      "options": [
+        {
+          "urdu": "اس زمانے کی کہانی سنائے جب انسان پہلی بار اس کے دامن میں بسے",
+          "english": "To tell the story of the time when people first settled at its foot"
+        },
+        {
+          "urdu": "ہندوستان کو دشمنوں سے بچائے",
+          "english": "To protect India from its enemies"
+        },
+        {
+          "urdu": "بادلوں کو برسنے سے روک لے",
+          "english": "To stop the clouds from raining"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

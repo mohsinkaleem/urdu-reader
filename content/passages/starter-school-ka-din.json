@@ -1,0 +1,356 @@
+{
+  "id": "starter-school-ka-din",
+  "title": {
+    "urdu": "اسکول کا ایک دن",
+    "english": "A day at school"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "everyday",
+    "children"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "An everyday story written for this app: a schoolgirl gets through a maths test with a little help from her best friend.",
+  "sentences": [
+    {
+      "urdu": "میں روز صبح سات بجے اسکول جاتی ہوں۔",
+      "english": "I go to school at seven o'clock every morning."
+    },
+    {
+      "urdu": "آج ریاضی کا ٹیسٹ تھا اور میں تھوڑی پریشان تھی۔",
+      "english": "Today there was a maths test and I was a little worried."
+    },
+    {
+      "urdu": "کل رات میں نے دیر تک سوال حل کیے تھے۔",
+      "english": "Last night I had worked through problems until late."
+    },
+    {
+      "urdu": "کلاس میں میری سہیلی سارہ میرے ساتھ والی کرسی پر بیٹھتی ہے۔",
+      "english": "In class my friend Sara sits on the chair next to mine."
+    },
+    {
+      "urdu": "ٹیسٹ سے پہلے اس نے کہا، فکر نہ کرو، تم ضرور اچھا کرو گی۔",
+      "english": "Before the test she said, don't worry, you'll definitely do well."
+    },
+    {
+      "urdu": "ٹیسٹ شروع ہوا تو پہلے دو سوال آسان تھے لیکن تیسرا بہت مشکل تھا۔",
+      "english": "When the test began, the first two questions were easy, but the third was very hard."
+    },
+    {
+      "urdu": "میں نے آرام سے سوچا اور آخر کار اسے بھی حل کر لیا۔",
+      "english": "I thought it through calmly and in the end solved that one too."
+    },
+    {
+      "urdu": "آدھی چھٹی میں ہم دونوں نے مل کر لنچ کیا۔",
+      "english": "At break time the two of us had lunch together."
+    },
+    {
+      "urdu": "سارہ آلو والے پراٹھے لائی تھی، اس لیے ہم نے اپنا کھانا آپس میں بانٹ لیا۔",
+      "english": "Sara had brought potato parathas, so we shared our food with each other."
+    },
+    {
+      "urdu": "اگلے دن استانی نے بتایا کہ مجھے دس میں سے نو نمبر ملے ہیں!",
+      "english": "The next day the teacher told me that I had got nine marks out of ten!"
+    }
+  ],
+  "glossary": {
+    "روز": [
+      "roz",
+      "every day (“roz subah” = every morning)"
+    ],
+    "صبح": [
+      "subah",
+      "morning"
+    ],
+    "سات": [
+      "saat",
+      "seven"
+    ],
+    "بجے": [
+      "baje",
+      "o'clock"
+    ],
+    "اسکول": [
+      "iskool",
+      "school"
+    ],
+    "ریاضی": [
+      "riyaazi",
+      "mathematics"
+    ],
+    "ٹیسٹ": [
+      "ṭesṭ",
+      "test"
+    ],
+    "تھوڑی": [
+      "thoṛi",
+      "a little (f.)"
+    ],
+    "پریشان": [
+      "pareshaan",
+      "worried"
+    ],
+    "کل": [
+      "kal",
+      "yesterday (“kal raat” = last night)"
+    ],
+    "رات": [
+      "raat",
+      "night"
+    ],
+    "دیر": [
+      "der",
+      "lateness (“der tak” = until late)"
+    ],
+    "سوال": [
+      "sawaal",
+      "question; (maths) problem"
+    ],
+    "حل": [
+      "hal",
+      "solution (“hal karna” = to solve)"
+    ],
+    "کیے": [
+      "kiye",
+      "did (pl.) (“hal kiye the” = had solved)"
+    ],
+    "کلاس": [
+      "klaas",
+      "class"
+    ],
+    "سہیلی": [
+      "saheli",
+      "(girl's) friend"
+    ],
+    "سارہ": [
+      "saara",
+      "Sara (name)"
+    ],
+    "والی": [
+      "waali",
+      "the one (f.) (“saath waali kursi” = the chair next to mine)"
+    ],
+    "کرسی": [
+      "kursi",
+      "chair"
+    ],
+    "بیٹھتی": [
+      "baiṭhti",
+      "sits (f.)"
+    ],
+    "پہلے": [
+      "pehle",
+      "before; first (“ṭesṭ se pehle” = before the test)"
+    ],
+    "کہا": [
+      "kaha",
+      "said"
+    ],
+    "فکر": [
+      "fikr",
+      "worry (“fikr na karo” = don't worry)"
+    ],
+    "کرو": [
+      "karo",
+      "do (familiar) (“achchha karo gi” = will do well)"
+    ],
+    "تم": [
+      "tum",
+      "you (familiar)"
+    ],
+    "ضرور": [
+      "zaroor",
+      "definitely"
+    ],
+    "اچھا": [
+      "achchha",
+      "well; good"
+    ],
+    "گی": [
+      "gi",
+      "will (f.) (“karo gi” = will do)"
+    ],
+    "شروع": [
+      "shuroo",
+      "start (“shuroo hua” = began)"
+    ],
+    "آسان": [
+      "aasaan",
+      "easy"
+    ],
+    "تیسرا": [
+      "teesra",
+      "third"
+    ],
+    "مشکل": [
+      "mushkil",
+      "difficult"
+    ],
+    "آرام": [
+      "aaraam",
+      "rest; ease (“aaraam se” = calmly)"
+    ],
+    "سوچا": [
+      "socha",
+      "thought"
+    ],
+    "آخر": [
+      "aakhir",
+      "end (“aakhir kaar” = in the end)"
+    ],
+    "کار": [
+      "kaar",
+      "(“aakhir kaar” = in the end, finally)"
+    ],
+    "اسے": [
+      "use",
+      "it (object)"
+    ],
+    "آدھی": [
+      "aadhi",
+      "half (f.) (“aadhi chhuṭṭi” = school break, recess)"
+    ],
+    "چھٹی": [
+      "chhuṭṭi",
+      "time off (“aadhi chhuṭṭi” = school break, recess)"
+    ],
+    "دونوں": [
+      "donon",
+      "both (“ham donon” = the two of us)"
+    ],
+    "مل": [
+      "mil",
+      "meet (“mil kar” = together)"
+    ],
+    "لنچ": [
+      "lanch",
+      "lunch"
+    ],
+    "کیا": [
+      "kiya",
+      "did (“lanch kiya” = had lunch)"
+    ],
+    "آلو": [
+      "aaloo",
+      "potato (“aaloo waale paraaṭhe” = potato parathas)"
+    ],
+    "پراٹھے": [
+      "paraaṭhe",
+      "parathas (pl.)"
+    ],
+    "لائی": [
+      "laai",
+      "brought (f.)"
+    ],
+    "اپنا": [
+      "apna",
+      "our own"
+    ],
+    "کھانا": [
+      "khaana",
+      "food"
+    ],
+    "آپس": [
+      "aapas",
+      "one another (“aapas mein” = among ourselves)"
+    ],
+    "بانٹ": [
+      "baanṭ",
+      "share (“baanṭ liya” = shared)"
+    ],
+    "اگلے": [
+      "agle",
+      "next (oblique)"
+    ],
+    "دن": [
+      "din",
+      "day"
+    ],
+    "استانی": [
+      "ustaani",
+      "(female) teacher"
+    ],
+    "بتایا": [
+      "bataaya",
+      "told"
+    ],
+    "دس": [
+      "das",
+      "ten"
+    ],
+    "نو": [
+      "nau",
+      "nine"
+    ],
+    "نمبر": [
+      "nambar",
+      "marks"
+    ],
+    "ملے": [
+      "mile",
+      "were received (pl.) (“mujhe mile hain” = I have got)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "آج کس مضمون کا ٹیسٹ تھا؟",
+      "english": "Which subject was the test in?",
+      "options": [
+        {
+          "urdu": "اردو",
+          "english": "Urdu"
+        },
+        {
+          "urdu": "ریاضی",
+          "english": "Maths"
+        },
+        {
+          "urdu": "انگریزی",
+          "english": "English"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "ٹیسٹ سے پہلے سارہ نے کیا کیا؟",
+      "english": "What did Sara do before the test?",
+      "options": [
+        {
+          "urdu": "حوصلہ بڑھایا",
+          "english": "She encouraged her friend"
+        },
+        {
+          "urdu": "سوالوں کے جواب بتائے",
+          "english": "She told her the answers"
+        },
+        {
+          "urdu": "گھر چلی گئی",
+          "english": "She went home"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "ٹیسٹ میں کتنے نمبر ملے؟",
+      "english": "How many marks did the narrator get in the test?",
+      "options": [
+        {
+          "urdu": "دس میں سے دس",
+          "english": "Ten out of ten"
+        },
+        {
+          "urdu": "دس میں سے سات",
+          "english": "Seven out of ten"
+        },
+        {
+          "urdu": "دس میں سے نو",
+          "english": "Nine out of ten"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

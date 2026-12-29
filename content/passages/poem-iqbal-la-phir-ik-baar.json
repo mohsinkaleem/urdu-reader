@@ -1,0 +1,553 @@
+{
+  "id": "poem-iqbal-la-phir-ik-baar",
+  "title": {
+    "urdu": "لا پھر اک بار وہی بادہ و جام اے ساقی",
+    "english": "Bring Once More That Wine and Cup, O Saqi"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "philosophy",
+    "faith",
+    "ghazal"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: لا پھر اک بار وہی بادہ و جام اے ساقی (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D9%84%D8%A7_%D9%BE%DA%BE%D8%B1_%D8%A7%DA%A9_%D8%A8%D8%A7%D8%B1_%D9%88%DB%81%DB%8C_%D8%A8%D8%A7%D8%AF%DB%81_%D9%88_%D8%AC%D8%A7%D9%85_%D8%A7%DB%92_%D8%B3%D8%A7%D9%82%DB%8C",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "A ghazal by Allama Muhammad Iqbal (1877–1938) from Bal-e-Jibril (1935): using the classical image of the saqi (cupbearer) and his wine, Iqbal asks for the return of the old passion of faith and love to the Muslims of India, and mourns thinkers who have become mere followers of Sufi and mullah. This is the complete poem.",
+  "sentences": [
+    {
+      "urdu": "لا پھر اک بار وہی بادہ و جام اے ساقی",
+      "english": "Bring once more that same wine and cup, O Saqi,",
+      "verse": true
+    },
+    {
+      "urdu": "ہاتھ آ جائے مجھے میرا مقام اے ساقی!",
+      "english": "so that I may attain my true station, O Saqi!",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے ساقی، ایک بار پھر وہی پرانی شراب اور جام لا، تاکہ مجھے اپنا اصل مقام مل جائے۔ یہاں شراب سے مراد ایمان اور عشق کا وہ جوش ہے جو پہلے مسلمانوں میں تھا۔",
+        "english": "The saqi (cupbearer) is asked to bring back the old wine — the fervour of faith and love that early Muslims had — so that the poet may regain his rightful place. “Haath aa jaana” = to come within reach, to be gained."
+      }
+    },
+    {
+      "urdu": "تین سو سال سے ہیں ہند کے میخانے بند",
+      "english": "For three hundred years the taverns of Hind have been closed;",
+      "verse": true
+    },
+    {
+      "urdu": "اب مناسب ہے ترا فیض ہو عام اے ساقی",
+      "english": "now it is fitting that your bounty be open to all, O Saqi.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تین سو سال سے ہندوستان میں عشق اور روحانی جوش کے میخانے بند ہیں۔ اب وقت آ گیا ہے کہ ساقی کا فیض سب تک پہنچے۔",
+        "english": "For about three centuries the “taverns” of India — the sources of spiritual fervour — have been shut. Now the saqi’s generosity should reach everyone."
+      }
+    },
+    {
+      "urdu": "مری مینائے غزل میں تھی ذرا سی باقی",
+      "english": "In the flask of my ghazal a little was left,",
+      "verse": true
+    },
+    {
+      "urdu": "شیخ کہتا ہے کہ ہے یہ بھی حرام اے ساقی",
+      "english": "and the Shaikh says that even this is forbidden, O Saqi.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میری شاعری کی صراحی میں تھوڑا سا جوش باقی تھا، مگر شیخ یعنی ظاہر پرست مولوی کہتا ہے کہ یہ بھی حرام ہے۔",
+        "english": "Only a little “wine” — passion — remained in the flask of the poet’s verse, and even that the Shaikh (the narrow-minded cleric) declares forbidden."
+      }
+    },
+    {
+      "urdu": "شیر مردوں سے ہوا بیشۂ تحقیق تہی",
+      "english": "The forest of inquiry has been emptied of lion-hearted men;",
+      "verse": true
+    },
+    {
+      "urdu": "رہ گئے صوفی و ملّا کے غلام اے ساقی",
+      "english": "only the slaves of Sufi and Mullah remain, O Saqi.",
+      "verse": true,
+      "explanation": {
+        "urdu": "علم اور تحقیق کا جنگل بہادر لوگوں سے خالی ہو گیا ہے۔ اب صرف وہ لوگ رہ گئے ہیں جو بغیر سوچے صوفی اور ملا کی پیروی کرتے ہیں۔",
+        "english": "The forest of inquiry, once home to “lions” — bold, independent thinkers — is now empty; only blind followers of Sufis and mullahs are left."
+      }
+    },
+    {
+      "urdu": "عشق کی تیغِ جگردار اُڑا لی کس نے",
+      "english": "Who has made off with love’s valiant sword?",
+      "verse": true
+    },
+    {
+      "urdu": "عِلم کے ہاتھ میں خالی ہے نیام اے ساقی",
+      "english": "In the hand of knowledge there is only an empty scabbard, O Saqi.",
+      "verse": true,
+      "explanation": {
+        "urdu": "عشق کی بہادر تلوار کسی نے چرا لی ہے۔ اب علم کے ہاتھ میں صرف خالی میان ہے، یعنی عشق کے بغیر علم بے طاقت ہے۔",
+        "english": "Someone has stolen love’s bold sword, and knowledge is left holding an empty scabbard: without love (passion and conviction), knowledge has no power."
+      }
+    },
+    {
+      "urdu": "سِینہ روشن ہو تو ہے سوزِ سخن عینِ حیات",
+      "english": "If the heart is illumined, the fire of poetry is life itself;",
+      "verse": true
+    },
+    {
+      "urdu": "ہو نہ روشن، تو سخن مرگِ دوام اے ساقی",
+      "english": "if it is not illumined, then speech is everlasting death, O Saqi.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اگر دل روشن ہو تو کلام کی گرمی عین زندگی ہے۔ اور اگر دل روشن نہ ہو تو شاعری ہمیشہ کی موت ہے۔",
+        "english": "When the heart (“seena”, breast) is lit by faith, the warmth of a poet’s words is life itself; without that light, words are a permanent death."
+      }
+    },
+    {
+      "urdu": "تُو مری رات کو مہتاب سے محروم نہ رکھ",
+      "english": "Do not keep my night deprived of the moon;",
+      "verse": true
+    },
+    {
+      "urdu": "ترے پیمانے میں ہے ماہِ تمام اے ساقی!",
+      "english": "in your cup is the full moon, O Saqi!",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے ساقی، میری رات کو چاندنی سے محروم نہ رکھ۔ تیرے پیالے میں پورا چاند ہے، یعنی تیری شراب ہی سے میری اندھیری رات روشن ہو سکتی ہے۔",
+        "english": "The poet asks the saqi not to leave his night moonless: the full moon shines in the saqi’s cup — the wine of love and faith is what can light up his darkness."
+      }
+    }
+  ],
+  "glossary": {
+    "لا": [
+      "la",
+      "bring (imperative)"
+    ],
+    "پھر": [
+      "phir",
+      "again"
+    ],
+    "اک": [
+      "ik",
+      "one (poetic form of “ek”) (“phir ik baar” = once again)"
+    ],
+    "بار": [
+      "baar",
+      "time"
+    ],
+    "وہی": [
+      "wahi",
+      "the same"
+    ],
+    "بادہ": [
+      "baada",
+      "wine"
+    ],
+    "و": [
+      "o",
+      "and"
+    ],
+    "جام": [
+      "jaam",
+      "cup; goblet"
+    ],
+    "اے": [
+      "ae",
+      "O (addressing someone)"
+    ],
+    "ساقی": [
+      "saaqi",
+      "cupbearer (in poetry, the giver of spiritual wine)"
+    ],
+    "ہاتھ": [
+      "haath",
+      "hand (“haath aa jaana” = to come within reach, be gained; “ilm ke haath mein” = in the hand of knowledge)"
+    ],
+    "آ": [
+      "aa",
+      "come (“haath aa jaaye” = may come within reach)"
+    ],
+    "جائے": [
+      "jaaye",
+      "helper, subjunctive (“aa jaaye” = may come)"
+    ],
+    "مجھے": [
+      "mujhe",
+      "to me"
+    ],
+    "میرا": [
+      "mera",
+      "my"
+    ],
+    "مقام": [
+      "maqaam",
+      "station; rank; rightful place"
+    ],
+    "تین": [
+      "teen",
+      "three"
+    ],
+    "سو": [
+      "sau",
+      "hundred (“teen sau” = three hundred)"
+    ],
+    "سال": [
+      "saal",
+      "years"
+    ],
+    "سے": [
+      "se",
+      "for; since (“teen sau saal se” = for 300 years); of (“sher mardon se tahi” = empty of lion-hearted men); from (“mahtaab se mahroom” = deprived of the moon)"
+    ],
+    "ہیں": [
+      "hain",
+      "are (“hain … band” = have been closed)"
+    ],
+    "ہند": [
+      "hind",
+      "India"
+    ],
+    "کے": [
+      "ke",
+      "of"
+    ],
+    "میخانے": [
+      "maikhaane",
+      "taverns (pl.)"
+    ],
+    "بند": [
+      "band",
+      "closed"
+    ],
+    "اب": [
+      "ab",
+      "now"
+    ],
+    "مناسب": [
+      "munaasib",
+      "fitting; proper"
+    ],
+    "ہے": [
+      "hai",
+      "is"
+    ],
+    "ترا": [
+      "tira",
+      "your (poetic form of “tera”)"
+    ],
+    "فیض": [
+      "faiz",
+      "bounty; grace; generosity"
+    ],
+    "ہو": [
+      "ho",
+      "be; become (“faiz ho aam” = that your bounty become open to all; “roshan ho” = is lit)"
+    ],
+    "عام": [
+      "aam",
+      "common; open to all"
+    ],
+    "مری": [
+      "miri",
+      "my (poetic form of “meri”)"
+    ],
+    "مینائے": [
+      "meena-e",
+      "flask; decanter (of …) (“meena-e-ghazal” = the flask of the ghazal)"
+    ],
+    "غزل": [
+      "ghazal",
+      "ghazal (lyric poem)"
+    ],
+    "میں": [
+      "mein",
+      "in"
+    ],
+    "تھی": [
+      "thi",
+      "was (f.)"
+    ],
+    "ذرا": [
+      "zara",
+      "a little (“zara si” = just a little)"
+    ],
+    "سی": [
+      "si",
+      "-ish (with “zara”: just a little)"
+    ],
+    "باقی": [
+      "baaqi",
+      "left; remaining"
+    ],
+    "شیخ": [
+      "shaikh",
+      "the Shaikh (religious elder; in poetry, the strict cleric)"
+    ],
+    "کہتا": [
+      "kehta",
+      "says"
+    ],
+    "کہ": [
+      "keh",
+      "that"
+    ],
+    "یہ": [
+      "yeh",
+      "this"
+    ],
+    "بھی": [
+      "bhi",
+      "too; even"
+    ],
+    "حرام": [
+      "haraam",
+      "forbidden (by religion)"
+    ],
+    "شیر": [
+      "sher",
+      "lion (“sher mard” = lion-hearted men)"
+    ],
+    "مردوں": [
+      "mardon",
+      "men (pl. oblique)"
+    ],
+    "ہوا": [
+      "hua",
+      "became (“tahi hua” = became empty)"
+    ],
+    "بیشۂ": [
+      "besha-e",
+      "forest; thicket (of …) (“besha-e-tahqeeq” = the forest of inquiry)"
+    ],
+    "تحقیق": [
+      "tahqeeq",
+      "research; inquiry"
+    ],
+    "تہی": [
+      "tahi",
+      "empty"
+    ],
+    "رہ": [
+      "reh",
+      "remain (“reh gaye” = (only) … are left)"
+    ],
+    "گئے": [
+      "gaye",
+      "(completed action: “reh gaye” = remained)"
+    ],
+    "صوفی": [
+      "soofi",
+      "Sufi"
+    ],
+    "ملّا": [
+      "mulla",
+      "mullah; cleric"
+    ],
+    "غلام": [
+      "ghulaam",
+      "slaves"
+    ],
+    "عشق": [
+      "ishq",
+      "love"
+    ],
+    "کی": [
+      "ki",
+      "of (f.)"
+    ],
+    "تیغِ": [
+      "tegh-e",
+      "sword (of …)"
+    ],
+    "جگردار": [
+      "jigardaar",
+      "brave; valiant"
+    ],
+    "اُڑا": [
+      "uṛa",
+      "snatch (“uṛa li” = made off with, stole)"
+    ],
+    "لی": [
+      "li",
+      "took (with “uṛa”: snatched away)"
+    ],
+    "کس": [
+      "kis",
+      "who (oblique) (“kis ne” = who?)"
+    ],
+    "نے": [
+      "ne",
+      "(marks the doer in the past tense)"
+    ],
+    "عِلم": [
+      "ilm",
+      "knowledge"
+    ],
+    "خالی": [
+      "khaali",
+      "empty"
+    ],
+    "نیام": [
+      "niyaam",
+      "scabbard; sheath"
+    ],
+    "سِینہ": [
+      "seena",
+      "breast; heart"
+    ],
+    "روشن": [
+      "roshan",
+      "bright; illumined"
+    ],
+    "تو": [
+      "to",
+      "then (“… ho to” = if … then)"
+    ],
+    "تُو": [
+      "too",
+      "you (intimate)"
+    ],
+    "سوزِ": [
+      "soz-e",
+      "burning; ardour (of …) (“soz-e-sukhan” = the fire of poetry)"
+    ],
+    "سخن": [
+      "sukhan",
+      "speech; poetry"
+    ],
+    "عینِ": [
+      "ain-e",
+      "the very … (“ain-e-hayaat” = life itself)"
+    ],
+    "حیات": [
+      "hayaat",
+      "life"
+    ],
+    "نہ": [
+      "na",
+      "not"
+    ],
+    "مرگِ": [
+      "marg-e",
+      "death (of …) (“marg-e-dawaam” = everlasting death)"
+    ],
+    "دوام": [
+      "dawaam",
+      "permanence; eternity"
+    ],
+    "رات": [
+      "raat",
+      "night"
+    ],
+    "کو": [
+      "ko",
+      "(object marker)"
+    ],
+    "مہتاب": [
+      "mahtaab",
+      "moon; moonlight"
+    ],
+    "محروم": [
+      "mahroom",
+      "deprived (“mahroom na rakh” = don’t keep deprived)"
+    ],
+    "رکھ": [
+      "rakh",
+      "keep (imperative)"
+    ],
+    "ترے": [
+      "tire",
+      "your (poetic form of “tere”)"
+    ],
+    "پیمانے": [
+      "paimaane",
+      "cup; goblet (oblique)"
+    ],
+    "ماہِ": [
+      "maah-e",
+      "moon (“maah-e-tamaam” = full moon)"
+    ],
+    "تمام": [
+      "tamaam",
+      "complete; full"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر ساقی سے کیا مانگتا ہے؟",
+      "english": "What does the poet ask the saqi for?",
+      "options": [
+        {
+          "urdu": "وہی پرانا بادہ و جام",
+          "english": "the same old wine and cup"
+        },
+        {
+          "urdu": "نیا میخانہ",
+          "english": "a new tavern"
+        },
+        {
+          "urdu": "سونا اور چاندی",
+          "english": "gold and silver"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "شاعر کے مطابق ہند کے میخانے کب سے بند ہیں؟",
+      "english": "According to the poet, for how long have the taverns of Hind been closed?",
+      "options": [
+        {
+          "urdu": "تین سال سے",
+          "english": "for three years"
+        },
+        {
+          "urdu": "تیس سال سے",
+          "english": "for thirty years"
+        },
+        {
+          "urdu": "تین سو سال سے",
+          "english": "for three hundred years"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "علم کے ہاتھ میں کیا رہ گیا ہے؟",
+      "english": "What is left in the hand of knowledge?",
+      "options": [
+        {
+          "urdu": "عشق کی تلوار",
+          "english": "the sword of love"
+        },
+        {
+          "urdu": "خالی نیام",
+          "english": "an empty scabbard"
+        },
+        {
+          "urdu": "ایک چراغ",
+          "english": "a lamp"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر کے مطابق سخن کب زندگی بن جاتا ہے؟",
+      "english": "According to the poet, when does poetry become life itself?",
+      "options": [
+        {
+          "urdu": "جب شیخ اجازت دے",
+          "english": "when the Shaikh allows it"
+        },
+        {
+          "urdu": "جب سینہ روشن ہو",
+          "english": "when the heart is illumined"
+        },
+        {
+          "urdu": "جب رات ہو",
+          "english": "when it is night"
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "id": "starter-shaadi",
+  "title": {
+    "urdu": "کزن کی شادی",
+    "english": "A cousin's wedding"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "culture",
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "An everyday story written for this app: a cousin's wedding, from the mehndi night and dholak songs to the baraat, the feast and the rukhsati.",
+  "sentences": [
+    {
+      "urdu": "پچھلے ہفتے میری خالہ زاد بہن ثنا کی شادی تھی۔",
+      "english": "Last week was the wedding of my cousin Sana, my mother's sister's daughter."
+    },
+    {
+      "urdu": "شادی سے دو دن پہلے مہندی کی رسم ہوئی۔",
+      "english": "Two days before the wedding, the mehndi ceremony took place."
+    },
+    {
+      "urdu": "سب لڑکیوں نے پیلے اور ہرے کپڑے پہنے اور ہاتھوں پر مہندی لگوائی۔",
+      "english": "All the girls wore yellow and green clothes and had henna put on their hands."
+    },
+    {
+      "urdu": "رات دیر تک ڈھولک بجتی رہی اور سب نے مل کر گانے گائے۔",
+      "english": "The dholak kept playing until late at night, and everyone sang songs together."
+    },
+    {
+      "urdu": "بارات والے دن ہم سب صبح سے ہی تیاری میں لگے ہوئے تھے۔",
+      "english": "On the day of the baraat, we were all busy getting ready from the morning."
+    },
+    {
+      "urdu": "شام کو بارات آئی تو ڈھول کی آواز پر سب ناچنے لگے۔",
+      "english": "When the baraat arrived in the evening, everyone started dancing to the beat of the drum."
+    },
+    {
+      "urdu": "کھانے میں بریانی، قورمہ اور گاجر کا حلوہ تھا۔",
+      "english": "The food was biryani, korma and carrot halwa."
+    },
+    {
+      "urdu": "میں نے اتنا کھایا کہ مجھ سے اٹھا بھی نہیں جا رہا تھا۔",
+      "english": "I ate so much that I could hardly even get up."
+    },
+    {
+      "urdu": "رخصتی کے وقت ثنا اور خالہ دونوں رو پڑیں۔",
+      "english": "When it was time for the bride to leave, Sana and my aunt both burst into tears."
+    },
+    {
+      "urdu": "گھر واپس آ کر بھی ہمیں کئی دن تک ڈھولک کے گانے یاد آتے رہے۔",
+      "english": "Even after we came home, we kept remembering the dholak songs for days."
+    }
+  ],
+  "glossary": {
+    "پچھلے": [
+      "pichhle",
+      "last; previous (oblique)"
+    ],
+    "ہفتے": [
+      "hafte",
+      "week (oblique)"
+    ],
+    "خالہ": [
+      "khaala",
+      "maternal aunt (mother's sister)"
+    ],
+    "زاد": [
+      "zaad",
+      "born of (“khaala zaad behan” = cousin, daughter of one's mother's sister)"
+    ],
+    "بہن": [
+      "behan",
+      "sister"
+    ],
+    "ثنا": [
+      "sana",
+      "Sana (name)"
+    ],
+    "شادی": [
+      "shaadi",
+      "wedding"
+    ],
+    "دن": [
+      "din",
+      "day(s)"
+    ],
+    "پہلے": [
+      "pehle",
+      "before (“do din pehle” = two days before)"
+    ],
+    "مہندی": [
+      "mehndi",
+      "henna; mehndi (pre-wedding henna night)"
+    ],
+    "رسم": [
+      "rasm",
+      "ceremony"
+    ],
+    "لڑکیوں": [
+      "laṛkiyon",
+      "girls (pl. oblique)"
+    ],
+    "پیلے": [
+      "peele",
+      "yellow (pl.)"
+    ],
+    "ہرے": [
+      "hare",
+      "green (pl.)"
+    ],
+    "کپڑے": [
+      "kapṛe",
+      "clothes"
+    ],
+    "پہنے": [
+      "pehne",
+      "wore (pl.)"
+    ],
+    "ہاتھوں": [
+      "haathon",
+      "hands (pl. oblique)"
+    ],
+    "لگوائی": [
+      "lagwaai",
+      "had (it) applied (f.)"
+    ],
+    "رات": [
+      "raat",
+      "night"
+    ],
+    "دیر": [
+      "der",
+      "lateness (“der tak” = until late)"
+    ],
+    "ڈھولک": [
+      "ḍholak",
+      "dholak (small two-headed drum)"
+    ],
+    "بجتی": [
+      "bajti",
+      "playing (of an instrument) (f.) (“bajti rahi” = kept playing)"
+    ],
+    "مل": [
+      "mil",
+      "meet (“mil kar” = together)"
+    ],
+    "گانے": [
+      "gaane",
+      "songs"
+    ],
+    "گائے": [
+      "gaaye",
+      "sang (pl.)"
+    ],
+    "بارات": [
+      "baaraat",
+      "baraat (the groom's wedding procession)"
+    ],
+    "صبح": [
+      "subah",
+      "morning"
+    ],
+    "تیاری": [
+      "tayyaari",
+      "preparation(s)"
+    ],
+    "لگے": [
+      "lage",
+      "busy; began (pl.) (“tayyaari mein lage hue the” = were busy getting ready; “naachne lage” = started dancing)"
+    ],
+    "شام": [
+      "shaam",
+      "evening"
+    ],
+    "آئی": [
+      "aai",
+      "came; arrived (f.)"
+    ],
+    "ڈھول": [
+      "ḍhol",
+      "dhol (big drum)"
+    ],
+    "آواز": [
+      "aawaaz",
+      "sound"
+    ],
+    "ناچنے": [
+      "naachne",
+      "dancing (“naachne lage” = started dancing)"
+    ],
+    "کھانے": [
+      "khaane",
+      "food; meal (oblique) (“khaane mein” = for the meal)"
+    ],
+    "بریانی": [
+      "biryaani",
+      "biryani"
+    ],
+    "قورمہ": [
+      "qorma",
+      "korma (rich meat curry)"
+    ],
+    "گاجر": [
+      "gaajar",
+      "carrot"
+    ],
+    "حلوہ": [
+      "halwa",
+      "halwa (sweet dish)"
+    ],
+    "اتنا": [
+      "itna",
+      "so much"
+    ],
+    "کھایا": [
+      "khaaya",
+      "ate"
+    ],
+    "مجھ": [
+      "mujh",
+      "me (“mujh se” = by me)"
+    ],
+    "اٹھا": [
+      "uṭha",
+      "get up (“mujh se uṭha bhi nahin ja raha tha” = I could hardly even get up)"
+    ],
+    "جا": [
+      "ja",
+      "(passive helper) (“uṭha nahin ja raha tha” = couldn't get up)"
+    ],
+    "رخصتی": [
+      "rukhsati",
+      "rukhsati (the bride's farewell from her parents' home)"
+    ],
+    "وقت": [
+      "waqt",
+      "time"
+    ],
+    "دونوں": [
+      "donon",
+      "both"
+    ],
+    "رو": [
+      "ro",
+      "cry (“ro paṛein” = burst into tears)"
+    ],
+    "پڑیں": [
+      "paṛein",
+      "(sudden action, f. pl.) (“ro paṛein” = burst into tears)"
+    ],
+    "واپس": [
+      "waapas",
+      "back"
+    ],
+    "آ": [
+      "aa",
+      "come (“aa kar” = after coming)"
+    ],
+    "ہمیں": [
+      "hamein",
+      "to us"
+    ],
+    "یاد": [
+      "yaad",
+      "memory (“yaad aate rahe” = kept coming back to us)"
+    ],
+    "آتے": [
+      "aate",
+      "coming (pl.) (“yaad aate rahe” = we kept remembering)"
+    ],
+    "گھر": [
+      "ghar",
+      "home"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "مہندی کی رسم کب ہوئی؟",
+      "english": "When did the mehndi ceremony take place?",
+      "options": [
+        {
+          "urdu": "شادی کے دن",
+          "english": "On the wedding day"
+        },
+        {
+          "urdu": "شادی سے دو دن پہلے",
+          "english": "Two days before the wedding"
+        },
+        {
+          "urdu": "شادی کے ایک ہفتے بعد",
+          "english": "A week after the wedding"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "کھانے میں میٹھا کیا تھا؟",
+      "english": "What was the dessert at the meal?",
+      "options": [
+        {
+          "urdu": "گاجر کا حلوہ",
+          "english": "Carrot halwa"
+        },
+        {
+          "urdu": "کھیر",
+          "english": "Kheer"
+        },
+        {
+          "urdu": "آئس کریم",
+          "english": "Ice cream"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "رخصتی کے وقت کون رو پڑا؟",
+      "english": "Who burst into tears at the rukhsati?",
+      "options": [
+        {
+          "urdu": "دولہا",
+          "english": "The groom"
+        },
+        {
+          "urdu": "کہانی سنانے والا",
+          "english": "The narrator"
+        },
+        {
+          "urdu": "ثنا اور اس کی امی",
+          "english": "Sana and her mother"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

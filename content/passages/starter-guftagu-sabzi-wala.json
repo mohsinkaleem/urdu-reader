@@ -1,0 +1,323 @@
+{
+  "id": "starter-guftagu-sabzi-wala",
+  "title": {
+    "urdu": "سبزی والے سے مول تول",
+    "english": "Conversation: Bargaining with the vegetable seller"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "A dialogue written for this app: haggling over tomatoes at a vegetable stall. Notice “kaise diye?” (how much are they going for?), the fractional prices “ḍeṛh sau” (150) and “paune do sau” (175), and how the customer uses familiar “tum” commands while the seller answers with polite “aap” forms.",
+  "sentences": [
+    {
+      "urdu": "گاہک: السلام علیکم بھائی، یہ ٹماٹر کیسے دیے؟",
+      "english": "Customer: Hello, brother, how much are these tomatoes going for?"
+    },
+    {
+      "urdu": "سبزی والا: وعلیکم السلام باجی، دو سو روپے کلو۔",
+      "english": "Vegetable seller: Hello, sister, two hundred rupees a kilo."
+    },
+    {
+      "urdu": "گاہک: دو سو؟",
+      "english": "Customer: Two hundred?"
+    },
+    {
+      "urdu": "گاہک: ارے بھائی، کل تو ڈیڑھ سو کے تھے!",
+      "english": "Customer: Come on, brother, yesterday they were a hundred and fifty!"
+    },
+    {
+      "urdu": "سبزی والا: باجی، منڈی میں ہی ریٹ بڑھ گیا ہے، ہم کیا کریں۔",
+      "english": "Vegetable seller: Sister, the rate has gone up at the wholesale market itself, what can we do?"
+    },
+    {
+      "urdu": "گاہک: اچھا، ڈیڑھ سو لگا لو، میں دو کلو لوں گی۔",
+      "english": "Customer: All right, make it a hundred and fifty and I’ll take two kilos."
+    },
+    {
+      "urdu": "سبزی والا: نہیں باجی، اتنے کے تو مجھے خود بھی نہیں پڑتے۔",
+      "english": "Vegetable seller: No, sister, they don’t even cost me that little myself."
+    },
+    {
+      "urdu": "سبزی والا: چلیں، آپ پکی گاہک ہیں، پونے دو سو لگا دیتا ہوں۔",
+      "english": "Vegetable seller: OK, you’re a regular customer, I’ll make it a hundred and seventy-five."
+    },
+    {
+      "urdu": "گاہک: ٹھیک ہے، اور ساتھ میں تھوڑا سا دھنیا اور ہری مرچ بھی ڈال دو۔",
+      "english": "Customer: Fine, and throw in a little coriander and some green chillies as well."
+    },
+    {
+      "urdu": "سبزی والا: جی ضرور، یہ لیں، دھنیا مرچ میری طرف سے۔",
+      "english": "Vegetable seller: Yes, of course, here you are, the coriander and chillies are on me."
+    },
+    {
+      "urdu": "گاہک: شکریہ بھائی، اللہ برکت دے۔",
+      "english": "Customer: Thank you, brother, may God bless your business."
+    }
+  ],
+  "glossary": {
+    "گاہک": [
+      "gaahak",
+      "customer"
+    ],
+    "السلام": [
+      "assalaam",
+      "peace (“assalaam-o-alaikum” = peace be upon you, the standard greeting)"
+    ],
+    "علیکم": [
+      "alaikum",
+      "upon you (“assalaam-o-alaikum” / “wa-alaikum assalaam”)"
+    ],
+    "وعلیکم": [
+      "wa-alaikum",
+      "and upon you (“wa-alaikum assalaam” = and peace be upon you too, the reply to salaam)"
+    ],
+    "بھائی": [
+      "bhaai",
+      "brother (friendly way to address a shopkeeper)"
+    ],
+    "ٹماٹر": [
+      "ṭamaaṭar",
+      "tomatoes"
+    ],
+    "کیسے": [
+      "kaise",
+      "how (“kaise diye?” = how much are you selling them for?)"
+    ],
+    "دیے": [
+      "diye",
+      "given (“kaise diye?” = what’s the price?)"
+    ],
+    "والا": [
+      "waala",
+      "seller; person in charge of (“sabzi waala” = vegetable seller)"
+    ],
+    "باجی": [
+      "baaji",
+      "sister (respectful way to address a woman)"
+    ],
+    "دو": [
+      "do",
+      "two; give, as a helper (“ḍaal do” = throw in)"
+    ],
+    "سو": [
+      "sau",
+      "hundred (“do sau” = 200)"
+    ],
+    "روپے": [
+      "rupe",
+      "rupees"
+    ],
+    "کلو": [
+      "kilo",
+      "kilo; per kilo"
+    ],
+    "ارے": [
+      "are",
+      "hey; come on (surprise or protest)"
+    ],
+    "کل": [
+      "kal",
+      "yesterday"
+    ],
+    "ڈیڑھ": [
+      "ḍeṛh",
+      "one and a half (“ḍeṛh sau” = 150)"
+    ],
+    "منڈی": [
+      "manḍi",
+      "wholesale market"
+    ],
+    "ریٹ": [
+      "reṭ",
+      "rate; price (from English)"
+    ],
+    "بڑھ": [
+      "baṛh",
+      "increase (“baṛh gaya hai” = has gone up)"
+    ],
+    "کیا": [
+      "kya",
+      "what (“hum kya karein” = what can we do?)"
+    ],
+    "کریں": [
+      "karein",
+      "(we) should do (“kya karein” = what can we do?)"
+    ],
+    "اچھا": [
+      "achchha",
+      "all right; OK"
+    ],
+    "لگا": [
+      "laga",
+      "put; charge (“laga lo” = make it (that price); “laga deta hoon” = I’ll charge)"
+    ],
+    "لو": [
+      "lo",
+      "take, as a helper (“laga lo” = make it, charge — familiar command)"
+    ],
+    "لوں": [
+      "loon",
+      "(I) take (“loon gi” = I’ll take)"
+    ],
+    "گی": [
+      "gi",
+      "will (f. future marker, “loon gi” = I will take)"
+    ],
+    "اتنے": [
+      "itne",
+      "so much; this much (oblique) (“itne ke” = at this price)"
+    ],
+    "خود": [
+      "khud",
+      "myself; oneself"
+    ],
+    "پڑتے": [
+      "paṛte",
+      "cost (to someone) (“mujhe nahin paṛte” = they don’t cost me that)"
+    ],
+    "چلیں": [
+      "chalein",
+      "OK then; come on (“chalein” = all right, let’s settle)"
+    ],
+    "پکی": [
+      "pakki",
+      "firm; regular (f.) (“pakki gaahak” = regular customer)"
+    ],
+    "پونے": [
+      "paune",
+      "a quarter less than (“paune do sau” = 175)"
+    ],
+    "دیتا": [
+      "deta",
+      "give, as a helper (“laga deta hoon” = I’ll make it)"
+    ],
+    "ٹھیک": [
+      "ṭheek",
+      "fine; right (“ṭheek hai” = OK)"
+    ],
+    "ساتھ": [
+      "saath",
+      "with (“saath mein” = along with it)"
+    ],
+    "تھوڑا": [
+      "thoṛa",
+      "a little"
+    ],
+    "سا": [
+      "sa",
+      "-ish; just (“thoṛa sa” = just a little)"
+    ],
+    "دھنیا": [
+      "dhaniya",
+      "coriander"
+    ],
+    "ہری": [
+      "hari",
+      "green (f.)"
+    ],
+    "مرچ": [
+      "mirch",
+      "chilli (“hari mirch” = green chilli)"
+    ],
+    "ڈال": [
+      "ḍaal",
+      "put (“ḍaal do” = throw in, add)"
+    ],
+    "جی": [
+      "ji",
+      "yes (polite)"
+    ],
+    "ضرور": [
+      "zaroor",
+      "certainly; of course"
+    ],
+    "لیں": [
+      "lein",
+      "take (polite) (“yeh lein” = here you are)"
+    ],
+    "طرف": [
+      "taraf",
+      "side (“meri taraf se” = from me, on the house)"
+    ],
+    "شکریہ": [
+      "shukriya",
+      "thank you"
+    ],
+    "اللہ": [
+      "allaah",
+      "God (“allaah barkat de” = may God bless (your business))"
+    ],
+    "برکت": [
+      "barkat",
+      "blessing; prosperity"
+    ],
+    "دے": [
+      "de",
+      "may (He) give (“barkat de” = may He bless)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "گاہک کو آخر میں ٹماٹر کس دام پر ملے؟",
+      "english": "At what price did the customer finally get the tomatoes?",
+      "options": [
+        {
+          "urdu": "دو سو روپے کلو",
+          "english": "200 rupees a kilo"
+        },
+        {
+          "urdu": "پونے دو سو روپے کلو",
+          "english": "175 rupees a kilo"
+        },
+        {
+          "urdu": "ڈیڑھ سو روپے کلو",
+          "english": "150 rupees a kilo"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "سبزی والے کے مطابق دام کیوں بڑھ گئے؟",
+      "english": "According to the seller, why have prices gone up?",
+      "options": [
+        {
+          "urdu": "منڈی میں ریٹ بڑھ گیا ہے",
+          "english": "The rate went up at the wholesale market"
+        },
+        {
+          "urdu": "بارش سے فصل خراب ہو گئی",
+          "english": "Rain ruined the crop"
+        },
+        {
+          "urdu": "دکان کا کرایہ بڑھ گیا ہے",
+          "english": "The shop rent went up"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "سبزی والے نے مفت میں کیا دیا؟",
+      "english": "What did the seller give for free?",
+      "options": [
+        {
+          "urdu": "آلو",
+          "english": "Potatoes"
+        },
+        {
+          "urdu": "پیاز",
+          "english": "Onions"
+        },
+        {
+          "urdu": "دھنیا اور ہری مرچ",
+          "english": "Coriander and green chillies"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

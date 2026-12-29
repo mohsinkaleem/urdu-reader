@@ -1,0 +1,392 @@
+{
+  "id": "poem-iqbal-tere-ishq-ki-intiha",
+  "title": {
+    "urdu": "ترے عشق کی انتہا چاہتا ہوں",
+    "english": "I Long for the Utmost of Your Love"
+  },
+  "category": "poetry",
+  "level": "medium",
+  "tags": [
+    "love",
+    "philosophy",
+    "ghazal"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ترے عشق کی انتہا چاہتا ہوں (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%AA%D8%B1%DB%92_%D8%B9%D8%B4%D9%82_%DA%A9%DB%8C_%D8%A7%D9%86%D8%AA%DB%81%D8%A7_%DA%86%D8%A7%DB%81%D8%AA%D8%A7_%DB%81%D9%88%DA%BA",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "A well-loved ghazal by Allama Muhammad Iqbal (1877–1938) from Bang-e-Dara, in which the lover — addressing God — asks for the very limit of love, prefers seeing Him face to face to the paradise of the pious, and boldly echoes Moses’ request on Mount Sinai. This is the complete poem.",
+  "sentences": [
+    {
+      "urdu": "ترے عشق کی انتہا چاہتا ہوں",
+      "english": "I long for the utmost limit of your love;",
+      "verse": true
+    },
+    {
+      "urdu": "مری سادگی دیکھ کیا چاہتا ہوں",
+      "english": "see my simplicity — what it is I want!",
+      "verse": true,
+      "explanation": {
+        "urdu": "شاعر کہتا ہے کہ میں تیرے عشق کی آخری حد تک پہنچنا چاہتا ہوں۔ پھر خود ہی کہتا ہے کہ میری سادگی تو دیکھو، جس عشق کی کوئی حد نہیں میں اس کی انتہا مانگ رہا ہوں۔",
+        "english": "The poet wants to reach the furthest limit of love, then smiles at his own naivety: he is asking for the end of something that has no end."
+      }
+    },
+    {
+      "urdu": "ستم ہو کہ ہو وعدۂ بے حجابی",
+      "english": "Whether it be cruelty or a promise to appear unveiled,",
+      "verse": true
+    },
+    {
+      "urdu": "کوئی بات صبرآزما چاہتا ہوں",
+      "english": "I want something that will test my patience.",
+      "verse": true,
+      "explanation": {
+        "urdu": "چاہے محبوب ظلم کرے یا بے پردہ ہو کر سامنے آنے کا وعدہ کرے، مجھے کوئی ایسی بات چاہیے جو میرے صبر کا امتحان لے۔",
+        "english": "Whether the beloved is cruel or promises to appear unveiled (and keeps him waiting), the lover wants something that tests his patience — love must involve trial."
+      }
+    },
+    {
+      "urdu": "یہ جنّت مبارک رہے زاہدوں کو",
+      "english": "May this paradise remain a blessing for the pious,",
+      "verse": true
+    },
+    {
+      "urdu": "کہ میں آپ کا سامنا چاہتا ہوں",
+      "english": "for I want to stand face to face with you.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جنت زاہدوں یعنی پرہیزگاروں کو مبارک ہو، وہ اسی کے لیے عبادت کرتے ہیں۔ میں تو صرف تیرا دیدار چاہتا ہوں، یعنی تیرے سامنے ہونا۔",
+        "english": "Let the “zaahid” (the pious ascetic) enjoy the paradise he worships for; the lover wants only to meet God face to face. Note the shift from intimate “tere” to respectful “aap”."
+      }
+    },
+    {
+      "urdu": "ذرا سا تو دل ہوں مگر شوخ اتنا",
+      "english": "I am only a tiny heart, yet so bold",
+      "verse": true
+    },
+    {
+      "urdu": "وہی لن ترانی سُنا چاہتا ہوں",
+      "english": "that I want to hear that same “You shall never see Me.”",
+      "verse": true,
+      "explanation": {
+        "urdu": "میں ایک چھوٹا سا دل ہوں مگر اتنا گستاخ کہ وہی جواب سننا چاہتا ہوں جو حضرت موسیٰؑ کو کوہِ طور پر ملا تھا: “لن ترانی” یعنی تم مجھے ہرگز نہیں دیکھ سکو گے۔",
+        "english": "“Lan taraani” (Arabic: “You will never see Me”) is God’s answer when Moses asked to see Him on Mount Sinai (Quran 7:143). The poet, small as he is, dares to make the same request — even to hear the same refusal."
+      }
+    },
+    {
+      "urdu": "کوئی دَم کا مہماں ہوں اے اہلِ محفل",
+      "english": "I am a guest of only a few moments, O people of the gathering;",
+      "verse": true
+    },
+    {
+      "urdu": "چراغِ سحَر ہوں، بُجھا چاہتا ہوں",
+      "english": "I am a lamp at dawn, about to go out.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے محفل والو، میں تھوڑی دیر کا مہمان ہوں۔ میں صبح کے چراغ کی طرح ہوں جو بس بجھنے والا ہے۔",
+        "english": "The poet tells the gathering he is a guest for only a moment — like a lamp still burning at dawn, about to be put out. “Bujha chaahta hoon” here means “am about to go out”."
+      }
+    },
+    {
+      "urdu": "بھری بزم میں راز کی بات کہہ دی",
+      "english": "In a crowded assembly I spoke the secret;",
+      "verse": true
+    },
+    {
+      "urdu": "بڑا بے ادب ہوں، سزا چاہتا ہوں",
+      "english": "I am very disrespectful — I ask for punishment.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میں نے بھری محفل میں عشق کا راز کھول دیا۔ یہ بڑی بے ادبی ہے، اس لیے میں سزا کا طالب ہوں۔",
+        "english": "The lover has revealed love’s secret in front of everyone — a breach of good manners — so he asks to be punished."
+      }
+    }
+  ],
+  "glossary": {
+    "ترے": [
+      "tire",
+      "your (poetic form of “tere”)"
+    ],
+    "عشق": [
+      "ishq",
+      "love"
+    ],
+    "کی": [
+      "ki",
+      "of (f.)"
+    ],
+    "انتہا": [
+      "intiha",
+      "utmost limit; extreme"
+    ],
+    "چاہتا": [
+      "chaahta",
+      "want (“chaahta hoon” = I want; after a verb form, “suna chaahta hoon” = want to hear; “bujha chaahta hoon” = am about to go out)"
+    ],
+    "ہوں": [
+      "hoon",
+      "am"
+    ],
+    "مری": [
+      "miri",
+      "my (poetic form of “meri”)"
+    ],
+    "سادگی": [
+      "saadgi",
+      "simplicity; naivety"
+    ],
+    "دیکھ": [
+      "dekh",
+      "see! (imperative)"
+    ],
+    "کیا": [
+      "kya",
+      "what"
+    ],
+    "ستم": [
+      "sitam",
+      "cruelty; tyranny"
+    ],
+    "ہو": [
+      "ho",
+      "be (“sitam ho keh ho …” = whether it be cruelty or …)"
+    ],
+    "کہ": [
+      "keh",
+      "or (“ho keh ho” = whether … or); for, because (“keh main” = for I)"
+    ],
+    "وعدۂ": [
+      "waada-e",
+      "promise (of …)"
+    ],
+    "بے": [
+      "be",
+      "without (prefix: “be-hijaabi” = being unveiled; “be-adab” = disrespectful)"
+    ],
+    "حجابی": [
+      "hijaabi",
+      "veiling (“waada-e-be-hijaabi” = a promise to appear unveiled)"
+    ],
+    "کوئی": [
+      "koi",
+      "some"
+    ],
+    "بات": [
+      "baat",
+      "thing; matter (“raaz ki baat” = a secret)"
+    ],
+    "صبرآزما": [
+      "sabr-aazma",
+      "testing one’s patience"
+    ],
+    "یہ": [
+      "yeh",
+      "this"
+    ],
+    "جنّت": [
+      "jannat",
+      "paradise"
+    ],
+    "مبارک": [
+      "mubaarak",
+      "blessed (“mubaarak rahe” = may it stay a blessing for)"
+    ],
+    "رہے": [
+      "rahe",
+      "may (it) remain"
+    ],
+    "زاہدوں": [
+      "zaahidon",
+      "the pious; ascetics (pl. oblique)"
+    ],
+    "کو": [
+      "ko",
+      "to; for"
+    ],
+    "میں": [
+      "main / mein",
+      "I / in (“bhari bazm mein” = in a crowded assembly)"
+    ],
+    "آپ": [
+      "aap",
+      "you (respectful; here God)"
+    ],
+    "کا": [
+      "ka",
+      "of"
+    ],
+    "سامنا": [
+      "saamna",
+      "meeting face to face"
+    ],
+    "ذرا": [
+      "zara",
+      "a little (“zara sa” = tiny)"
+    ],
+    "سا": [
+      "sa",
+      "-ish; like (“zara sa” = very small)"
+    ],
+    "تو": [
+      "to",
+      "just; only (emphasis: “zara sa to dil hoon” = I’m only a tiny heart)"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "مگر": [
+      "magar",
+      "but; yet"
+    ],
+    "شوخ": [
+      "shokh",
+      "bold; daring; playful"
+    ],
+    "اتنا": [
+      "itna",
+      "so; so much"
+    ],
+    "وہی": [
+      "wahi",
+      "the same"
+    ],
+    "لن": [
+      "lan",
+      "(Arabic) will never (“lan taraani” = you will never see Me)"
+    ],
+    "ترانی": [
+      "taraani",
+      "(Arabic) see Me (“lan taraani”: God’s reply to Moses on Mount Sinai)"
+    ],
+    "سُنا": [
+      "suna",
+      "hear (“suna chaahta hoon” = want to hear)"
+    ],
+    "دَم": [
+      "dam",
+      "breath; moment (“koi dam ka mehmaan” = a guest for a few moments)"
+    ],
+    "مہماں": [
+      "mehmaan",
+      "guest (poetic form of “mehmaan”)"
+    ],
+    "اے": [
+      "ae",
+      "O (addressing someone)"
+    ],
+    "اہلِ": [
+      "ahl-e",
+      "people (of …) (“ahl-e-mehfil” = people of the gathering)"
+    ],
+    "محفل": [
+      "mehfil",
+      "gathering"
+    ],
+    "چراغِ": [
+      "chiraagh-e",
+      "lamp (of …) (“chiraagh-e-sehar” = a lamp at dawn)"
+    ],
+    "سحَر": [
+      "sehar",
+      "dawn"
+    ],
+    "بُجھا": [
+      "bujha",
+      "go out; be put out (“bujha chaahta hoon” = am about to go out)"
+    ],
+    "بھری": [
+      "bhari",
+      "full; crowded (“bhari bazm” = a crowded assembly)"
+    ],
+    "بزم": [
+      "bazm",
+      "assembly; gathering"
+    ],
+    "راز": [
+      "raaz",
+      "secret"
+    ],
+    "کہہ": [
+      "keh",
+      "say (“keh di” = said it out)"
+    ],
+    "دی": [
+      "di",
+      "(completed action: “keh di” = said it out)"
+    ],
+    "بڑا": [
+      "baṛa",
+      "very; big"
+    ],
+    "ادب": [
+      "adab",
+      "respect; manners (“be-adab” = disrespectful)"
+    ],
+    "سزا": [
+      "saza",
+      "punishment"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر جنت کے بجائے کیا چاہتا ہے؟",
+      "english": "What does the poet want instead of paradise?",
+      "options": [
+        {
+          "urdu": "لمبی عمر",
+          "english": "a long life"
+        },
+        {
+          "urdu": "آپ کا سامنا، یعنی خدا کا دیدار",
+          "english": "to meet God face to face"
+        },
+        {
+          "urdu": "دنیا کی دولت",
+          "english": "the wealth of the world"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر خود کو “چراغِ سحر” کیوں کہتا ہے؟",
+      "english": "Why does the poet call himself a “lamp at dawn”?",
+      "options": [
+        {
+          "urdu": "کیونکہ وہ صبح جلدی اٹھتا ہے",
+          "english": "because he wakes up early"
+        },
+        {
+          "urdu": "کیونکہ وہ بہت روشن ہے",
+          "english": "because he shines very brightly"
+        },
+        {
+          "urdu": "کیونکہ وہ تھوڑی دیر کا مہمان ہے اور جلد بجھنے والا ہے",
+          "english": "because he is a guest for a short while and will soon go out"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "شاعر سزا کیوں چاہتا ہے؟",
+      "english": "Why does the poet ask for punishment?",
+      "options": [
+        {
+          "urdu": "اس نے بھری محفل میں راز کی بات کہہ دی",
+          "english": "he told a secret in a crowded gathering"
+        },
+        {
+          "urdu": "اس نے جنت کو برا کہا",
+          "english": "he spoke ill of paradise"
+        },
+        {
+          "urdu": "اس نے اپنا وعدہ توڑا",
+          "english": "he broke his promise"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "id": "starter-park-ki-sair",
+  "title": {
+    "urdu": "پارک کی سیر",
+    "english": "A walk in the park"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "everyday",
+    "nature"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "An everyday story written for this app: a family's Saturday evening in the park, with ducks on the pond and a balloon that gets away.",
+  "sentences": [
+    {
+      "urdu": "ہفتے کی شام ہم سب گھر والے قریبی پارک گئے۔",
+      "english": "On Saturday evening, the whole family went to the nearby park."
+    },
+    {
+      "urdu": "ابو اور امی آہستہ آہستہ ٹریک پر چلنے لگے۔",
+      "english": "Dad and Mum began walking slowly along the track."
+    },
+    {
+      "urdu": "میں اور میرا چھوٹا بھائی احمد سیدھے تالاب کی طرف بھاگے۔",
+      "english": "My little brother Ahmed and I ran straight to the pond."
+    },
+    {
+      "urdu": "پانی میں بہت سی بطخیں تیر رہی تھیں۔",
+      "english": "Lots of ducks were swimming in the water."
+    },
+    {
+      "urdu": "احمد نے انہیں روٹی کے ٹکڑے ڈالے تو وہ سب ہماری طرف آ گئیں۔",
+      "english": "When Ahmed threw them some pieces of bread, they all came towards us."
+    },
+    {
+      "urdu": "پارک کے دروازے پر ایک بوڑھا آدمی رنگ برنگے غبارے بیچ رہا تھا۔",
+      "english": "At the park gate, an old man was selling colourful balloons."
+    },
+    {
+      "urdu": "ابو نے احمد کو ایک لال غبارہ لے کر دیا۔",
+      "english": "Dad bought Ahmed a red balloon."
+    },
+    {
+      "urdu": "لیکن تھوڑی دیر بعد غبارہ اس کے ہاتھ سے چھوٹ کر آسمان میں اڑ گیا۔",
+      "english": "But a little later the balloon slipped out of his hand and flew up into the sky."
+    },
+    {
+      "urdu": "احمد رونے لگا، اس لیے غبارے والے نے اسے ایک اور غبارہ مفت دے دیا۔",
+      "english": "Ahmed started to cry, so the balloon seller gave him another balloon for free."
+    },
+    {
+      "urdu": "اندھیرا ہونے سے پہلے ہم خوشی خوشی گھر لوٹ آئے۔",
+      "english": "We came back home happily before it got dark."
+    }
+  ],
+  "glossary": {
+    "ہفتے": [
+      "hafte",
+      "Saturday (oblique) (“hafte ki shaam” = Saturday evening)"
+    ],
+    "شام": [
+      "shaam",
+      "evening"
+    ],
+    "گھر": [
+      "ghar",
+      "home (“ghar waale” = family)"
+    ],
+    "قریبی": [
+      "qareebi",
+      "nearby"
+    ],
+    "پارک": [
+      "paark",
+      "park"
+    ],
+    "ابو": [
+      "abbu",
+      "dad"
+    ],
+    "امی": [
+      "ammi",
+      "mum"
+    ],
+    "آہستہ": [
+      "aahista",
+      "slowly (“aahista aahista” = slowly, at a gentle pace)"
+    ],
+    "ٹریک": [
+      "ṭraik",
+      "(walking) track"
+    ],
+    "چلنے": [
+      "chalne",
+      "walking (“chalne lage” = began to walk)"
+    ],
+    "لگے": [
+      "lage",
+      "began (pl.)"
+    ],
+    "چھوٹا": [
+      "chhoṭa",
+      "little; younger"
+    ],
+    "بھائی": [
+      "bhaai",
+      "brother"
+    ],
+    "احمد": [
+      "ahmad",
+      "Ahmed (name)"
+    ],
+    "سیدھے": [
+      "seedhe",
+      "straight"
+    ],
+    "تالاب": [
+      "taalaab",
+      "pond"
+    ],
+    "طرف": [
+      "taraf",
+      "direction (“ki taraf” = towards)"
+    ],
+    "بھاگے": [
+      "bhaage",
+      "ran (pl.)"
+    ],
+    "پانی": [
+      "paani",
+      "water"
+    ],
+    "سی": [
+      "si",
+      "(“bahut si” = lots of) (f.)"
+    ],
+    "بطخیں": [
+      "baṭakhein",
+      "ducks (f. pl.)"
+    ],
+    "تیر": [
+      "tair",
+      "swim (“tair rahi theen” = were swimming)"
+    ],
+    "تھیں": [
+      "theen",
+      "were (f. pl.)"
+    ],
+    "انہیں": [
+      "unhein",
+      "to them"
+    ],
+    "روٹی": [
+      "roṭi",
+      "bread; roti"
+    ],
+    "ٹکڑے": [
+      "ṭukṛe",
+      "pieces"
+    ],
+    "ڈالے": [
+      "ḍaale",
+      "threw; tossed (pl.)"
+    ],
+    "ہماری": [
+      "hamaari",
+      "our (f.) (“hamaari taraf” = towards us)"
+    ],
+    "آ": [
+      "aa",
+      "come (“aa gaeen” = came over)"
+    ],
+    "گئیں": [
+      "gaeen",
+      "(completed action, f. pl.) (“aa gaeen” = came over)"
+    ],
+    "دروازے": [
+      "darwaaze",
+      "gate; door (oblique)"
+    ],
+    "بوڑھا": [
+      "booṛha",
+      "old"
+    ],
+    "آدمی": [
+      "aadmi",
+      "man"
+    ],
+    "رنگ": [
+      "rang",
+      "colour (“rang birange” = colourful)"
+    ],
+    "برنگے": [
+      "birange",
+      "(“rang birange” = colourful, of many colours)"
+    ],
+    "غبارے": [
+      "ghubaare",
+      "balloons; balloon (oblique) (“ghubaare waale” = balloon seller)"
+    ],
+    "بیچ": [
+      "bech",
+      "sell (“bech raha tha” = was selling)"
+    ],
+    "لال": [
+      "laal",
+      "red"
+    ],
+    "غبارہ": [
+      "ghubaara",
+      "balloon"
+    ],
+    "لے": [
+      "le",
+      "take (“le kar diya” = bought for him)"
+    ],
+    "تھوڑی": [
+      "thoṛi",
+      "a little (f.) (“thoṛi der” = a little while)"
+    ],
+    "دیر": [
+      "der",
+      "while; time"
+    ],
+    "ہاتھ": [
+      "haath",
+      "hand"
+    ],
+    "چھوٹ": [
+      "chhooṭ",
+      "slip loose (“chhooṭ kar” = slipping free)"
+    ],
+    "آسمان": [
+      "aasmaan",
+      "sky"
+    ],
+    "اڑ": [
+      "uṛ",
+      "fly (“uṛ gaya” = flew away)"
+    ],
+    "رونے": [
+      "rone",
+      "crying (“rone laga” = started to cry)"
+    ],
+    "لگا": [
+      "laga",
+      "began (“rone laga” = started to cry)"
+    ],
+    "اسے": [
+      "use",
+      "(to) him"
+    ],
+    "اور": [
+      "aur",
+      "and; more (“ek aur” = another)"
+    ],
+    "مفت": [
+      "muft",
+      "free (of charge)"
+    ],
+    "دے": [
+      "de",
+      "give (“de diya” = gave)"
+    ],
+    "اندھیرا": [
+      "andhera",
+      "darkness (“andhera hone se pehle” = before it got dark)"
+    ],
+    "پہلے": [
+      "pehle",
+      "before"
+    ],
+    "خوشی": [
+      "khushi",
+      "happiness (“khushi khushi” = happily)"
+    ],
+    "لوٹ": [
+      "lauṭ",
+      "return (“lauṭ aaye” = came back)"
+    ],
+    "آئے": [
+      "aaye",
+      "came (pl.)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "بچے سب سے پہلے کہاں گئے؟",
+      "english": "Where did the children go first?",
+      "options": [
+        {
+          "urdu": "ٹریک پر",
+          "english": "To the track"
+        },
+        {
+          "urdu": "تالاب کی طرف",
+          "english": "To the pond"
+        },
+        {
+          "urdu": "پارک کے دروازے پر",
+          "english": "To the park gate"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "احمد کیوں رونے لگا؟",
+      "english": "Why did Ahmed start crying?",
+      "options": [
+        {
+          "urdu": "بطخ نے اسے کاٹ لیا",
+          "english": "A duck bit him"
+        },
+        {
+          "urdu": "وہ گر گیا",
+          "english": "He fell over"
+        },
+        {
+          "urdu": "اس کا غبارہ اڑ گیا",
+          "english": "His balloon flew away"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "غبارے والے نے دوسرا غبارہ کیسے دیا؟",
+      "english": "How did the balloon seller give Ahmed the second balloon?",
+      "options": [
+        {
+          "urdu": "مفت",
+          "english": "For free"
+        },
+        {
+          "urdu": "دس روپے میں",
+          "english": "For ten rupees"
+        },
+        {
+          "urdu": "آدھی قیمت پر",
+          "english": "At half price"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

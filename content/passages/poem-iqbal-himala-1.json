@@ -1,0 +1,717 @@
+{
+  "id": "poem-iqbal-himala-1",
+  "title": {
+    "urdu": "ہمالہ",
+    "english": "Himala"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "nature",
+    "homeland",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ہمالہ (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%DB%81%D9%85%D8%A7%D9%84%DB%81",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "The opening poem of Iqbal’s Bang-e-Dara (1924), first published in 1901: a grand address to the Himalaya as India’s ancient guardian, its snow, clouds and lightning painted in rich Persian imagery. Part 1 of 2 (lines 1–24).",
+  "series": {
+    "id": "poem-iqbal-himala",
+    "title": "Himala",
+    "part": 1,
+    "of": 2
+  },
+  "sentences": [
+    {
+      "urdu": "اے ہمالہ! اے فصیلِ کشورِ ہندوستاں",
+      "english": "O Himalaya! O rampart of the realm of Hindustan,",
+      "verse": true
+    },
+    {
+      "urdu": "چُومتا ہے تیری پیشانی کو جھُک کر آسماں",
+      "english": "the sky bends down to kiss your forehead.",
+      "verse": true,
+      "explanation": {
+        "urdu": "شاعر ہمالہ سے مخاطب ہے اور کہتا ہے کہ تو ہندوستان کی حفاظتی دیوار ہے۔ تو اتنا اونچا ہے کہ آسمان جھک کر تیرا ماتھا چومتا ہے۔",
+        "english": "The poet addresses the Himalaya as the protective wall of India. It is so high that the sky seems to bow down to kiss its forehead."
+      }
+    },
+    {
+      "urdu": "تجھ میں کُچھ پیدا نہیں دیرینہ روزی کے نشاں",
+      "english": "In you no signs of old age appear;",
+      "verse": true
+    },
+    {
+      "urdu": "تُو جواں ہے گردشِ شام و سحَر کے درمیاں",
+      "english": "you stay young amid the turning of evening and dawn.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تو بہت پرانا ہے لیکن تجھ میں بڑھاپے کی کوئی نشانی نظر نہیں آتی۔ صبح و شام کے چکر یعنی زمانہ گزرنے کے باوجود تو آج بھی جوان ہے۔",
+        "english": "The mountain is immeasurably old, yet it shows no sign of age; the endless cycle of days and nights has not made it any older."
+      }
+    },
+    {
+      "urdu": "ایک جلوہ تھا کلیمِ طُورِ سینا کے لیے",
+      "english": "For the Kaleem of Mount Sinai there was a single glimpse;",
+      "verse": true
+    },
+    {
+      "urdu": "تُو تجلّی ہے سراپا چشمِ بینا کے لیے",
+      "english": "for the seeing eye, you are radiance from head to foot.",
+      "verse": true,
+      "explanation": {
+        "urdu": "حضرت موسیٰؑ کو کوہِ طور پر خدا کے نور کا صرف ایک جلوہ دکھایا گیا تھا، مگر دیکھنے والی آنکھ کے لیے تو پورے کا پورا خدا کی تجلی ہے۔",
+        "english": "Moses, called “Kaleem” (the one who spoke with God), saw a single flash of divine light on Mount Sinai. For anyone with a truly seeing eye, the whole Himalaya is such a manifestation of God’s glory."
+      }
+    },
+    {
+      "urdu": "امتحانِ دیدۂ ظاہر میں کوہستاں ہے تُو",
+      "english": "To the test of the outward eye, you are a mountain range;",
+      "verse": true
+    },
+    {
+      "urdu": "پاسباں اپنا ہے تو، دیوارِ ہندُستاں ہے تُو",
+      "english": "you are our own guardian, you are the wall of Hindustan.",
+      "verse": true,
+      "explanation": {
+        "urdu": "ظاہری آنکھ سے دیکھیں تو تو صرف ایک پہاڑی سلسلہ ہے، لیکن حقیقت میں تو ہمارا نگہبان اور ہندوستان کی حفاظتی دیوار ہے۔",
+        "english": "To the ordinary eye it is just a range of mountains, but in truth it is the country’s guardian and its wall."
+      }
+    },
+    {
+      "urdu": "مطلعِ اوّل فلک جس کا ہو وہ دِیواں ہے تُو",
+      "english": "You are that diwan whose very first matla is the sky;",
+      "verse": true
+    },
+    {
+      "urdu": "سُوئے خلوت گاہِ دل دامن کشِ انساں ہے تُو",
+      "english": "you draw man by the hem towards the heart’s place of solitude.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جس طرح دیوان کا پہلا مطلع سب سے نمایاں ہوتا ہے، اسی طرح تو ایک ایسا دیوان ہے جس کا پہلا شعر آسمان ہے۔ تو انسان کا دامن پکڑ کر اسے دل کی تنہائی یعنی غور و فکر کی طرف کھینچتا ہے۔",
+        "english": "A diwan is a poet’s collected poems, and the matla is the opening couplet. The Himalaya is a diwan that opens with the sky itself. It also tugs at people’s sleeves, drawing them away from the world towards solitude and reflection."
+      }
+    },
+    {
+      "urdu": "برف نے باندھی ہے دستارِ فضیلت تیرے سر",
+      "english": "Snow has tied the turban of distinction on your head,",
+      "verse": true
+    },
+    {
+      "urdu": "خندہ زن ہے جو کُلاہِ مہرِ عالم تاب پر",
+      "english": "a turban that laughs at the crown of the world-illuminating sun.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تیری چوٹیوں پر جمی برف ایسی ہے جیسے تیرے سر پر عزت کی پگڑی باندھی گئی ہو۔ یہ سفید پگڑی دنیا کو روشن کرنے والے سورج کے تاج پر بھی ہنستی ہے۔",
+        "english": "“Dastaar-e-fazeelat” is the turban given to a scholar on completing his studies, a mark of honour. The snow on the peaks is such a turban, so splendid that it laughs at the sun’s crown."
+      }
+    },
+    {
+      "urdu": "تیری عمرِ رفتہ کی اک آن ہے عہدِ کُہن",
+      "english": "The ancient age is but a moment of your bygone life;",
+      "verse": true
+    },
+    {
+      "urdu": "وادیوں میں ہیں تری کالی گھٹائیں خیمہ زن",
+      "english": "in your valleys the dark rain clouds have pitched their tents.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جسے ہم پرانا زمانہ کہتے ہیں وہ تیری گزری ہوئی عمر کا صرف ایک لمحہ ہے۔ تیری وادیوں میں کالے بادل اس طرح ٹھہرے ہیں جیسے انھوں نے خیمے لگا رکھے ہوں۔",
+        "english": "What we call ancient history is only a moment in the mountain’s long life. Dark clouds settle in its valleys like an army camped in tents."
+      }
+    },
+    {
+      "urdu": "چوٹیاں تیری ثریّا سے ہیں سرگرمِ سخن",
+      "english": "Your peaks are deep in conversation with the Pleiades;",
+      "verse": true
+    },
+    {
+      "urdu": "تُو زمیں پر اور پہنائے فلک تیرا وطن",
+      "english": "you stand on the earth, yet the vastness of the sky is your home.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تیری چوٹیاں اتنی اونچی ہیں کہ ثریا کے ستاروں سے باتیں کرتی ہیں۔ تو زمین پر کھڑا ہے مگر تیرا اصل گھر آسمان کی وسعت ہے۔",
+        "english": "The peaks are so high that they talk with the stars of the Pleiades. The mountain stands on earth, but its true home is the vast sky."
+      }
+    },
+    {
+      "urdu": "چشمۂ دامن ترا آئینۂ سیّال ہے",
+      "english": "The stream at your foot is a flowing mirror,",
+      "verse": true
+    },
+    {
+      "urdu": "دامنِ موجِ ہوا جس کے لیے رُومال ہے",
+      "english": "for which the hem of the wind’s wave serves as a handkerchief.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تیرے دامن میں بہنے والا چشمہ ایک بہتا ہوا آئینہ ہے، اور ہوا کی لہر رومال بن کر اسے صاف کرتی ہے۔",
+        "english": "“Daaman” (hem) here means the foot of the mountain. The stream there is a liquid mirror, and the passing breeze wipes it like a handkerchief."
+      }
+    },
+    {
+      "urdu": "ابر کے ہاتھوں میں رہوارِ ہوا کے واسطے",
+      "english": "Into the hands of the cloud, for the steed of the wind,",
+      "verse": true
+    },
+    {
+      "urdu": "تازیانہ دے دیا برقِ سرِ کُہسار نے",
+      "english": "the lightning on the mountain top has given a whip.",
+      "verse": true,
+      "explanation": {
+        "urdu": "پہاڑ کی چوٹی پر چمکنے والی بجلی نے گویا بادل کے ہاتھ میں کوڑا دے دیا ہے تاکہ وہ ہوا کے گھوڑے کو تیز دوڑائے۔",
+        "english": "The lightning flashing over the peaks is pictured as a whip handed to the cloud, so that it can drive the wind on like a horse."
+      }
+    },
+    {
+      "urdu": "اے ہمالہ کوئی بازی گاہ ہے تُو بھی، جسے",
+      "english": "O Himalaya, are you too some playground, which",
+      "verse": true
+    },
+    {
+      "urdu": "دستِ قُدرت نے بنایا ہے عناصِر کے لیے",
+      "english": "the hand of Nature has made for the elements?",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے ہمالہ! کیا تو بھی کوئی کھیل کا میدان ہے جسے قدرت کے ہاتھ نے ہوا، بادل، پانی اور بجلی جیسے عناصر کے کھیلنے کے لیے بنایا ہے؟",
+        "english": "Wind, cloud, water and lightning all play over the mountain, so the poet wonders whether Nature built it as a playground for the elements."
+      }
+    },
+    {
+      "urdu": "ہائے کیا فرطِ طرب میں جھُومتا جاتا ہے ابر",
+      "english": "Ah, how the cloud keeps swaying in its overflowing joy!",
+      "verse": true
+    },
+    {
+      "urdu": "فیلِ بے زنجیر کی صُورت اُڑا جاتا ہے ابر",
+      "english": "Like an unchained elephant the cloud goes flying along.",
+      "verse": true,
+      "explanation": {
+        "urdu": "بادل خوشی سے جھومتا ہوا چلا جا رہا ہے، جیسے کوئی ہاتھی زنجیر سے آزاد ہو کر بھاگ رہا ہو۔",
+        "english": "The huge dark cloud rolls along, swaying with joy, like an elephant that has broken free of its chains."
+      }
+    }
+  ],
+  "glossary": {
+    "اے": [
+      "ae",
+      "O (calling someone)"
+    ],
+    "ہمالہ": [
+      "himaala",
+      "the Himalaya"
+    ],
+    "فصیل": [
+      "faseel",
+      "rampart; city wall (“faseel-e-kishwar-e-hindustaan” = rampart of the land of India)"
+    ],
+    "کشور": [
+      "kishwar",
+      "country; realm (Persian)"
+    ],
+    "ہندوستاں": [
+      "hindustaan",
+      "India (poetic form of “hindustaan”)"
+    ],
+    "چومتا": [
+      "choomta",
+      "kisses (m.)"
+    ],
+    "تیری": [
+      "teri",
+      "your (f.) (intimate)"
+    ],
+    "پیشانی": [
+      "peshaani",
+      "forehead"
+    ],
+    "جھک": [
+      "jhuk",
+      "bend; bow (“jhuk kar” = bending down)"
+    ],
+    "آسماں": [
+      "aasmaan",
+      "sky (poetic form of “aasmaan”)"
+    ],
+    "تجھ": [
+      "tujh",
+      "you (oblique of “tu”) (“tujh mein” = in you)"
+    ],
+    "میں": [
+      "mein",
+      "in"
+    ],
+    "پیدا": [
+      "paida",
+      "appearing; visible (“paida nahin” = do not appear)"
+    ],
+    "دیرینہ": [
+      "dereena",
+      "old; long-standing (“dereena-roozi” = great age)"
+    ],
+    "روزی": [
+      "roozi",
+      "days (only in “dereena-roozi” = length of days, old age; usually “livelihood”)"
+    ],
+    "نشاں": [
+      "nishaan",
+      "signs; marks (poetic form of “nishaan”)"
+    ],
+    "تو": [
+      "tu",
+      "you (intimate)"
+    ],
+    "جواں": [
+      "jawaan",
+      "young (poetic form of “jawaan”)"
+    ],
+    "گردش": [
+      "gardish",
+      "turning; revolution (“gardish-e-shaam o sahar” = the cycle of evening and dawn; “gardish-e-ayyaam” = the turning of the days)"
+    ],
+    "درمیاں": [
+      "darmiyaan",
+      "amid; between (poetic form of “darmiyaan”)"
+    ],
+    "جلوہ": [
+      "jalwa",
+      "glimpse; manifestation (of divine light)"
+    ],
+    "کلیم": [
+      "kaleem",
+      "one who spoke (with God): title of Moses (“kaleem-e-toor-e-seena” = Moses of Mount Sinai)"
+    ],
+    "طور": [
+      "toor",
+      "Mount Tur, where Moses saw God’s light"
+    ],
+    "سینا": [
+      "seena",
+      "Sinai"
+    ],
+    "تجلی": [
+      "tajalli",
+      "divine radiance; manifestation of light"
+    ],
+    "سراپا": [
+      "saraapa",
+      "from head to foot; entirely"
+    ],
+    "چشم": [
+      "chashm",
+      "eye (Persian) (“chashm-e-beena” = the seeing eye)"
+    ],
+    "بینا": [
+      "beena",
+      "seeing; perceptive"
+    ],
+    "امتحان": [
+      "imtihaan",
+      "test; scrutiny (“imtihaan-e-deeda-e-zaahir” = the judgement of the outward eye)"
+    ],
+    "دیدۂ": [
+      "deeda-e",
+      "eye (Persian) (“deeda-e-zaahir” = the outward eye)"
+    ],
+    "ظاہر": [
+      "zaahir",
+      "outward; apparent"
+    ],
+    "کوہستاں": [
+      "kohistaan",
+      "mountain range; mountainous land"
+    ],
+    "پاسباں": [
+      "paasbaan",
+      "guardian; sentry"
+    ],
+    "اپنا": [
+      "apna",
+      "our own (“paasbaan apna” = our own guardian)"
+    ],
+    "دیوار": [
+      "deewaar",
+      "wall (“deewaar-e-hindustaan” = the wall of India)"
+    ],
+    "ہندستاں": [
+      "hindustaan",
+      "India (poetic spelling of “hindustaan”)"
+    ],
+    "مطلع": [
+      "matla",
+      "opening couplet of a ghazal or diwan (“matla-e-awwal” = the very first opening couplet)"
+    ],
+    "اول": [
+      "awwal",
+      "first"
+    ],
+    "فلک": [
+      "falak",
+      "sky; heavens (“pahnaa-e-falak” = the vastness of the sky)"
+    ],
+    "دیواں": [
+      "deewaan",
+      "diwan: a poet’s collected poems (poetic form of “deewaan”)"
+    ],
+    "سوئے": [
+      "soo-e",
+      "towards (Persian)"
+    ],
+    "خلوت": [
+      "khalwat",
+      "solitude; seclusion (“khalwat-gaah-e-dil” = the heart’s place of solitude; “khalwat-khaana” = house of solitude)"
+    ],
+    "گاہ": [
+      "gaah",
+      "place (“khalwat-gaah” = place of solitude; “baazi-gaah” = playground)"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "دامن": [
+      "daaman",
+      "hem; foot of a mountain (“daaman-kash” = tugging at the hem; “chashma-e-daaman” = the stream at your foot)"
+    ],
+    "کش": [
+      "kash",
+      "pulling (“daaman-kash” = tugging at one’s hem, drawing towards)"
+    ],
+    "انساں": [
+      "insaan",
+      "human being; man (poetic form of “insaan”)"
+    ],
+    "برف": [
+      "barf",
+      "snow"
+    ],
+    "باندھی": [
+      "baandhi",
+      "tied (f.)"
+    ],
+    "دستار": [
+      "dastaar",
+      "turban (“dastaar-e-fazeelat” = turban of honour, given to graduating scholars)"
+    ],
+    "فضیلت": [
+      "fazeelat",
+      "excellence; distinction"
+    ],
+    "تیرے": [
+      "tere",
+      "your (oblique) (“tere sar” = on your head)"
+    ],
+    "سر": [
+      "sar",
+      "head (“tere sar” = on your head); top (“sar-e-kohsaar” = on the mountain top)"
+    ],
+    "خندہ": [
+      "khanda",
+      "laughter (“khanda-zan” = laughing at, mocking)"
+    ],
+    "زن": [
+      "zan",
+      "striking; doing (“khanda-zan” = laughing at; “khaima-zan” = encamped)"
+    ],
+    "کلاہ": [
+      "kulaah",
+      "cap; crown"
+    ],
+    "مہر": [
+      "mehr",
+      "sun (Persian) (“mehr-e-aalam-taab” = the world-illuminating sun)"
+    ],
+    "عالم": [
+      "aalam",
+      "world"
+    ],
+    "تاب": [
+      "taab",
+      "illuminating (“aalam-taab” = lighting up the world)"
+    ],
+    "عمر": [
+      "umr",
+      "age; life (“umr-e-rafta” = past life)"
+    ],
+    "رفتہ": [
+      "rafta",
+      "gone by; past"
+    ],
+    "اک": [
+      "ik",
+      "one; a (short form of “ek”)"
+    ],
+    "آن": [
+      "aan",
+      "moment; instant"
+    ],
+    "عہد": [
+      "ahd",
+      "age; era (“ahd-e-kuhan” = ancient times)"
+    ],
+    "کہن": [
+      "kuhan",
+      "old; ancient"
+    ],
+    "وادیوں": [
+      "waadiyon",
+      "valleys (oblique pl.)"
+    ],
+    "تری": [
+      "teri",
+      "your (f.) (short poetic spelling of “teri”)"
+    ],
+    "کالی": [
+      "kaali",
+      "black; dark (f.)"
+    ],
+    "گھٹائیں": [
+      "ghaṭaaen",
+      "dark rain clouds (pl.)"
+    ],
+    "خیمہ": [
+      "khaima",
+      "tent (“khaima-zan” = encamped, having pitched tents)"
+    ],
+    "چوٹیاں": [
+      "choṭiyaan",
+      "peaks (pl.)"
+    ],
+    "ثریا": [
+      "surayya",
+      "the Pleiades (star cluster)"
+    ],
+    "سرگرم": [
+      "sargarm",
+      "busy; engaged (“sargarm-e-sukhan” = deep in conversation)"
+    ],
+    "سخن": [
+      "sukhan",
+      "speech; conversation"
+    ],
+    "زمیں": [
+      "zameen",
+      "earth (poetic form of “zameen”)"
+    ],
+    "پہنائے": [
+      "pahnaa-e",
+      "expanse; breadth (“pahnaa-e-falak” = the vastness of the sky)"
+    ],
+    "تیرا": [
+      "tera",
+      "your (m.)"
+    ],
+    "وطن": [
+      "watan",
+      "home; homeland"
+    ],
+    "چشمۂ": [
+      "chashma-e",
+      "spring; stream (“chashma-e-daaman” = the stream at your foot)"
+    ],
+    "ترا": [
+      "tera",
+      "your (m.) (short poetic spelling of “tera”)"
+    ],
+    "آئینۂ": [
+      "aaina-e",
+      "mirror (“aaina-e-sayyaal” = a flowing mirror)"
+    ],
+    "سیال": [
+      "sayyaal",
+      "flowing; liquid"
+    ],
+    "موج": [
+      "mauj",
+      "wave (“mauj-e-hawa” = a wave of wind; “mauj-e-naseem” = a wave of breeze)"
+    ],
+    "ہوا": [
+      "hawa",
+      "wind; air"
+    ],
+    "رومال": [
+      "roomaal",
+      "handkerchief"
+    ],
+    "ابر": [
+      "abr",
+      "cloud"
+    ],
+    "ہاتھوں": [
+      "haathon",
+      "hands (oblique pl.)"
+    ],
+    "رہوار": [
+      "rahwaar",
+      "swift horse; steed (“rahwaar-e-hawa” = the steed of the wind)"
+    ],
+    "واسطے": [
+      "waaste",
+      "for (“ke waaste” = for)"
+    ],
+    "تازیانہ": [
+      "taaziyaana",
+      "whip"
+    ],
+    "دے": [
+      "de",
+      "give (“de diya” = has given)"
+    ],
+    "برق": [
+      "barq",
+      "lightning (“barq-e-sar-e-kohsaar” = the lightning on the mountain top)"
+    ],
+    "کہسار": [
+      "kohsaar",
+      "mountain; mountains"
+    ],
+    "بازی": [
+      "baazi",
+      "play; game (“baazi-gaah” = playground)"
+    ],
+    "جسے": [
+      "jise",
+      "which (object) (= jis ko)"
+    ],
+    "دست": [
+      "dast",
+      "hand (Persian) (“dast-e-qudrat” = the hand of Nature; “dast-e-gulcheen” = the flower-picker’s hand)"
+    ],
+    "قدرت": [
+      "qudrat",
+      "Nature; the power of God"
+    ],
+    "بنایا": [
+      "banaaya",
+      "made"
+    ],
+    "عناصر": [
+      "anaasir",
+      "the elements (pl. of “unsur”)"
+    ],
+    "ہائے": [
+      "haae",
+      "ah! (exclamation)"
+    ],
+    "کیا": [
+      "kya",
+      "how! (exclamation)"
+    ],
+    "فرط": [
+      "fart",
+      "excess; overflow (“fart-e-tarab” = overflowing joy)"
+    ],
+    "طرب": [
+      "tarab",
+      "joy; delight"
+    ],
+    "جھومتا": [
+      "jhoomta",
+      "swaying (m.) (“jhoomta jaata hai” = keeps swaying)"
+    ],
+    "جاتا": [
+      "jaata",
+      "goes on (“jhoomta jaata hai” = keeps swaying; “uṛa jaata hai” = goes flying along)"
+    ],
+    "فیل": [
+      "feel",
+      "elephant (Persian) (“feel-e-be-zanjeer” = an unchained elephant)"
+    ],
+    "بے": [
+      "be",
+      "without (“be-zanjeer” = unchained)"
+    ],
+    "زنجیر": [
+      "zanjeer",
+      "chain"
+    ],
+    "صورت": [
+      "soorat",
+      "form (“ki soorat” = like)"
+    ],
+    "اڑا": [
+      "uṛa",
+      "flying (“uṛa jaata hai” = goes flying along)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر کے مطابق آسمان ہمالہ کے ساتھ کیا کرتا ہے؟",
+      "english": "According to the poet, what does the sky do to the Himalaya?",
+      "options": [
+        {
+          "urdu": "جھک کر اس کی پیشانی چومتا ہے",
+          "english": "It bends down and kisses its forehead"
+        },
+        {
+          "urdu": "اس پر بارش برساتا ہے",
+          "english": "It pours rain on it"
+        },
+        {
+          "urdu": "اس سے دور بھاگتا ہے",
+          "english": "It runs away from it"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "ہمالہ کی چوٹیوں پر جمی برف کو شاعر نے کس چیز سے تشبیہ دی ہے؟",
+      "english": "What does the poet compare the snow on the Himalayan peaks to?",
+      "options": [
+        {
+          "urdu": "سفید چادر",
+          "english": "A white sheet"
+        },
+        {
+          "urdu": "عزت کی پگڑی",
+          "english": "A turban of honour"
+        },
+        {
+          "urdu": "چاندی کا پیالہ",
+          "english": "A silver bowl"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "بہت پرانا ہونے کے باوجود ہمالہ کیسا ہے؟",
+      "english": "Though very old, what is the Himalaya like?",
+      "options": [
+        {
+          "urdu": "بوڑھا اور کمزور",
+          "english": "Old and weak"
+        },
+        {
+          "urdu": "ٹوٹ پھوٹ کا شکار",
+          "english": "Crumbling away"
+        },
+        {
+          "urdu": "آج بھی جوان",
+          "english": "Still young"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "شاعر کے مطابق بادل کس کی طرح اڑتا جاتا ہے؟",
+      "english": "According to the poet, the cloud goes flying along like what?",
+      "options": [
+        {
+          "urdu": "تھکا ہوا مسافر",
+          "english": "A tired traveller"
+        },
+        {
+          "urdu": "زنجیر سے آزاد ہاتھی",
+          "english": "An elephant freed from its chains"
+        },
+        {
+          "urdu": "شکار کرتا ہوا باز",
+          "english": "A hunting hawk"
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

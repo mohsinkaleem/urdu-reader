@@ -1,0 +1,332 @@
+{
+  "id": "starter-khana-pakana",
+  "title": {
+    "urdu": "دال روٹی",
+    "english": "Daal and roti"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "culture",
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "An everyday story written for this app: two sisters cook daal and roti for the family dinner, with kitchen and cooking vocabulary.",
+  "sentences": [
+    {
+      "urdu": "آج امی کی طبیعت ٹھیک نہیں تھی، اس لیے رات کا کھانا میں نے اور باجی نے بنایا۔",
+      "english": "Mum wasn't feeling well today, so my older sister and I made dinner."
+    },
+    {
+      "urdu": "باجی نے کہا کہ آج ہم دال اور روٹی بنائیں گے۔",
+      "english": "Baaji said that today we would make daal and roti."
+    },
+    {
+      "urdu": "پہلے میں نے مسور کی دال دھو کر پانی میں بھگو دی۔",
+      "english": "First I washed the red lentils and soaked them in water."
+    },
+    {
+      "urdu": "پھر باجی نے پیاز اور ٹماٹر کاٹے۔",
+      "english": "Then Baaji chopped the onions and tomatoes."
+    },
+    {
+      "urdu": "ہم نے دال میں نمک، مرچ اور ہلدی ڈال کر اسے چولہے پر چڑھا دیا۔",
+      "english": "We added salt, chilli and turmeric to the daal and put it on the stove."
+    },
+    {
+      "urdu": "اس دوران میں نے آٹا گوندھا، لیکن آٹا بہت گیلا ہو گیا۔",
+      "english": "Meanwhile I kneaded the dough, but it became too wet."
+    },
+    {
+      "urdu": "باجی ہنسیں اور انہوں نے اس میں تھوڑا سا سوکھا آٹا اور ملا دیا۔",
+      "english": "Baaji laughed and mixed a little more dry flour into it."
+    },
+    {
+      "urdu": "آخر میں باجی نے پیاز کا تڑکا لگایا تو پورا گھر خوشبو سے بھر گیا۔",
+      "english": "At the end, when Baaji added the fried-onion tarka, the whole house filled with the aroma."
+    },
+    {
+      "urdu": "میری روٹیاں گول نہیں بنیں، لیکن سب نے انہیں شوق سے کھایا۔",
+      "english": "My rotis didn't come out round, but everyone ate them happily."
+    },
+    {
+      "urdu": "امی نے کہا کہ آج کی دال بالکل ان کی دال جیسی تھی۔",
+      "english": "Mum said that today's daal was just like her own."
+    }
+  ],
+  "glossary": {
+    "امی": [
+      "ammi",
+      "mum"
+    ],
+    "طبیعت": [
+      "tabeeyat",
+      "health (“tabeeyat ṭheek nahin thi” = wasn't feeling well)"
+    ],
+    "ٹھیک": [
+      "ṭheek",
+      "fine; well"
+    ],
+    "رات": [
+      "raat",
+      "night (“raat ka khaana” = dinner)"
+    ],
+    "کھانا": [
+      "khaana",
+      "food; meal"
+    ],
+    "باجی": [
+      "baaji",
+      "elder sister"
+    ],
+    "بنایا": [
+      "banaaya",
+      "made"
+    ],
+    "کہا": [
+      "kaha",
+      "said"
+    ],
+    "دال": [
+      "daal",
+      "lentils; daal"
+    ],
+    "روٹی": [
+      "roṭi",
+      "roti (flatbread)"
+    ],
+    "بنائیں": [
+      "banaaein",
+      "make (“banaaein ge” = will make)"
+    ],
+    "گے": [
+      "ge",
+      "will (m. pl.)"
+    ],
+    "پہلے": [
+      "pehle",
+      "first"
+    ],
+    "مسور": [
+      "masoor",
+      "red lentils (“masoor ki daal” = red lentil daal)"
+    ],
+    "دھو": [
+      "dho",
+      "wash (“dho kar” = after washing)"
+    ],
+    "پانی": [
+      "paani",
+      "water"
+    ],
+    "بھگو": [
+      "bhigo",
+      "soak (“bhigo di” = soaked)"
+    ],
+    "دی": [
+      "di",
+      "(completed action, f.) (“bhigo di” = soaked)"
+    ],
+    "پیاز": [
+      "pyaaz",
+      "onion(s)"
+    ],
+    "ٹماٹر": [
+      "ṭamaaṭar",
+      "tomato(es)"
+    ],
+    "کاٹے": [
+      "kaaṭe",
+      "chopped (pl.)"
+    ],
+    "نمک": [
+      "namak",
+      "salt"
+    ],
+    "مرچ": [
+      "mirch",
+      "chilli"
+    ],
+    "ہلدی": [
+      "haldi",
+      "turmeric"
+    ],
+    "ڈال": [
+      "ḍaal",
+      "put (“ḍaal kar” = after adding)"
+    ],
+    "اسے": [
+      "use",
+      "it"
+    ],
+    "چولہے": [
+      "choolhe",
+      "stove (oblique)"
+    ],
+    "چڑھا": [
+      "chaṛha",
+      "put on (the heat) (“chaṛha diya” = put it on to cook)"
+    ],
+    "دوران": [
+      "dauraan",
+      "during (“is dauraan” = meanwhile)"
+    ],
+    "آٹا": [
+      "aaṭa",
+      "flour; dough"
+    ],
+    "گوندھا": [
+      "goondha",
+      "kneaded"
+    ],
+    "گیلا": [
+      "geela",
+      "wet"
+    ],
+    "ہنسیں": [
+      "hansein",
+      "laughed (f., respectful)"
+    ],
+    "تھوڑا": [
+      "thoṛa",
+      "a little (“thoṛa sa” = just a little)"
+    ],
+    "سا": [
+      "sa",
+      "(“thoṛa sa” = just a little)"
+    ],
+    "سوکھا": [
+      "sookha",
+      "dry"
+    ],
+    "اور": [
+      "aur",
+      "and; more (“thoṛa sa ... aur” = a little more)"
+    ],
+    "ملا": [
+      "mila",
+      "mix (“mila diya” = mixed in)"
+    ],
+    "آخر": [
+      "aakhir",
+      "end (“aakhir mein” = at the end)"
+    ],
+    "تڑکا": [
+      "taṛka",
+      "tarka (onions or spices fried in oil and poured over daal)"
+    ],
+    "لگایا": [
+      "lagaaya",
+      "applied (“taṛka lagaaya” = added the tarka)"
+    ],
+    "پورا": [
+      "poora",
+      "whole"
+    ],
+    "گھر": [
+      "ghar",
+      "house"
+    ],
+    "خوشبو": [
+      "khushboo",
+      "aroma; fragrance"
+    ],
+    "بھر": [
+      "bhar",
+      "fill (“bhar gaya” = filled up)"
+    ],
+    "روٹیاں": [
+      "roṭiyaan",
+      "rotis (pl.)"
+    ],
+    "گول": [
+      "gol",
+      "round"
+    ],
+    "بنیں": [
+      "banein",
+      "turned out (f. pl.)"
+    ],
+    "انہیں": [
+      "unhein",
+      "them"
+    ],
+    "شوق": [
+      "shauq",
+      "eagerness (“shauq se” = with relish)"
+    ],
+    "کھایا": [
+      "khaaya",
+      "ate"
+    ],
+    "بالکل": [
+      "bilkul",
+      "exactly; just"
+    ],
+    "جیسی": [
+      "jaisi",
+      "like (f.) (“un ki daal jaisi” = like her daal)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "آج کھانا امی نے کیوں نہیں بنایا؟",
+      "english": "Why didn't Mum cook today?",
+      "options": [
+        {
+          "urdu": "وہ بازار گئی تھیں",
+          "english": "She had gone to the market"
+        },
+        {
+          "urdu": "ان کی طبیعت ٹھیک نہیں تھی",
+          "english": "She wasn't feeling well"
+        },
+        {
+          "urdu": "وہ سو رہی تھیں",
+          "english": "She was asleep"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "کون سی دال بنائی گئی؟",
+      "english": "Which daal was made?",
+      "options": [
+        {
+          "urdu": "چنے کی دال",
+          "english": "Chana daal"
+        },
+        {
+          "urdu": "ماش کی دال",
+          "english": "Maash daal"
+        },
+        {
+          "urdu": "مسور کی دال",
+          "english": "Masoor daal"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "آٹا گوندھتے وقت کیا مسئلہ ہوا؟",
+      "english": "What went wrong when kneading the dough?",
+      "options": [
+        {
+          "urdu": "آٹا بہت گیلا ہو گیا",
+          "english": "The dough got too wet"
+        },
+        {
+          "urdu": "آٹا ختم ہو گیا",
+          "english": "The flour ran out"
+        },
+        {
+          "urdu": "آٹا بہت سخت ہو گیا",
+          "english": "The dough got too stiff"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

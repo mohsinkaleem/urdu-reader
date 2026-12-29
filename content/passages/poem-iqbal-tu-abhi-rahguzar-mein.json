@@ -1,0 +1,390 @@
+{
+  "id": "poem-iqbal-tu-abhi-rahguzar-mein",
+  "title": {
+    "urdu": "تُو ابھی رہ گزر میں ہے، قیدِ مقام سے گزر",
+    "english": "You Are Still on the Road — Pass Beyond"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "philosophy",
+    "faith",
+    "ghazal"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: تُو ابھی رہ گزر میں ہے، قیدِ مقام سے گزر (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%AA%D9%8F%D9%88_%D8%A7%D8%A8%DA%BE%DB%8C_%D8%B1%DB%81_%DA%AF%D8%B2%D8%B1_%D9%85%DB%8C%DA%BA_%DB%81%DB%92%D8%8C_%D9%82%DB%8C%D8%AF%D9%90_%D9%85%D9%82%D8%A7%D9%85_%D8%B3%DB%92_%DA%AF%D8%B2%D8%B1",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "A ghazal by Allama Muhammad Iqbal (1877–1938) from Bal-e-Jibril (1935); a note on the source page says it was written in London. Its refrain “guzar” (pass beyond) urges the believer never to settle — not in any land, not for the rewards of paradise, the lure of Europe or lifeless ritual. This is the complete poem.",
+  "sentences": [
+    {
+      "urdu": "تُو ابھی رہ گزر میں ہے، قیدِ مقام سے گزر",
+      "english": "You are still on the road; pass beyond the confinement of any station;",
+      "verse": true
+    },
+    {
+      "urdu": "مصر و حجاز سے گزر، پارس و شام سے گزر",
+      "english": "pass beyond Egypt and Hijaz, pass beyond Persia and Syria.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اے انسان، تو ابھی سفر میں ہے، کسی ایک مقام پر رک کر قید نہ ہو جا۔ مصر، حجاز، ایران اور شام سے بھی آگے بڑھ، یعنی ملکوں اور سرحدوں کی حدوں سے اوپر اٹھ۔",
+        "english": "You are still a traveller; don’t let any stopping place imprison you. Go beyond Egypt, the Hijaz, Persia and Syria — beyond lands and borders, even the great lands of Muslim history. “Maqaam” is also a Sufi term for a stage on the spiritual path."
+      }
+    },
+    {
+      "urdu": "جس کا عمل ہے بے غرض، اُس کی جزا کچھ اور ہے",
+      "english": "One whose deeds are selfless has a different reward;",
+      "verse": true
+    },
+    {
+      "urdu": "حُور و خِیام سے گزر، بادہ و جام سے گزر",
+      "english": "pass beyond the houris and their pavilions, pass beyond the wine and cup.",
+      "verse": true,
+      "explanation": {
+        "urdu": "جو شخص بغیر کسی لالچ کے نیک کام کرتا ہے، اس کا انعام کچھ اور ہی ہے۔ اس لیے جنت کی حوروں، خیموں اور شراب کے لالچ سے آگے بڑھ۔",
+        "english": "Whoever acts without self-interest earns a different, higher reward. So rise above the promised pleasures of paradise — the houris, their pavilions (“khiyaam”, tents), the wine and cup."
+      }
+    },
+    {
+      "urdu": "گرچہ ہے دلکُشا بہت حُسنِ فرنگ کی بہار",
+      "english": "Though the springtime of Europe’s beauty is very delightful,",
+      "verse": true
+    },
+    {
+      "urdu": "طائرکِ بلند بال، دانہ و دام سے گزر",
+      "english": "O little high-flying bird, pass beyond the grain and the snare.",
+      "verse": true,
+      "explanation": {
+        "urdu": "اگرچہ یورپ کی خوبصورتی اور رونق دل کو بہت بھاتی ہے، مگر اے اونچی اڑان والے ننھے پرندے، اس دانے اور جال سے بچ کر آگے نکل جا۔",
+        "english": "Europe’s (“Farang”) beauty is truly enchanting, but the poet tells the high-flying little bird not to be lured by the grain that hides a snare."
+      }
+    },
+    {
+      "urdu": "کوہ شگاف تیری ضرب، تجھ سے کُشادِ شرق و غرب",
+      "english": "Your blow splits mountains; through you East and West are opened;",
+      "verse": true
+    },
+    {
+      "urdu": "تیغِ ہلال کی طرح عیش نیام سے گزر",
+      "english": "like the crescent-moon sword, pass beyond the comfort of the scabbard.",
+      "verse": true,
+      "explanation": {
+        "urdu": "تیری چوٹ پہاڑ کو چیر دیتی ہے اور مشرق و مغرب تجھ سے فتح ہوتے ہیں۔ اس لیے نئے چاند جیسی تلوار کی طرح میان کے آرام سے باہر نکل آ۔",
+        "english": "Your strike can split mountains, and East and West open up before you. So, like a curved sword shaped like the new crescent moon, leave the ease of the scabbard and come out into action."
+      }
+    },
+    {
+      "urdu": "تیرا امام بے حضور، تیری نماز بے سُرور",
+      "english": "Your imam is without presence of heart, your prayer without joy;",
+      "verse": true
+    },
+    {
+      "urdu": "ایسی نماز سے گزر، ایسے امام سے گزر!",
+      "english": "pass beyond such a prayer, pass beyond such an imam!",
+      "verse": true,
+      "explanation": {
+        "urdu": "تیرا امام دل کی حاضری کے بغیر نماز پڑھاتا ہے اور تیری نماز میں کوئی لذت نہیں۔ ایسی بے روح نماز اور ایسے امام کو چھوڑ دے۔",
+        "english": "When the imam leads prayer without “huzoor” (inner presence before God) and your prayer has no “suroor” (spiritual delight), leave such hollow ritual and such a leader behind."
+      }
+    }
+  ],
+  "glossary": {
+    "تُو": [
+      "too",
+      "you (intimate)"
+    ],
+    "ابھی": [
+      "abhi",
+      "still; yet"
+    ],
+    "رہ": [
+      "rah",
+      "road; way (“rah guzar” = road, path)"
+    ],
+    "گزر": [
+      "guzar",
+      "pass beyond! (imperative: “… se guzar” = go past, leave behind); in “rah guzar” = road, path"
+    ],
+    "میں": [
+      "mein",
+      "in"
+    ],
+    "ہے": [
+      "hai",
+      "is"
+    ],
+    "قیدِ": [
+      "qaid-e",
+      "confinement; imprisonment (of …)"
+    ],
+    "مقام": [
+      "maqaam",
+      "station; stopping place"
+    ],
+    "سے": [
+      "se",
+      "from (“… se guzar” = pass beyond …); through (“tujh se” = through you)"
+    ],
+    "مصر": [
+      "misr",
+      "Egypt"
+    ],
+    "و": [
+      "o",
+      "and"
+    ],
+    "حجاز": [
+      "hijaaz",
+      "Hijaz (the region of Arabia with Mecca and Medina)"
+    ],
+    "پارس": [
+      "paaras",
+      "Persia; Iran"
+    ],
+    "شام": [
+      "shaam",
+      "Syria (here, not “evening”)"
+    ],
+    "جس": [
+      "jis",
+      "whose (“jis ka” = whose)"
+    ],
+    "کا": [
+      "ka",
+      "of"
+    ],
+    "عمل": [
+      "amal",
+      "deeds; action"
+    ],
+    "بے": [
+      "be",
+      "without (prefix: “be-gharaz” = selfless; “be-huzoor” = without presence of heart; “be-suroor” = joyless)"
+    ],
+    "غرض": [
+      "gharaz",
+      "self-interest; motive"
+    ],
+    "اُس": [
+      "us",
+      "that (person’s) (“us ki” = his)"
+    ],
+    "کی": [
+      "ki",
+      "of (f.)"
+    ],
+    "جزا": [
+      "jaza",
+      "reward"
+    ],
+    "کچھ": [
+      "kuchh",
+      "something (“kuchh aur” = something else, different)"
+    ],
+    "اور": [
+      "aur",
+      "else; other"
+    ],
+    "حُور": [
+      "hoor",
+      "houris (maidens of paradise)"
+    ],
+    "خِیام": [
+      "khiyaam",
+      "tents; pavilions (pl. of “khaima”)"
+    ],
+    "بادہ": [
+      "baada",
+      "wine"
+    ],
+    "جام": [
+      "jaam",
+      "cup; goblet"
+    ],
+    "گرچہ": [
+      "garche",
+      "although"
+    ],
+    "دلکُشا": [
+      "dilkusha",
+      "delightful; heart-pleasing"
+    ],
+    "بہت": [
+      "bohat",
+      "very"
+    ],
+    "حُسنِ": [
+      "husn-e",
+      "beauty (of …)"
+    ],
+    "فرنگ": [
+      "farang",
+      "Europe; the West"
+    ],
+    "بہار": [
+      "bahaar",
+      "spring; bloom"
+    ],
+    "طائرکِ": [
+      "taairak-e",
+      "little bird (Persian diminutive of “taair”, bird) (“taairak-e-buland-baal” = O little high-flying bird)"
+    ],
+    "بلند": [
+      "buland",
+      "high"
+    ],
+    "بال": [
+      "baal",
+      "wing (“buland-baal” = high-flying)"
+    ],
+    "دانہ": [
+      "daana",
+      "grain (as bait)"
+    ],
+    "دام": [
+      "daam",
+      "snare; net"
+    ],
+    "کوہ": [
+      "koh",
+      "mountain (“koh-shigaaf” = mountain-splitting)"
+    ],
+    "شگاف": [
+      "shigaaf",
+      "splitting; cleaving"
+    ],
+    "تیری": [
+      "teri",
+      "your (f.)"
+    ],
+    "ضرب": [
+      "zarb",
+      "blow; strike"
+    ],
+    "تجھ": [
+      "tujh",
+      "you (“tujh se” = through you)"
+    ],
+    "کُشادِ": [
+      "kushaad-e",
+      "opening; conquest (of …)"
+    ],
+    "شرق": [
+      "sharq",
+      "East"
+    ],
+    "غرب": [
+      "gharb",
+      "West"
+    ],
+    "تیغِ": [
+      "tegh-e",
+      "sword (of …) (“tegh-e-hilaal” = the crescent-moon sword)"
+    ],
+    "ہلال": [
+      "hilaal",
+      "crescent moon"
+    ],
+    "طرح": [
+      "tarah",
+      "like (“ki tarah” = like)"
+    ],
+    "عیش": [
+      "aish",
+      "ease; comfort (“aish-e-niyaam” = the comfort of the scabbard)"
+    ],
+    "نیام": [
+      "niyaam",
+      "scabbard; sheath"
+    ],
+    "تیرا": [
+      "tera",
+      "your (m.)"
+    ],
+    "امام": [
+      "imaam",
+      "imam; prayer leader"
+    ],
+    "حضور": [
+      "huzoor",
+      "presence (of the heart before God)"
+    ],
+    "نماز": [
+      "namaaz",
+      "prayer"
+    ],
+    "سُرور": [
+      "suroor",
+      "joy; spiritual delight"
+    ],
+    "ایسی": [
+      "aisi",
+      "such (f.)"
+    ],
+    "ایسے": [
+      "aise",
+      "such (m., oblique)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر کے مطابق بے غرض عمل کرنے والے کی جزا کیسی ہے؟",
+      "english": "According to the poet, what is the reward of one who acts selflessly?",
+      "options": [
+        {
+          "urdu": "صرف حور و خیام",
+          "english": "only houris and pavilions"
+        },
+        {
+          "urdu": "کچھ اور، یعنی اس سے بھی بلند",
+          "english": "something different and higher"
+        },
+        {
+          "urdu": "کوئی جزا نہیں",
+          "english": "no reward at all"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "“دانہ و دام” سے شاعر کس چیز سے خبردار کرتا ہے؟",
+      "english": "What is the poet warning against with “grain and snare”?",
+      "options": [
+        {
+          "urdu": "فرنگ کے حسن کے دھوکے سے",
+          "english": "the deceptive lure of Europe’s beauty"
+        },
+        {
+          "urdu": "بھوک سے",
+          "english": "hunger"
+        },
+        {
+          "urdu": "شکاری پرندوں سے",
+          "english": "birds of prey"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "شاعر کیسی نماز سے گزرنے کو کہتا ہے؟",
+      "english": "What kind of prayer does the poet say to leave behind?",
+      "options": [
+        {
+          "urdu": "صبح کی نماز",
+          "english": "the morning prayer"
+        },
+        {
+          "urdu": "جماعت کی نماز",
+          "english": "congregational prayer"
+        },
+        {
+          "urdu": "بے سرور نماز جس کا امام بے حضور ہو",
+          "english": "joyless prayer led by an imam without presence of heart"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

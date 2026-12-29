@@ -1,0 +1,554 @@
+{
+  "id": "poem-iqbal-ek-aarzoo-1",
+  "title": {
+    "urdu": "ایک آرزو",
+    "english": "A Wish"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "nature",
+    "philosophy",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: ایک آرزو (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%A7%DB%8C%DA%A9_%D8%A2%D8%B1%D8%B2%D9%88",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "From the first part of Iqbal’s Bang-e-Dara (1924): tired of the noisy world, the poet dreams of a quiet hut in the mountains among birds, streams and flowers. Part 1 of 2 (couplets 1–10).",
+  "series": {
+    "id": "poem-iqbal-ek-aarzoo",
+    "title": "A Wish",
+    "part": 1,
+    "of": 2
+  },
+  "sentences": [
+    {
+      "urdu": "دُنیا کی محفلوں سے اُکتا گیا ہوں یا رب!",
+      "english": "O Lord, I have grown weary of the gatherings of the world!",
+      "verse": true
+    },
+    {
+      "urdu": "کیا لُطف انجمن کا جب دل ہی بُجھ گیا ہو",
+      "english": "What joy is there in company when the heart itself has gone dark?",
+      "verse": true,
+      "explanation": {
+        "urdu": "شاعر خدا سے کہتا ہے کہ میں دنیا کی محفلوں سے تنگ آ گیا ہوں۔ جب دل ہی اداس اور بجھا ہوا ہو تو محفل میں کوئی مزہ نہیں آتا۔",
+        "english": "The poet tells God he is tired of the world’s gatherings: when the heart itself is extinguished, company gives no pleasure."
+      }
+    },
+    {
+      "urdu": "شورش سے بھاگتا ہوں، دل ڈھونڈتا ہے میرا",
+      "english": "I run from all the tumult; my heart is searching for",
+      "verse": true
+    },
+    {
+      "urdu": "ایسا سکُوت جس پر تقریر بھی فدا ہو",
+      "english": "a silence so fine that even eloquent speech would sacrifice itself for it.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میں شور و ہنگامے سے دور بھاگتا ہوں۔ میرا دل ایسی خاموشی چاہتا ہے جو بولنے سے بھی زیادہ پُر اثر ہو اور جس پر اچھی سے اچھی تقریر بھی قربان ہو جائے۔",
+        "english": "He flees noise and longs for a silence so meaningful that even the finest speech would be worth giving up for it."
+      }
+    },
+    {
+      "urdu": "مرتا ہوں خامشی پر، یہ آرزو ہے میری",
+      "english": "I am in love with silence; this is my wish —",
+      "verse": true
+    },
+    {
+      "urdu": "دامن میں کوہ کے اک چھوٹا سا جھونپڑا ہو",
+      "english": "that there be a little hut at the foot of a mountain.",
+      "verse": true,
+      "explanation": {
+        "urdu": "مجھے خاموشی بہت پسند ہے، اس لیے میری خواہش ہے کہ پہاڑ کے دامن میں میرا ایک چھوٹا سا جھونپڑا ہو۔",
+        "english": "Because he loves silence, his wish is for a small hut at the foot of a mountain. (“Marna par” = to be mad about something.)"
+      }
+    },
+    {
+      "urdu": "آزاد فکر سے ہوں، عُزلت میں دن گزاروں",
+      "english": "Free of worries, I would spend my days in seclusion,",
+      "verse": true
+    },
+    {
+      "urdu": "دنیا کے غم کا دل سے کانٹا نکل گیا ہو",
+      "english": "the thorn of the world’s sorrows drawn out of my heart.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میں ہر فکر سے آزاد ہو کر تنہائی میں دن گزاروں، اور دنیا کے غموں کا کانٹا میرے دل سے نکل چکا ہو۔",
+        "english": "He wants to live in solitude, free of cares, with the thorn of worldly sorrow pulled out of his heart."
+      }
+    },
+    {
+      "urdu": "لذّت سرود کی ہو چڑیوں کے چہچہوں میں",
+      "english": "May the chirping of the sparrows hold the delight of song,",
+      "verse": true
+    },
+    {
+      "urdu": "چشمے کی شورشوں میں باجا سا بج رہا ہو",
+      "english": "and in the splashing of the spring may something like music be playing.",
+      "verse": true,
+      "explanation": {
+        "urdu": "چڑیوں کی چہچہاہٹ میں گانے کا مزہ ہو اور چشمے کے بہتے پانی کی آواز ایسی ہو جیسے کوئی باجا بج رہا ہو۔",
+        "english": "Nature should be his music: the birds’ chirping his song, and the rushing spring his instrument."
+      }
+    },
+    {
+      "urdu": "گُل کی کلی چٹک کر پیغام دے کسی کا",
+      "english": "May the bud of a rose, bursting open, bring me a message from Someone;",
+      "verse": true
+    },
+    {
+      "urdu": "ساغر ذرا سا گویا مجھ کو جہاں نما ہو",
+      "english": "may that tiny cup be for me, as it were, a cup that shows the whole world.",
+      "verse": true,
+      "explanation": {
+        "urdu": "پھول کی کلی جب چٹک کر کھلے تو مجھے کسی (یعنی خدا یا محبوب) کا پیغام دے، اور یہ چھوٹی سی کلی، جو ایک ننھے پیالے جیسی ہے، میرے لیے جامِ جہاں نما بن جائے جس میں ساری دنیا نظر آئے۔",
+        "english": "The opening bud should bring a message from the Beloved (God), and that tiny cup-shaped bud should be his “world-showing cup” — like the legendary cup of Jamshed in which the whole world could be seen."
+      }
+    },
+    {
+      "urdu": "ہو ہاتھ کا سَرھانا، سبزے کا ہو بچھونا",
+      "english": "May my arm be my pillow and the grass my bed;",
+      "verse": true
+    },
+    {
+      "urdu": "شرمائے جس سے جلوت، خلوت میں وہ ادا ہو",
+      "english": "may my solitude have such grace that society itself would blush before it.",
+      "verse": true,
+      "explanation": {
+        "urdu": "میں ہاتھ کو تکیہ بنا کر سبزے کے بستر پر سوؤں۔ میری تنہائی میں ایسی شان ہو کہ لوگوں کی محفل بھی اس کے آگے شرمندہ ہو جائے۔",
+        "english": "He would sleep on the grass with his arm for a pillow, and his solitude would have a charm that puts crowded gatherings to shame."
+      }
+    },
+    {
+      "urdu": "مانوس اس قدر ہو صورت سے میری بُلبل",
+      "english": "May the nightingale grow so used to my face",
+      "verse": true
+    },
+    {
+      "urdu": "ننھّے سے دل میں اُس کے کھٹکا نہ کچھ مرا ہو",
+      "english": "that in its tiny heart there is no fear of me at all.",
+      "verse": true,
+      "explanation": {
+        "urdu": "بلبل مجھ سے اتنی مانوس ہو جائے کہ اس کے ننھے سے دل میں میرا کوئی ڈر باقی نہ رہے۔",
+        "english": "He wants to live so gently that even the shy nightingale is not afraid of him."
+      }
+    },
+    {
+      "urdu": "صف باندھے دونوں جانب بُوٹے ہرے ہرے ہوں",
+      "english": "May green plants stand in rows on both sides,",
+      "verse": true
+    },
+    {
+      "urdu": "ندّی کا صاف پانی تصویر لے رہا ہو",
+      "english": "and the clear water of the stream be taking their picture.",
+      "verse": true,
+      "explanation": {
+        "urdu": "دونوں طرف ہرے بھرے پودے قطار میں کھڑے ہوں اور ندی کا صاف پانی ان کا عکس دکھا رہا ہو، جیسے ان کی تصویر کھینچ رہا ہو۔",
+        "english": "Rows of green plants line both banks, and the clear stream reflects them as if it were taking their photograph."
+      }
+    },
+    {
+      "urdu": "ہو دل فریب ایسا کُہسار کا نظارہ",
+      "english": "May the view of the mountains be so enchanting",
+      "verse": true
+    },
+    {
+      "urdu": "پانی بھی موج بن کر، اُٹھ اُٹھ کے دیکھتا ہو",
+      "english": "that even the water, turning into waves, rises up again and again to look.",
+      "verse": true,
+      "explanation": {
+        "urdu": "پہاڑوں کا منظر اتنا خوبصورت ہو کہ پانی بھی لہر بن کر بار بار اٹھے اور اسے دیکھنے لگے۔",
+        "english": "The mountain scenery is so lovely that the water’s rising waves seem to be lifting their heads to look at it."
+      }
+    }
+  ],
+  "glossary": {
+    "کیا": [
+      "kya",
+      "what (“kya lutf” = what pleasure is there)"
+    ],
+    "دنیا": [
+      "duniya",
+      "world"
+    ],
+    "محفلوں": [
+      "mehfilon",
+      "gatherings (pl. oblique)"
+    ],
+    "اکتا": [
+      "ukta",
+      "grown weary (“ukta gaya hoon” = I have grown tired)"
+    ],
+    "یا": [
+      "ya",
+      "O (“ya Rab” = O Lord)"
+    ],
+    "رب": [
+      "rab",
+      "Lord (God)"
+    ],
+    "لطف": [
+      "lutf",
+      "pleasure; delight"
+    ],
+    "انجمن": [
+      "anjuman",
+      "gathering; company"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "بجھ": [
+      "bujh",
+      "go out (of a flame) (“bujh gaya ho” = has been extinguished)"
+    ],
+    "شورش": [
+      "shorish",
+      "tumult; commotion"
+    ],
+    "بھاگتا": [
+      "bhaagta",
+      "run away (m.) (“bhaagta hoon” = I flee)"
+    ],
+    "ڈھونڈتا": [
+      "ḍhoonḍta",
+      "searches for (m.)"
+    ],
+    "ایسا": [
+      "aisa",
+      "such"
+    ],
+    "سکوت": [
+      "sukoot",
+      "silence; stillness"
+    ],
+    "تقریر": [
+      "taqreer",
+      "speech; eloquence"
+    ],
+    "فدا": [
+      "fida",
+      "sacrificed (“fida ho” = would give itself up)"
+    ],
+    "مرتا": [
+      "marta",
+      "dying (“…par marta hoon” = I am crazy about…)"
+    ],
+    "خامشی": [
+      "khaamshi",
+      "silence (poetic form of “khaamoshi”)"
+    ],
+    "دامن": [
+      "daaman",
+      "lap; skirt (“daaman mein koh ke” = at the foot of the mountain)"
+    ],
+    "کوہ": [
+      "koh",
+      "mountain (Persian)"
+    ],
+    "اک": [
+      "ik",
+      "one; a (short form of “ek”)"
+    ],
+    "چھوٹا": [
+      "chhoṭa",
+      "small (“chhoṭa sa” = little)"
+    ],
+    "سا": [
+      "sa",
+      "-ish; like (“chhoṭa sa” = little; “baaja sa” = something like music)"
+    ],
+    "جھونپڑا": [
+      "jhonpṛa",
+      "hut"
+    ],
+    "آزاد": [
+      "aazaad",
+      "free"
+    ],
+    "فکر": [
+      "fikr",
+      "worry; care"
+    ],
+    "عزلت": [
+      "uzlat",
+      "seclusion; solitude"
+    ],
+    "دن": [
+      "din",
+      "days"
+    ],
+    "گزاروں": [
+      "guzaaroon",
+      "(that) I spend (time)"
+    ],
+    "کانٹا": [
+      "kaanṭa",
+      "thorn"
+    ],
+    "نکل": [
+      "nikal",
+      "come out (“nikal gaya ho” = has been pulled out)"
+    ],
+    "لذت": [
+      "lazzat",
+      "delight; pleasure"
+    ],
+    "سرود": [
+      "surood",
+      "song; music"
+    ],
+    "چڑیوں": [
+      "chiṛiyon",
+      "sparrows; little birds (pl. oblique)"
+    ],
+    "چہچہوں": [
+      "chehchahon",
+      "chirping (pl. oblique)"
+    ],
+    "چشمے": [
+      "chashme",
+      "spring (of water) (oblique)"
+    ],
+    "شورشوں": [
+      "shorishon",
+      "rushing; splashing (pl. oblique)"
+    ],
+    "باجا": [
+      "baaja",
+      "musical instrument; music"
+    ],
+    "بج": [
+      "baj",
+      "play (of music) (“baj raha ho” = be playing)"
+    ],
+    "کلی": [
+      "kali",
+      "bud"
+    ],
+    "چٹک": [
+      "chaṭak",
+      "burst open (of a bud) (“chaṭak kar” = bursting open)"
+    ],
+    "پیغام": [
+      "paighaam",
+      "message"
+    ],
+    "دے": [
+      "de",
+      "give (“paighaam de” = may it bring a message)"
+    ],
+    "ساغر": [
+      "saaghar",
+      "cup; goblet (here the cup-shaped bud)"
+    ],
+    "ذرا": [
+      "zara",
+      "tiny (“zara sa” = tiny)"
+    ],
+    "گویا": [
+      "goya",
+      "as if; as it were"
+    ],
+    "مجھ": [
+      "mujh",
+      "me (“mujh ko” = to me)"
+    ],
+    "جہاں": [
+      "jahaan",
+      "world (“jahaan-numa” = showing the world)"
+    ],
+    "نما": [
+      "numa",
+      "showing (“jahaan-numa” = that shows the whole world)"
+    ],
+    "سرھانا": [
+      "sarhaana",
+      "pillow (also spelled “sirhaana”)"
+    ],
+    "سبزے": [
+      "sabze",
+      "grass; greenery (oblique)"
+    ],
+    "بچھونا": [
+      "bichhauna",
+      "bed; bedding"
+    ],
+    "شرمائے": [
+      "sharmaaye",
+      "(may) feel shy; be put to shame"
+    ],
+    "جلوت": [
+      "jalwat",
+      "company; life among people"
+    ],
+    "خلوت": [
+      "khalwat",
+      "solitude; privacy"
+    ],
+    "ادا": [
+      "ada",
+      "grace; charm"
+    ],
+    "مانوس": [
+      "maanoos",
+      "familiar; at ease"
+    ],
+    "قدر": [
+      "qadar",
+      "extent (“is qadar” = so much)"
+    ],
+    "صورت": [
+      "soorat",
+      "face; appearance"
+    ],
+    "ننھے": [
+      "nanhe",
+      "tiny (oblique)"
+    ],
+    "کھٹکا": [
+      "khaṭka",
+      "fear; apprehension"
+    ],
+    "مرا": [
+      "mira",
+      "my (poetic form of “mera”) (“kuchh mira khaṭka” = any fear of me)"
+    ],
+    "صف": [
+      "saf",
+      "row; line (“saf baandhe” = standing in rows)"
+    ],
+    "باندھے": [
+      "baandhe",
+      "having formed (“saf baandhe” = lined up in rows)"
+    ],
+    "دونوں": [
+      "donon",
+      "both"
+    ],
+    "جانب": [
+      "jaanib",
+      "side"
+    ],
+    "بوٹے": [
+      "booṭe",
+      "plants; shrubs"
+    ],
+    "ہرے": [
+      "hare",
+      "green (pl.) (“hare hare” = lush green)"
+    ],
+    "ندی": [
+      "nadi",
+      "stream; small river"
+    ],
+    "صاف": [
+      "saaf",
+      "clear; clean"
+    ],
+    "پانی": [
+      "paani",
+      "water"
+    ],
+    "تصویر": [
+      "tasveer",
+      "picture (“tasveer le raha ho” = be taking a picture)"
+    ],
+    "لے": [
+      "le",
+      "take"
+    ],
+    "فریب": [
+      "fareb",
+      "deceiving (“dil-fareb” = enchanting, heart-beguiling)"
+    ],
+    "کہسار": [
+      "kohsaar",
+      "mountains; mountain range"
+    ],
+    "نظارہ": [
+      "nazaara",
+      "view; sight"
+    ],
+    "موج": [
+      "mauj",
+      "wave"
+    ],
+    "بن": [
+      "ban",
+      "become (“ban kar” = turning into)"
+    ],
+    "اٹھ": [
+      "uṭh",
+      "rise (“uṭh uṭh ke” = rising again and again)"
+    ],
+    "دیکھتا": [
+      "dekhta",
+      "looks; watches (m.)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "شاعر کس چیز سے اکتا گیا ہے؟",
+      "english": "What has the poet grown tired of?",
+      "options": [
+        {
+          "urdu": "پہاڑوں اور ندیوں سے",
+          "english": "mountains and streams"
+        },
+        {
+          "urdu": "دنیا کی محفلوں سے",
+          "english": "the gatherings of the world"
+        },
+        {
+          "urdu": "پرندوں کے گانے سے",
+          "english": "the singing of birds"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر اپنا جھونپڑا کہاں چاہتا ہے؟",
+      "english": "Where does the poet want his hut to be?",
+      "options": [
+        {
+          "urdu": "شہر کے بیچ میں",
+          "english": "in the middle of a city"
+        },
+        {
+          "urdu": "دریا کے کنارے ایک کشتی میں",
+          "english": "in a boat by a river"
+        },
+        {
+          "urdu": "پہاڑ کے دامن میں",
+          "english": "at the foot of a mountain"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "شاعر بلبل کے بارے میں کیا چاہتا ہے؟",
+      "english": "What does the poet wish about the nightingale?",
+      "options": [
+        {
+          "urdu": "کہ وہ اس سے بالکل نہ ڈرے",
+          "english": "that it should not be afraid of him at all"
+        },
+        {
+          "urdu": "کہ وہ اڑ کر دور چلی جائے",
+          "english": "that it should fly far away"
+        },
+        {
+          "urdu": "کہ وہ گانا بند کر دے",
+          "english": "that it should stop singing"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

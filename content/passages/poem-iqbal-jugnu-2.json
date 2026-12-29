@@ -1,0 +1,612 @@
+{
+  "id": "poem-iqbal-jugnu-2",
+  "title": {
+    "urdu": "جگنو",
+    "english": "The Firefly"
+  },
+  "category": "poetry",
+  "level": "hard",
+  "tags": [
+    "nature",
+    "philosophy",
+    "nazm"
+  ],
+  "source": {
+    "name": "Urdu Wikisource: جگنو (translation and commentary written for this app)",
+    "url": "https://ur.wikisource.org/wiki/%D8%AC%D9%8F%DA%AF%D9%86%D9%88",
+    "author": "Allama Muhammad Iqbal",
+    "license": "Public domain"
+  },
+  "intro": "Part 2 of 2 of Iqbal’s “Jugnu” (lines 15–36): from the firefly the poet widens out to all of Nature, which gives every creature its own gift, and concludes that one hidden, eternal beauty lies behind all the world’s variety.",
+  "series": {
+    "id": "poem-iqbal-jugnu",
+    "title": "The Firefly",
+    "part": 2,
+    "of": 2
+  },
+  "sentences": [
+    {
+      "urdu": "ہر چیز کو جہاں میں قدرت نے دلبری دی",
+      "english": "To everything in the world Nature has given charm:",
+      "verse": true
+    },
+    {
+      "urdu": "پروانے کو تپش دی، جُگنو کو روشنی دی",
+      "english": "to the moth it gave burning passion, to the firefly it gave light.",
+      "verse": true,
+      "explanation": {
+        "urdu": "قدرت نے دنیا کی ہر چیز کو کوئی نہ کوئی دلکشی دی ہے۔ پروانے کو عشق کی تڑپ دی اور جگنو کو روشنی۔",
+        "english": "Nature has given every creature its own kind of charm: the moth its burning love for the flame, the firefly its light."
+      }
+    },
+    {
+      "urdu": "رنگیں نوا بنایا مُرغانِ بے زباں کو",
+      "english": "It made the speechless birds sweet-voiced;",
+      "verse": true
+    },
+    {
+      "urdu": "گُل کو زبان دے کر تعلیمِ خامشی دی",
+      "english": "giving the flower a tongue, it taught it silence.",
+      "verse": true,
+      "explanation": {
+        "urdu": "قدرت نے بے زبان پرندوں کو خوبصورت آواز دی، اور پھول کو پنکھڑی کی شکل میں زبان دے کر بھی خاموش رہنا سکھایا۔",
+        "english": "Birds cannot talk, yet they were given beautiful songs; the flower’s petal looks like a tongue, yet it was taught to stay silent."
+      }
+    },
+    {
+      "urdu": "نظّارۂ شفَق کی خوبی زوال میں تھی",
+      "english": "The beauty of the twilight sky lay in its fading;",
+      "verse": true
+    },
+    {
+      "urdu": "چمکا کے اس پری کو تھوڑی سی زندگی دی",
+      "english": "making this fairy shine, it gave her only a little life.",
+      "verse": true,
+      "explanation": {
+        "urdu": "شام کی سرخی کا حسن اسی میں ہے کہ وہ جلدی ڈھل جاتی ہے۔ قدرت نے اس پری جیسی سرخی کو چمکایا لیکن اسے تھوڑی سی زندگی دی۔",
+        "english": "The sunset glow is beautiful precisely because it fades so soon. Nature made this “fairy” shine, but only for a short while."
+      }
+    },
+    {
+      "urdu": "رنگیں کِیا سحَر کو، بانکی دُلھن کی صورت",
+      "english": "It coloured the dawn like an elegant bride,",
+      "verse": true
+    },
+    {
+      "urdu": "پہنا کے لال جوڑا شبنم کی آرسی دی",
+      "english": "dressed her in a red bridal suit and gave her a mirror-ring of dew.",
+      "verse": true,
+      "explanation": {
+        "urdu": "قدرت نے صبح کو ایک سجی ہوئی دلہن کی طرح رنگین بنایا، اسے سرخ جوڑا پہنایا اور شبنم کی آرسی دی۔",
+        "english": "Dawn is pictured as a bride: the red sky is her red wedding dress, and the dew is her “aarsi”, the little mirror-ring a bride wears on her thumb."
+      }
+    },
+    {
+      "urdu": "سایہ دیا شجَر کو، پرواز دی ہوا کو",
+      "english": "It gave shade to the tree, flight to the wind,",
+      "verse": true
+    },
+    {
+      "urdu": "پانی کو دی روانی، موجوں کو بے کلی دی",
+      "english": "to water it gave flow, to the waves restlessness.",
+      "verse": true,
+      "explanation": {
+        "urdu": "قدرت نے درخت کو سایہ، ہوا کو اڑان، پانی کو بہاؤ اور لہروں کو بے چینی عطا کی۔",
+        "english": "Every part of Nature received its own gift: shade for the tree, flight for the wind, flow for the water and restless motion for the waves."
+      }
+    },
+    {
+      "urdu": "یہ امتیاز لیکن اک بات ہے ہماری",
+      "english": "But this distinction is only a matter of our way of seeing:",
+      "verse": true
+    },
+    {
+      "urdu": "جُگنو کا دن وہی ہے جو رات ہے ہماری",
+      "english": "the firefly’s day is the very thing that is our night.",
+      "verse": true,
+      "explanation": {
+        "urdu": "لیکن یہ فرق صرف ہمارے دیکھنے کا انداز ہے۔ جسے ہم رات کہتے ہیں وہی جگنو کا دن ہے۔",
+        "english": "These differences only reflect our point of view: our night is the firefly’s day."
+      }
+    },
+    {
+      "urdu": "حُسنِ ازل کی پیدا ہر چیز میں جھلک ہے",
+      "english": "A glimpse of the Eternal Beauty appears in everything:",
+      "verse": true
+    },
+    {
+      "urdu": "انساں میں وہ سخن ہے، غنچے میں وہ چٹک ہے",
+      "english": "in man it is speech, in the bud it is the crackle of blooming.",
+      "verse": true,
+      "explanation": {
+        "urdu": "خدا کے ازلی حسن کی جھلک ہر چیز میں موجود ہے۔ انسان میں وہ بولنے کی صورت میں ہے اور کلی میں کھلنے کی چٹک کی صورت میں۔",
+        "english": "The same eternal beauty shows itself in everything — as speech in human beings, and as the soft crackle (“chaṭak”) a bud makes when it bursts open."
+      }
+    },
+    {
+      "urdu": "یہ چاند آسماں کا شاعر کا دل ہے گویا",
+      "english": "This moon of the sky is, as it were, the poet’s heart:",
+      "verse": true
+    },
+    {
+      "urdu": "واں چاندنی ہے جو کچھ، یاں درد کی کسک ہے",
+      "english": "whatever is moonlight there is the ache of pain here.",
+      "verse": true,
+      "explanation": {
+        "urdu": "آسمان کا چاند گویا شاعر کا دل ہے۔ جو چیز وہاں چاندنی ہے وہی یہاں شاعر کے دل میں درد کی ٹیس ہے۔",
+        "english": "The moon and the poet’s heart are one thing in two forms: what shines as moonlight in the sky is felt as an ache in the poet’s heart."
+      }
+    },
+    {
+      "urdu": "اندازِ گفتگو نے دھوکے دیے ہیں ورنہ",
+      "english": "Our manner of speaking has deceived us; otherwise",
+      "verse": true
+    },
+    {
+      "urdu": "نغمہ ہے بُوئے بُلبل، بُو پھول کی چہک ہے",
+      "english": "song is the nightingale’s fragrance, and fragrance is the flower’s song.",
+      "verse": true,
+      "explanation": {
+        "urdu": "ہمیں بولنے کے انداز نے دھوکا دیا ہے، ورنہ بلبل کا گیت ہی اس کی خوشبو ہے اور پھول کی خوشبو ہی اس کا گیت ہے۔",
+        "english": "Only our words make things seem different: the nightingale’s song and the flower’s scent are really the same thing in different forms."
+      }
+    },
+    {
+      "urdu": "کثرت میں ہو گیا ہے وحدت کا راز مخفی",
+      "english": "In multiplicity the secret of oneness has become hidden:",
+      "verse": true
+    },
+    {
+      "urdu": "جُگنو میں جو چمک ہے، وہ پھول میں مہک ہے",
+      "english": "the glow in the firefly is the scent in the flower.",
+      "verse": true,
+      "explanation": {
+        "urdu": "کائنات کی بے شمار چیزوں میں ایک ہی حقیقت کا راز چھپ گیا ہے۔ جو چیز جگنو میں چمک ہے وہی پھول میں خوشبو ہے۔",
+        "english": "“Wahdat” (oneness) is hidden behind “kasrat” (the many things of the world): the firefly’s glow and the flower’s scent are one reality."
+      }
+    },
+    {
+      "urdu": "یہ اختلاف پھر کیوں ہنگاموں کا محل ہو",
+      "english": "Why then should this difference be a cause of strife,",
+      "verse": true
+    },
+    {
+      "urdu": "ہر شے میں جبکہ پنہاں خاموشیِ ازل ہو",
+      "english": "when the silence of eternity lies hidden in every thing?",
+      "verse": true,
+      "explanation": {
+        "urdu": "جب ہر چیز میں ایک ہی ازلی حقیقت چھپی ہوئی ہے تو پھر ظاہری فرق کی وجہ سے جھگڑے اور فساد کیوں ہوں؟",
+        "english": "Since one eternal reality lies hidden in everything, outward differences should not lead to conflict — a lesson that also applies to differences between people."
+      }
+    }
+  ],
+  "glossary": {
+    "چیز": [
+      "cheez",
+      "thing"
+    ],
+    "جہاں": [
+      "jahaan",
+      "world (poetic form of “jahaan”)"
+    ],
+    "میں": [
+      "mein",
+      "in"
+    ],
+    "قدرت": [
+      "qudrat",
+      "Nature; the power of God"
+    ],
+    "دلبری": [
+      "dilbari",
+      "charm; the power to win hearts"
+    ],
+    "دی": [
+      "di",
+      "gave (f.)"
+    ],
+    "پروانے": [
+      "parwaane",
+      "moth (oblique)"
+    ],
+    "تپش": [
+      "tapish",
+      "burning; restless passion"
+    ],
+    "جگنو": [
+      "jugnu",
+      "firefly"
+    ],
+    "روشنی": [
+      "roshni",
+      "light"
+    ],
+    "رنگیں": [
+      "rangeen",
+      "colourful (“rangeen-nawa” = sweet-voiced; “rangeen kiya” = coloured)"
+    ],
+    "نوا": [
+      "nawa",
+      "voice; song"
+    ],
+    "بنایا": [
+      "banaaya",
+      "made"
+    ],
+    "مرغان": [
+      "murghaan",
+      "birds (Persian pl. of “murgh”) (“murghaan-e-be-zabaan” = the speechless birds)"
+    ],
+    "بے": [
+      "be",
+      "without (“be-zabaan” = speechless; “be-kali” = restlessness)"
+    ],
+    "زباں": [
+      "zabaan",
+      "tongue; speech (poetic form of “zabaan”)"
+    ],
+    "زبان": [
+      "zabaan",
+      "tongue"
+    ],
+    "دے": [
+      "de",
+      "give (“de kar” = giving)"
+    ],
+    "تعلیم": [
+      "taaleem",
+      "teaching (“taaleem-e-khaamshi” = a lesson in silence)"
+    ],
+    "خامشی": [
+      "khaamshi",
+      "silence (short form of “khaamoshi”)"
+    ],
+    "نظارۂ": [
+      "nazzaara-e",
+      "sight; scene (“nazzaara-e-shafaq” = the sight of the sunset glow)"
+    ],
+    "شفق": [
+      "shafaq",
+      "red glow of sunset; twilight"
+    ],
+    "خوبی": [
+      "khoobi",
+      "beauty; merit"
+    ],
+    "زوال": [
+      "zawaal",
+      "decline; fading"
+    ],
+    "چمکا": [
+      "chamka",
+      "shone (m.); made to shine (“chamka ke” = having made … shine)"
+    ],
+    "کے": [
+      "ke",
+      "of (oblique); after a verb, “having …” (“aa ke” = having come; “chamka ke” = having made … shine)"
+    ],
+    "اس": [
+      "is",
+      "this (oblique)"
+    ],
+    "پری": [
+      "pari",
+      "fairy (here, the sunset glow)"
+    ],
+    "تھوڑی": [
+      "thoṛi",
+      "a little (f.)"
+    ],
+    "سی": [
+      "si",
+      "-ish; just (“thoṛi si” = just a little)"
+    ],
+    "زندگی": [
+      "zindagi",
+      "life"
+    ],
+    "کیا": [
+      "kiya",
+      "made (“rangeen kiya” = coloured)"
+    ],
+    "بانکی": [
+      "baanki",
+      "elegant; charming (f.)"
+    ],
+    "دلھن": [
+      "dulhan",
+      "bride"
+    ],
+    "صورت": [
+      "soorat",
+      "form (“ki soorat” = like)"
+    ],
+    "پہنا": [
+      "pahna",
+      "dress (someone) (“pahna ke” = having dressed her in)"
+    ],
+    "لال": [
+      "laal",
+      "red"
+    ],
+    "جوڑا": [
+      "joṛa",
+      "suit of clothes; bridal outfit"
+    ],
+    "شبنم": [
+      "shabnam",
+      "dew"
+    ],
+    "آرسی": [
+      "aarsi",
+      "a bride’s thumb-ring set with a small mirror"
+    ],
+    "سایہ": [
+      "saaya",
+      "shade; shadow"
+    ],
+    "شجر": [
+      "shajar",
+      "tree (Arabic)"
+    ],
+    "پرواز": [
+      "parwaaz",
+      "flight"
+    ],
+    "ہوا": [
+      "hawa",
+      "wind; air"
+    ],
+    "پانی": [
+      "paani",
+      "water"
+    ],
+    "روانی": [
+      "rawaani",
+      "flow"
+    ],
+    "موجوں": [
+      "maujon",
+      "waves (oblique pl.)"
+    ],
+    "کلی": [
+      "kali",
+      "ease; calm (only in “be-kali” = restlessness; usually “bud”)"
+    ],
+    "امتیاز": [
+      "imtiyaaz",
+      "distinction; difference"
+    ],
+    "اک": [
+      "ik",
+      "one; a (short form of “ek”)"
+    ],
+    "ہماری": [
+      "hamaari",
+      "our (f.)"
+    ],
+    "دن": [
+      "din",
+      "day"
+    ],
+    "وہی": [
+      "wahi",
+      "that very; the same"
+    ],
+    "رات": [
+      "raat",
+      "night"
+    ],
+    "حسن": [
+      "husn",
+      "beauty (“husn-e-qadeem” / “husn-e-azal” = the eternal beauty, i.e. God’s)"
+    ],
+    "ازل": [
+      "azal",
+      "eternity without beginning (“husn-e-azal” = eternal beauty; “khaamoshi-e-azal” = the primordial silence)"
+    ],
+    "پیدا": [
+      "paida",
+      "manifest; visible"
+    ],
+    "جھلک": [
+      "jhalak",
+      "glimpse; gleam"
+    ],
+    "انساں": [
+      "insaan",
+      "human being (poetic form of “insaan”)"
+    ],
+    "سخن": [
+      "sukhan",
+      "speech"
+    ],
+    "غنچے": [
+      "ghunche",
+      "bud (oblique)"
+    ],
+    "چٹک": [
+      "chaṭak",
+      "the crackle of a bud bursting open"
+    ],
+    "چاند": [
+      "chaand",
+      "moon"
+    ],
+    "آسماں": [
+      "aasmaan",
+      "sky (poetic form of “aasmaan”)"
+    ],
+    "دل": [
+      "dil",
+      "heart"
+    ],
+    "گویا": [
+      "goya",
+      "as if; as it were"
+    ],
+    "واں": [
+      "waan",
+      "there (poetic form of “wahaan”)"
+    ],
+    "چاندنی": [
+      "chaandni",
+      "moonlight"
+    ],
+    "یاں": [
+      "yaan",
+      "here (poetic form of “yahaan”)"
+    ],
+    "کسک": [
+      "kasak",
+      "ache; twinge"
+    ],
+    "انداز": [
+      "andaaz",
+      "manner; style (“andaaz-e-guftagu” = the manner of speaking)"
+    ],
+    "گفتگو": [
+      "guftagu",
+      "conversation; speech"
+    ],
+    "دھوکے": [
+      "dhoke",
+      "deceptions (“dhoke diye hain” = have deceived)"
+    ],
+    "دیے": [
+      "diye",
+      "given (pl.)"
+    ],
+    "نغمہ": [
+      "naghma",
+      "song; melody"
+    ],
+    "بوئے": [
+      "boo-e",
+      "fragrance (“boo-e-bulbul” = the nightingale’s fragrance)"
+    ],
+    "بو": [
+      "boo",
+      "fragrance; scent"
+    ],
+    "پھول": [
+      "phool",
+      "flower"
+    ],
+    "چہک": [
+      "chehak",
+      "chirping; birdsong"
+    ],
+    "کثرت": [
+      "kasrat",
+      "multiplicity; abundance"
+    ],
+    "وحدت": [
+      "wahdat",
+      "oneness; unity"
+    ],
+    "راز": [
+      "raaz",
+      "secret"
+    ],
+    "مخفی": [
+      "makhfi",
+      "hidden"
+    ],
+    "چمک": [
+      "chamak",
+      "glow; shine"
+    ],
+    "مہک": [
+      "mehak",
+      "fragrance"
+    ],
+    "اختلاف": [
+      "ikhtilaaf",
+      "difference; disagreement"
+    ],
+    "ہنگاموں": [
+      "hangaamon",
+      "tumults; quarrels (oblique pl.)"
+    ],
+    "محل": [
+      "mahal",
+      "occasion; cause (“hangaamon ka mahal” = a cause of strife; not “palace” here)"
+    ],
+    "شے": [
+      "shai",
+      "thing"
+    ],
+    "جبکہ": [
+      "jabke",
+      "when; whereas"
+    ],
+    "پنہاں": [
+      "pinhaan",
+      "hidden"
+    ],
+    "خاموشی": [
+      "khaamoshi",
+      "silence (“khaamoshi-e-azal” = the silence of eternity)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "قدرت نے پروانے کو کیا دیا؟",
+      "english": "What did Nature give the moth?",
+      "options": [
+        {
+          "urdu": "روشنی",
+          "english": "Light"
+        },
+        {
+          "urdu": "تپش یعنی عشق کی تڑپ",
+          "english": "Burning passion"
+        },
+        {
+          "urdu": "خوبصورت آواز",
+          "english": "A beautiful voice"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "شاعر کے مطابق جگنو کا دن کب ہوتا ہے؟",
+      "english": "According to the poet, when is the firefly’s day?",
+      "options": [
+        {
+          "urdu": "ہماری صبح کے وقت",
+          "english": "At our morning"
+        },
+        {
+          "urdu": "ہماری دوپہر کے وقت",
+          "english": "At our noon"
+        },
+        {
+          "urdu": "ہماری رات کے وقت",
+          "english": "At our night"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "نظم کے آخر میں شاعر کیا پیغام دیتا ہے؟",
+      "english": "What message does the poet give at the end of the poem?",
+      "options": [
+        {
+          "urdu": "ہر چیز میں ایک ہی ازلی حقیقت چھپی ہے، اس لیے ظاہری فرق پر جھگڑنا نہیں چاہیے",
+          "english": "One eternal reality is hidden in everything, so we should not quarrel over outward differences"
+        },
+        {
+          "urdu": "جگنو پھول سے زیادہ خوبصورت ہے",
+          "english": "The firefly is more beautiful than the flower"
+        },
+        {
+          "urdu": "رات دن سے بہتر ہے",
+          "english": "Night is better than day"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

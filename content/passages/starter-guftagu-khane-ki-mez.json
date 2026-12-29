@@ -1,0 +1,304 @@
+{
+  "id": "starter-guftagu-khane-ki-mez",
+  "title": {
+    "urdu": "کھانے کی میز پر",
+    "english": "Conversation: At the dinner table"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "culture",
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "A dialogue written for this app: a family dinner with biryani, compliments for the cook and a brother teasing his sister. Notice “zara … pakṛaana” (could you pass …), “maze ki” (delicious), “kya baat hai!” (wonderful!) and “tang karna” (to tease).",
+  "sentences": [
+    {
+      "urdu": "امی: چلو بچو، کھانا لگ گیا ہے، جلدی آ جاؤ۔",
+      "english": "Mum: Come on, kids, dinner’s on the table, come quickly."
+    },
+    {
+      "urdu": "ابو: واہ، آج تو بریانی بنی ہے!",
+      "english": "Dad: Wow, it’s biryani today!"
+    },
+    {
+      "urdu": "سارہ: علی، ذرا رائتہ پکڑانا۔",
+      "english": "Sara: Ali, pass the raita, please."
+    },
+    {
+      "urdu": "علی: یہ لو باجی، سلاد بھی چاہیے؟",
+      "english": "Ali: Here you go, Baaji. Do you want salad too?"
+    },
+    {
+      "urdu": "ابو: بیگم، بریانی بہت مزے کی بنی ہے، کیا بات ہے!",
+      "english": "Dad: Dear, the biryani is really delicious, wonderful!"
+    },
+    {
+      "urdu": "امی: شکریہ، آج سارہ نے بھی میری مدد کی ہے۔",
+      "english": "Mum: Thank you, Sara helped me as well today."
+    },
+    {
+      "urdu": "علی: اسی لیے چاول تھوڑے جلے ہوئے ہیں!",
+      "english": "Ali: That’s why the rice is a bit burnt!"
+    },
+    {
+      "urdu": "سارہ: امی، دیکھیں نا، یہ پھر مجھے تنگ کر رہا ہے!",
+      "english": "Sara: Mum, look, he’s teasing me again!"
+    },
+    {
+      "urdu": "امی: علی، بہن کو تنگ مت کرو، اور آرام سے کھانا کھاؤ۔",
+      "english": "Mum: Ali, don’t tease your sister, and eat your food quietly."
+    },
+    {
+      "urdu": "ابو: ویسے بیٹا، دوسری پلیٹ بھی تم نے ہی لی ہے!",
+      "english": "Dad: By the way, son, you’re the one who’s taken a second plate!"
+    },
+    {
+      "urdu": "علی: اچھا اچھا، مان گیا، بریانی واقعی مزے کی ہے۔",
+      "english": "Ali: OK, OK, I admit it, the biryani really is delicious."
+    }
+  ],
+  "glossary": {
+    "امی": [
+      "ammi",
+      "Mum"
+    ],
+    "چلو": [
+      "chalo",
+      "come on"
+    ],
+    "بچو": [
+      "bachcho",
+      "children (calling out: “O kids!”)"
+    ],
+    "کھانا": [
+      "khaana",
+      "food; meal (“khaana lag gaya hai” = dinner is on the table)"
+    ],
+    "لگ": [
+      "lag",
+      "be laid out (“lag gaya hai” = has been served)"
+    ],
+    "آ": [
+      "aa",
+      "come (“aa jaao” = come along)"
+    ],
+    "جاؤ": [
+      "jaao",
+      "go, as a helper (“aa jaao” = come here)"
+    ],
+    "ابو": [
+      "abbu",
+      "Dad"
+    ],
+    "واہ": [
+      "waah",
+      "wow!"
+    ],
+    "بریانی": [
+      "biryaani",
+      "biryani"
+    ],
+    "بنی": [
+      "bani",
+      "made (f.) (“biryaani bani hai” = biryani has been made)"
+    ],
+    "سارہ": [
+      "saara",
+      "Sara (a name)"
+    ],
+    "علی": [
+      "ali",
+      "Ali (a name)"
+    ],
+    "ذرا": [
+      "zara",
+      "just; please (softens a request)"
+    ],
+    "رائتہ": [
+      "raayta",
+      "raita (yoghurt side dish)"
+    ],
+    "پکڑانا": [
+      "pakṛaana",
+      "to pass, hand over (infinitive as a request: “zara pakṛaana” = could you pass)"
+    ],
+    "لو": [
+      "lo",
+      "take (“yeh lo” = here you go)"
+    ],
+    "باجی": [
+      "baaji",
+      "big sister"
+    ],
+    "سلاد": [
+      "salaad",
+      "salad"
+    ],
+    "چاہیے": [
+      "chaahiye",
+      "is wanted (“chaahiye?” = do you want some?)"
+    ],
+    "بیگم": [
+      "begam",
+      "wife; dear (a husband addressing his wife)"
+    ],
+    "مزے": [
+      "maze",
+      "taste; enjoyment (“maze ki” = delicious)"
+    ],
+    "کیا": [
+      "kya",
+      "what (“kya baat hai!” = how wonderful!)"
+    ],
+    "شکریہ": [
+      "shukriya",
+      "thank you"
+    ],
+    "مدد": [
+      "madad",
+      "help"
+    ],
+    "اسی": [
+      "isi",
+      "this very (“isi liye” = that’s exactly why)"
+    ],
+    "چاول": [
+      "chaawal",
+      "rice"
+    ],
+    "تھوڑے": [
+      "thoṛe",
+      "a little (pl.)"
+    ],
+    "جلے": [
+      "jale",
+      "burnt (“jale hue” = burnt)"
+    ],
+    "دیکھیں": [
+      "dekhein",
+      "look (polite)"
+    ],
+    "نا": [
+      "na",
+      "won’t you (pleading tag: “dekhein na” = just look!)"
+    ],
+    "تنگ": [
+      "tang",
+      "troubled (“tang karna” = to tease, pester)"
+    ],
+    "مت": [
+      "mat",
+      "don’t"
+    ],
+    "کرو": [
+      "karo",
+      "do (familiar command)"
+    ],
+    "آرام": [
+      "aaraam",
+      "ease (“aaraam se” = calmly, quietly)"
+    ],
+    "کھاؤ": [
+      "khaao",
+      "eat (familiar command)"
+    ],
+    "ویسے": [
+      "waise",
+      "by the way"
+    ],
+    "بیٹا": [
+      "beṭa",
+      "son"
+    ],
+    "دوسری": [
+      "doosri",
+      "second (f.)"
+    ],
+    "پلیٹ": [
+      "pleṭ",
+      "plate"
+    ],
+    "تم": [
+      "tum",
+      "you (familiar)"
+    ],
+    "لی": [
+      "li",
+      "took (f.)"
+    ],
+    "اچھا": [
+      "achchha",
+      "OK (“achchha achchha” = OK, OK)"
+    ],
+    "مان": [
+      "maan",
+      "accept (“maan gaya” = I admit it)"
+    ],
+    "واقعی": [
+      "waaqai",
+      "really; truly"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "آج کھانے میں کیا بنا ہے؟",
+      "english": "What has been cooked for dinner today?",
+      "options": [
+        {
+          "urdu": "قورمہ",
+          "english": "Korma"
+        },
+        {
+          "urdu": "بریانی",
+          "english": "Biryani"
+        },
+        {
+          "urdu": "دال",
+          "english": "Lentils"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "علی کے مطابق چاول کیوں جلے ہوئے ہیں؟",
+      "english": "According to Ali, why is the rice burnt?",
+      "options": [
+        {
+          "urdu": "ابو دیر سے آئے",
+          "english": "Dad came home late"
+        },
+        {
+          "urdu": "چولہا خراب تھا",
+          "english": "The stove was broken"
+        },
+        {
+          "urdu": "سارہ نے کھانا بنانے میں مدد کی",
+          "english": "Sara helped with the cooking"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "urdu": "ابو نے علی کو کیا کہہ کر چھیڑا؟",
+      "english": "How did Dad tease Ali?",
+      "options": [
+        {
+          "urdu": "کہ اس نے دوسری پلیٹ بھی لی ہے",
+          "english": "That he had taken a second plate"
+        },
+        {
+          "urdu": "کہ اس نے رائتہ گرا دیا",
+          "english": "That he had spilled the raita"
+        },
+        {
+          "urdu": "کہ وہ دیر سے آیا",
+          "english": "That he came late"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

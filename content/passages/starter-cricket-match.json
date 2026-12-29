@@ -1,0 +1,328 @@
+{
+  "id": "starter-cricket-match",
+  "title": {
+    "urdu": "گلی میں کرکٹ",
+    "english": "Street cricket"
+  },
+  "category": "starter",
+  "level": "easy",
+  "tags": [
+    "sports",
+    "everyday"
+  ],
+  "source": {
+    "name": "Written for this app"
+  },
+  "intro": "An everyday story written for this app: a game of street cricket ends with a broken window, an apology and a lesson.",
+  "sentences": [
+    {
+      "urdu": "چھٹی کے دن ہم سب دوست گلی میں کرکٹ کھیل رہے تھے۔",
+      "english": "On the holiday, all of us friends were playing cricket in the street."
+    },
+    {
+      "urdu": "علی بیٹنگ کر رہا تھا اور میں بولنگ کر رہا تھا۔",
+      "english": "Ali was batting and I was bowling."
+    },
+    {
+      "urdu": "میری پہلی ہی گیند پر اس نے زور سے شاٹ مارا۔",
+      "english": "On my very first ball he hit a big shot."
+    },
+    {
+      "urdu": "گیند سیدھی سامنے والے گھر کی کھڑکی سے جا ٹکرائی اور شیشہ ٹوٹ گیا۔",
+      "english": "The ball flew straight into the window of the house opposite, and the glass broke."
+    },
+    {
+      "urdu": "ہم سب ڈر گئے اور ادھر ادھر بھاگنے لگے۔",
+      "english": "We all got scared and started running here and there."
+    },
+    {
+      "urdu": "تھوڑی دیر بعد اس گھر سے ایک بزرگ باہر آئے۔",
+      "english": "After a little while an elderly man came out of that house."
+    },
+    {
+      "urdu": "ان کے ہاتھ میں ہماری گیند تھی۔",
+      "english": "He had our ball in his hand."
+    },
+    {
+      "urdu": "علی نے ہمت کر کے ان سے معافی مانگی۔",
+      "english": "Ali gathered his courage and apologised to him."
+    },
+    {
+      "urdu": "بزرگ نے مسکرا کر گیند واپس کر دی اور کہا کہ اگلی بار میدان میں کھیلنا۔",
+      "english": "The old man smiled, gave the ball back and told us to play in the playground next time."
+    },
+    {
+      "urdu": "شام کو ہم سب نے اپنے جیب خرچ سے پیسے جمع کیے اور نیا شیشہ لگوا دیا۔",
+      "english": "In the evening we all pooled money from our pocket money and had a new pane of glass put in."
+    }
+  ],
+  "glossary": {
+    "چھٹی": [
+      "chhuṭṭi",
+      "holiday; day off (“chhuṭṭi ke din” = on the holiday)"
+    ],
+    "دن": [
+      "din",
+      "day"
+    ],
+    "دوست": [
+      "dost",
+      "friend(s)"
+    ],
+    "گلی": [
+      "gali",
+      "street; lane"
+    ],
+    "کرکٹ": [
+      "krikeṭ",
+      "cricket"
+    ],
+    "کھیل": [
+      "khel",
+      "play (“khel rahe the” = were playing)"
+    ],
+    "علی": [
+      "ali",
+      "Ali (name)"
+    ],
+    "بیٹنگ": [
+      "baiṭing",
+      "batting (“baiṭing kar raha tha” = was batting)"
+    ],
+    "بولنگ": [
+      "bauling",
+      "bowling (“bauling kar raha tha” = was bowling)"
+    ],
+    "پہلی": [
+      "pehli",
+      "first (f.)"
+    ],
+    "گیند": [
+      "gend",
+      "ball (f.)"
+    ],
+    "زور": [
+      "zor",
+      "force (“zor se” = hard)"
+    ],
+    "شاٹ": [
+      "shaaṭ",
+      "shot (“shaaṭ maara” = hit a shot)"
+    ],
+    "مارا": [
+      "maara",
+      "hit; struck"
+    ],
+    "سیدھی": [
+      "seedhi",
+      "straight (f.)"
+    ],
+    "سامنے": [
+      "saamne",
+      "opposite; in front (“saamne waale ghar” = the house opposite)"
+    ],
+    "گھر": [
+      "ghar",
+      "house; home"
+    ],
+    "کھڑکی": [
+      "khiṛki",
+      "window"
+    ],
+    "جا": [
+      "ja",
+      "go (“ja ṭakraai” = went and crashed into)"
+    ],
+    "ٹکرائی": [
+      "ṭakraai",
+      "crashed (f.) (“ja ṭakraai” = went and crashed into)"
+    ],
+    "شیشہ": [
+      "sheesha",
+      "glass; pane of glass"
+    ],
+    "ٹوٹ": [
+      "ṭooṭ",
+      "break (“ṭooṭ gaya” = broke)"
+    ],
+    "ڈر": [
+      "ḍar",
+      "fear (“ḍar gaye” = got scared)"
+    ],
+    "ادھر": [
+      "idhar / udhar",
+      "here / there (“idhar udhar” = here and there)"
+    ],
+    "بھاگنے": [
+      "bhaagne",
+      "running (“bhaagne lage” = started running)"
+    ],
+    "لگے": [
+      "lage",
+      "began (pl.) (“bhaagne lage” = started running)"
+    ],
+    "تھوڑی": [
+      "thoṛi",
+      "a little (f.) (“thoṛi der” = a little while)"
+    ],
+    "دیر": [
+      "der",
+      "while; time"
+    ],
+    "بزرگ": [
+      "buzurg",
+      "elderly man; elder"
+    ],
+    "باہر": [
+      "baahar",
+      "outside (“baahar aaye” = came out)"
+    ],
+    "آئے": [
+      "aaye",
+      "came (pl.; respectful)"
+    ],
+    "ہاتھ": [
+      "haath",
+      "hand"
+    ],
+    "ہماری": [
+      "hamaari",
+      "our (f.)"
+    ],
+    "ہمت": [
+      "himmat",
+      "courage (“himmat kar ke” = plucking up courage)"
+    ],
+    "معافی": [
+      "maafi",
+      "forgiveness (“maafi maangi” = apologised)"
+    ],
+    "مانگی": [
+      "maangi",
+      "asked for (f.) (“maafi maangi” = apologised)"
+    ],
+    "مسکرا": [
+      "muskura",
+      "smile (“muskura kar” = with a smile)"
+    ],
+    "واپس": [
+      "waapas",
+      "back (“waapas kar di” = gave back)"
+    ],
+    "دی": [
+      "di",
+      "(completed action, f.) (“waapas kar di” = gave back)"
+    ],
+    "کہا": [
+      "kaha",
+      "said"
+    ],
+    "اگلی": [
+      "agli",
+      "next (f.)"
+    ],
+    "بار": [
+      "baar",
+      "time (“agli baar” = next time)"
+    ],
+    "میدان": [
+      "maidaan",
+      "playground; open ground"
+    ],
+    "کھیلنا": [
+      "khelna",
+      "play (infinitive used as a gentle instruction)"
+    ],
+    "شام": [
+      "shaam",
+      "evening"
+    ],
+    "جیب": [
+      "jeb",
+      "pocket (“jeb kharch” = pocket money)"
+    ],
+    "خرچ": [
+      "kharch",
+      "spending (“jeb kharch” = pocket money)"
+    ],
+    "پیسے": [
+      "paise",
+      "money"
+    ],
+    "جمع": [
+      "jama",
+      "collected (“jama kiye” = pooled together)"
+    ],
+    "کیے": [
+      "kiye",
+      "did (pl.) (“jama kiye” = collected)"
+    ],
+    "نیا": [
+      "naya",
+      "new"
+    ],
+    "لگوا": [
+      "lagwa",
+      "have fitted (“lagwa diya” = had it put in)"
+    ]
+  },
+  "questions": [
+    {
+      "urdu": "گیند کس چیز سے ٹکرائی؟",
+      "english": "What did the ball hit?",
+      "options": [
+        {
+          "urdu": "درخت",
+          "english": "A tree"
+        },
+        {
+          "urdu": "کھڑکی",
+          "english": "A window"
+        },
+        {
+          "urdu": "گاڑی",
+          "english": "A car"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "urdu": "بزرگ سے معافی کس نے مانگی؟",
+      "english": "Who apologised to the old man?",
+      "options": [
+        {
+          "urdu": "علی نے",
+          "english": "Ali"
+        },
+        {
+          "urdu": "کہانی سنانے والے نے",
+          "english": "The narrator"
+        },
+        {
+          "urdu": "علی کے ابو نے",
+          "english": "Ali's father"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "urdu": "نیا شیشہ کیسے لگا؟",
+      "english": "How did the new glass get put in?",
+      "options": [
+        {
+          "urdu": "ابو نے پیسے دیے",
+          "english": "Dad paid for it"
+        },
+        {
+          "urdu": "بزرگ نے خود لگوایا",
+          "english": "The old man had it fitted himself"
+        },
+        {
+          "urdu": "بچوں نے اپنے جیب خرچ سے پیسے جمع کیے",
+          "english": "The children pooled their pocket money"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}
